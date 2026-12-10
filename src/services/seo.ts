@@ -360,9 +360,16 @@ export class SEOEngine {
       (t) => t.categorySlug !== categorySlug && t.slug !== currentSlug
     );
 
+    // Rotate within same-category templates so every template in the category
+    // receives internal links from sibling pages (not just the first 8).
+    const catOffset = slugOffset(currentSlug, categoryTemplates.length);
+    const rotatedCategoryTemplates = categoryTemplates.length
+      ? categoryTemplates.slice(catOffset).concat(categoryTemplates.slice(0, catOffset))
+      : [];
+
     // Prioritize same-category templates, then cross-category to fill 8 slots.
     const sortedTemplates = [
-      ...categoryTemplates,
+      ...rotatedCategoryTemplates,
       ...otherTemplates,
     ].slice(0, 8);
 
@@ -387,7 +394,12 @@ export class SEOEngine {
     const relatedBlogs = [...rotated, ...offTopic]
       .filter((p) => p.slug !== currentSlug)
       .slice(0, 8)
-      .map((p) => ({ title: p.title, href: `/${locale}/blog/${p.slug}` }));
+      .map((p) => ({
+        title: p.title,
+        href: p.slug.startsWith("templix-ai-vs-")
+          ? `/${locale}/compare/${p.slug}`
+          : `/${locale}/blog/${p.slug}`,
+      }));
 
     const relatedCategories = [
       { name: "Invoices & Billings", href: `/${locale}/templates/invoices` },

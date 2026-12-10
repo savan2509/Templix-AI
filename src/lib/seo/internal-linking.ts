@@ -113,7 +113,9 @@ export function getRelatedGuides(
 
   return rotated.slice(0, limit).map((p) => ({
     title: p.title,
-    href: `/en/blog/${p.slug}`,
+    href: p.slug.startsWith("templix-ai-vs-")
+      ? `/en/compare/${p.slug}`
+      : `/en/blog/${p.slug}`,
     description: p.description,
     badge: p.category || "Guide",
   }));

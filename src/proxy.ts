@@ -119,34 +119,42 @@ export default async function proxy(req: NextRequest) {
   // ── Supabase Session Refresh ────────────────────────────────────────────────
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const hasSupabaseCookie = req.cookies.getAll().some((c) => c.name.startsWith("sb-"));
 
   let sessionChecked = false;
   let hasUser = false;
 
   if (supabaseUrl && supabaseKey) {
-    try {
-      const supabase = createServerClient(supabaseUrl, supabaseKey, {
-        cookies: {
-          getAll() {
-            return req.cookies.getAll();
-          },
-          setAll(cookiesToSet) {
-            cookiesToSet.forEach(({ name, value }) =>
-              req.cookies.set(name, value)
-            );
-            supabaseResponse = NextResponse.next({ request: req });
-            cookiesToSet.forEach(({ name, value, options }) =>
-              supabaseResponse.cookies.set(name, value, options)
-            );
-          },
-        },
-      });
-
-      const { data } = await supabase.auth.getUser();
-      hasUser = !!data.user;
+    if (!hasSupabaseCookie) {
+      // No auth cookie present (e.g. Googlebot or anonymous visitor) — skip
+      // network call to Supabase while still knowing the visitor is signed out.
       sessionChecked = true;
-    } catch {
-      // Continue if Supabase is unreachable
+      hasUser = false;
+    } else {
+      try {
+        const supabase = createServerClient(supabaseUrl, supabaseKey, {
+          cookies: {
+            getAll() {
+              return req.cookies.getAll();
+            },
+            setAll(cookiesToSet) {
+              cookiesToSet.forEach(({ name, value }) =>
+                req.cookies.set(name, value)
+              );
+              supabaseResponse = NextResponse.next({ request: req });
+              cookiesToSet.forEach(({ name, value, options }) =>
+                supabaseResponse.cookies.set(name, value, options)
+              );
+            },
+          },
+        });
+
+        const { data } = await supabase.auth.getUser();
+        hasUser = !!data.user;
+        sessionChecked = true;
+      } catch {
+        // Continue if Supabase is unreachable
+      }
     }
   }
 

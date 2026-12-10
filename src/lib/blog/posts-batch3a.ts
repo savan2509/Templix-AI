@@ -1,4 +1,4 @@
-﻿import type { BlogPost } from "../blog-data";
+import type { BlogPost } from "../blog-data";
 
 export const batch3aPosts: BlogPost[] = [
   // ── blog-70 ────────────────────────────────────────────────────────────────
@@ -13,6 +13,7 @@ export const batch3aPosts: BlogPost[] = [
     tags: ["invoices", "billing", "gst", "freelancing", "accounting"],
     readTime: 9,
     publishedAt: "2026-07-20",
+    updatedAt: "2026-12-10",
     image: "/blog/blog-types-of-invoices.jpg",
     keywords: [
       "types of invoices",
@@ -56,7 +57,7 @@ export const batch3aPosts: BlogPost[] = [
 <p>A credit note is effectively a negative invoice. You issue it when you need to reduce the amount a customer owes — because of a return, an overcharge, a discount applied after the fact, or a cancelled order. It references the original invoice number so your records reconcile cleanly. Keeping credit notes tidy is essential for accurate tax reporting.</p>
 
 <h2>Timesheet Invoice</h2>
-<p>Consultants, contractors, and agencies that bill by the hour use a timesheet invoice. It lists dates, tasks, hours worked, and the hourly rate, then multiplies them out. The transparency reduces disputes because clients can see precisely what they are paying for. Attach or embed the underlying time log whenever a project runs long.</p>
+<p>Consultants, contractors, and virtual assistants that bill by the hour use a <a href="/en/templates/invoices/invoice-timesheet">timesheet invoice template</a>. It lists dates, tasks, hours worked, and the hourly rate, then multiplies them out. The transparency reduces disputes because clients can see precisely what they are paying for. Attach or embed the underlying time log whenever a project runs long.</p>
 
 <h2>GST / Tax Invoice</h2>
 <p>In India and many other countries, registered businesses must issue a tax invoice that shows the applicable tax rate and a breakdown of the amount. For Indian GST, that means displaying your GSTIN, the HSN/SAC code, and the correct split of CGST, SGST, or IGST. If you sell taxable goods or services above the registration threshold, a compliant <a href="/en/templates/invoices/invoice-gst">GST invoice template</a> is not optional — it is a legal requirement.</p>

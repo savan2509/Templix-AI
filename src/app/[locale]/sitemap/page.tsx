@@ -76,14 +76,18 @@ export default async function SitemapPage({ params }: PageProps) {
     url: `${siteUrl}/${locale}/sitemap`,
   };
 
-  // Group templates by category
+  // Group templates by category (excluding merged/redirected slugs)
+  const RETIRED_TEMPLATE_SLUGS = new Set(["freelance-contract", "residential-lease-agreement"]);
   const templatesByCategory = CATEGORIES.map((cat) => {
-    const list = allFallbackTemplates.filter((t) => t.categorySlug === cat.slug);
+    const list = allFallbackTemplates.filter(
+      (t) => t.categorySlug === cat.slug && !RETIRED_TEMPLATE_SLUGS.has(t.slug)
+    );
     return {
       ...cat,
       templates: list,
     };
   });
+  const blogOnlyPosts = STATIC_BLOG_POSTS.filter((p) => !p.slug.startsWith("templix-ai-vs-"));
 
   return (
     <>
@@ -119,7 +123,7 @@ export default async function SitemapPage({ params }: PageProps) {
               Comparisons ({comparisonPosts.length})
             </a>
             <a href="#guides" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
-              Blog &amp; Guides ({STATIC_BLOG_POSTS.length})
+              Blog &amp; Guides ({blogOnlyPosts.length})
             </a>
             <a href="#products" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
               Products &amp; Services ({PRODUCTS_DATA.length + SERVICES_DATA.length})
@@ -138,7 +142,7 @@ export default async function SitemapPage({ params }: PageProps) {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {templatesByCategory.map((cat) => (
                 <div
                   key={cat.slug}
@@ -160,9 +164,9 @@ export default async function SitemapPage({ params }: PageProps) {
                     {cat.description}
                   </p>
 
-                  <ul className="space-y-2 text-xs font-medium max-h-56 overflow-y-auto pr-1">
-                    {cat.templates.slice(0, 10).map((tpl) => (
-                      <li key={tpl.slug}>
+                  <ul className="space-y-1.5 text-xs font-medium columns-1 sm:columns-2 gap-4">
+                    {cat.templates.map((tpl) => (
+                      <li key={tpl.slug} className="break-inside-avoid">
                         <Link
                           href={`/${locale}/templates/${tpl.categorySlug}/${tpl.slug}`}
                           className="text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400 block truncate transition-colors"
@@ -171,16 +175,6 @@ export default async function SitemapPage({ params }: PageProps) {
                         </Link>
                       </li>
                     ))}
-                    {cat.templates.length > 10 && (
-                      <li className="pt-1">
-                        <Link
-                          href={`/${locale}/templates/${cat.slug}`}
-                          className="text-blue-600 dark:text-blue-400 font-semibold hover:underline"
-                        >
-                          View all {cat.templates.length} {cat.name.toLowerCase()} &rarr;
-                        </Link>
-                      </li>
-                    )}
                   </ul>
                 </div>
               ))}
@@ -258,12 +252,12 @@ export default async function SitemapPage({ params }: PageProps) {
             <div className="flex items-center gap-2.5 pb-3 border-b border-zinc-200 dark:border-zinc-800">
               <BookOpen className="h-6 w-6 text-sky-600 dark:text-sky-400" />
               <h2 className="text-2xl font-bold text-zinc-900 dark:text-white">
-                Document Guides &amp; Career Articles ({STATIC_BLOG_POSTS.length})
+                Document Guides &amp; Career Articles ({blogOnlyPosts.length})
               </h2>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-              {STATIC_BLOG_POSTS.slice(0, 32).map((post) => (
+              {blogOnlyPosts.slice(0, 48).map((post) => (
                 <Link
                   key={post.slug}
                   href={`/${locale}/blog/${post.slug}`}
@@ -273,13 +267,13 @@ export default async function SitemapPage({ params }: PageProps) {
                 </Link>
               ))}
             </div>
-            {STATIC_BLOG_POSTS.length > 32 && (
+            {blogOnlyPosts.length > 48 && (
               <div className="pt-2 text-center">
                 <Link
                   href={`/${locale}/blog`}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition-colors"
                 >
-                  <span>Browse All {STATIC_BLOG_POSTS.length} Guides in Blog Hub</span>
+                  <span>Browse All {blogOnlyPosts.length} Guides in Blog Hub</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>

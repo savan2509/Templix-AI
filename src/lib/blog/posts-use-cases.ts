@@ -634,13 +634,30 @@ export const useCasePosts: BlogPost[] = [
     category: "Invoices",
     tags: ["invoice generator for contractors", "contractor invoice template", "construction invoice", "work invoice", "invoice creator", "billing template"],
     keywords: ["invoice generator for contractors", "contractor invoice template", "construction invoice", "work invoice", "invoice creator", "billing template"],
-    readTime: 10,
+    readTime: 3,
     publishedAt: "2026-07-27",
-    updatedAt: "2026-07-27",
+    updatedAt: "2026-12-10",
     image: "/blog/blog-invoice-generator-for-contractors.jpg",
     content: `
 <h2>Materials &amp; Progress Billing for Trade Contractors</h2>
-<p>Contractor invoices separate labor hours, raw material receipts, permit fees, and retainage deductions for progress billing transparency.</p>
+<p>A contractor invoice should let the customer match each charge to the work they approved. Include the service address, work dates, job reference, materials, labor, payment deadline, and payment instructions. Use the <a href="/en/templates/invoices/invoice-contractor">contractor invoice template</a> for general trade work or the <a href="/en/templates/invoices/invoice-plumbing">plumbing invoice template</a> for a plumbing service call.</p>
+<h2>Worked plumbing invoice example</h2>
+<p>Suppose you inspect a blocked sewer line, clear it with hydro-jetting, and repair a damaged pipe. Record fixed-price services separately from hourly repair labor so the customer can see how the total was calculated.</p>
+<table><thead><tr><th>Work or material</th><th>Quantity or rate</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Camera line inspection</td><td>1 service</td><td>$140.00</td></tr>
+<tr><td>Hydro-jetting</td><td>1 service</td><td>$260.00</td></tr>
+<tr><td>Pipe fittings and repair parts</td><td>1 set</td><td>$285.00</td></tr>
+<tr><td>Pipe repair labor</td><td>4 hours at $135/hour</td><td>$540.00</td></tr>
+<tr><td>Subtotal</td><td></td><td>$1,225.00</td></tr></tbody></table>
+<p>The sample template illustrates an 8% tax calculation of $98.00, giving a total of $1,323.00. Enter the tax treatment applicable to your work and location before sending the invoice. Describe the actual parts installed and attach the approved work order when your customer needs it.</p>
+<h2>Record materials and labor clearly</h2>
+<ul><li>Name each material and the quantity used. Include agreed charges for delivery or disposal.</li><li>Show hourly work as hours multiplied by the agreed rate. Label fixed-price services with their agreed price.</li><li>Reference approved change orders for additional work.</li><li>State any call-out charge and whether it is included in another service charge.</li></ul>
+<p>For jobs billed by recorded time, use the <a href="/en/templates/invoices/invoice-timesheet">timesheet invoice template</a> and attach the daily log.</p>
+<h2>Invoice a stage of a larger job</h2>
+<p>For progress billing, identify the stage completed and show its agreed amount, approved variations, and payments already received. If your agreement includes retainage, show the amount withheld and the amount currently payable. Label the contract total and the amount due for this stage clearly.</p>
+<h2>Check and download the invoice</h2>
+<ol><li>Choose a template and enter your business and customer details.</li><li>Enter service dates, job address, invoice number, and payment deadline.</li><li>Open the editor to adjust the sample rows to the work performed.</li><li>Check quantities, rates, line amounts, tax, and payments received against your records.</li><li>Download a PDF for the customer and keep an editable Word copy for your records.</li></ol>
+<p>Check that the payment terms agree with the due date. Include a contact method for billing questions and payment instructions the customer can follow.</p>
 `,
   },
 

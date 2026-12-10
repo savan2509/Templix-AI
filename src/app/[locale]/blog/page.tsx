@@ -169,7 +169,9 @@ export default async function BlogListingPage({ params, searchParams }: PageProp
     locale,
     items: filtered.map((p) => ({
       name: p.title,
-      url: `${siteConfig.url}/${locale}/blog/${p.slug}`,
+      url: p.slug.startsWith("templix-ai-vs-")
+        ? `${siteConfig.url}/${locale}/compare/${p.slug}`
+        : `${siteConfig.url}/${locale}/blog/${p.slug}`,
     })),
   });
 
@@ -263,7 +265,11 @@ export default async function BlogListingPage({ params, searchParams }: PageProp
                 <TrendingUp className="h-3.5 w-3.5" /> {t.featuredLabel}
               </p>
               <Link
-                href={`/${locale}/blog/${featured.slug}`}
+                href={
+                  featured.slug.startsWith("templix-ai-vs-")
+                    ? `/${locale}/compare/${featured.slug}`
+                    : `/${locale}/blog/${featured.slug}`
+                }
                 className="group relative flex flex-col md:flex-row gap-0 rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
               >
                 {/* Cover Image */}
@@ -335,7 +341,11 @@ export default async function BlogListingPage({ params, searchParams }: PageProp
                   {paginatedPosts.map((post) => (
                     <Link
                       key={post.id}
-                      href={`/${locale}/blog/${post.slug}`}
+                      href={
+                        post.slug.startsWith("templix-ai-vs-")
+                          ? `/${locale}/compare/${post.slug}`
+                          : `/${locale}/blog/${post.slug}`
+                      }
                       className="group flex flex-col rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
                     >
                       {/* Cover image */}

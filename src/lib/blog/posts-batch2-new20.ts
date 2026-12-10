@@ -90,7 +90,7 @@ export const batch2New20Posts: BlogPost[] = [
     keywords: ["invoice template for virtual assistants", "VA billing template", "virtual assistant retainer invoice", "hourly VA invoice"],
     readTime: 5,
     publishedAt: "2026-08-20T09:00:00.000Z",
-    updatedAt: "2026-08-30T10:00:00.000Z",
+    updatedAt: "2026-12-10T00:00:00.000Z",
     featured: false,
     image: "/blog/blog-invoice-template-for-virtual-assistants.jpg",
     content: `
@@ -108,6 +108,8 @@ export const batch2New20Posts: BlogPost[] = [
         <li><strong>Task Grouping:</strong> Group hours by category (e.g., Executive Support: 12 hrs, Lead Research: 8 hrs).</li>
         <li><strong>Software Reference:</strong> Note your tracking tool (Toggl, Clockify, Harvest) and attach or link the audit report.</li>
       </ul>
+
+      <p>Use the <a href="/en/templates/invoices/invoice-timesheet">timesheet invoice template</a> to show the hours for each task, your hourly rate, and the amount the client owes for the week.</p>
 
       <h2>2. Monthly Retainer Invoicing Structure</h2>
       <p>

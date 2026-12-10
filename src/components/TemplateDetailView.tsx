@@ -143,6 +143,14 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
               </p>
             </div>
 
+            {(template.slug === "invoice-plumbing" || template.slug === "invoice-timesheet") && (
+              <a href="#document-preview" className="inline-block text-sm font-medium text-blue-600 dark:text-blue-400 underline underline-offset-4">
+                {template.slug === "invoice-plumbing"
+                  ? "View completed plumbing invoice example"
+                  : "View completed timesheet invoice example"}
+              </a>
+            )}
+
             {/* Free Instant Guest Access Badge */}
             {canEdit !== true && (
               <div className="p-3 rounded-xl border flex items-center justify-between text-xs bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200/80 dark:border-emerald-900/40 text-emerald-800 dark:text-emerald-200">
@@ -241,7 +249,7 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
         </div>
 
         {/* Right side: dynamic live preview paper */}
-        <div className="lg:col-span-7 space-y-4">
+        <div id="document-preview" tabIndex={-1} className="lg:col-span-7 space-y-4 scroll-mt-24">
           <h3 className="font-bold text-xs text-zinc-500 dark:text-zinc-400 uppercase tracking-wider flex items-center gap-1.5">
             <FileText className="h-4 w-4 text-zinc-400" />
             <span>{t.livePreview}</span>

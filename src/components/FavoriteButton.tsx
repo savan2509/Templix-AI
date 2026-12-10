@@ -23,8 +23,11 @@ export default function FavoriteButton({
   const [favorited, setFavorited] = useState(initialFavorited);
   const [loading, setLoading] = useState(false);
 
-  // Keep in sync when the server-rendered value changes or check local storage
+  // Keep in sync when the server-rendered value changes, check local storage,
+  // and hydrate DB favorites for signed-in users client-side so template pages
+  // don't need dynamic server cookies().
   useEffect(() => {
+    let active = true;
     try {
       const stored = JSON.parse(localStorage.getItem("templix_local_favorites") || "[]");
       if (stored.includes(templateSlug)) {
@@ -33,7 +36,25 @@ export default function FavoriteButton({
       }
     } catch {}
     setFavorited(initialFavorited);
-  }, [initialFavorited, templateSlug]);
+
+    if (supabase) {
+      supabase.auth.getSession().then(({ data: { session } }) => {
+        if (!active || !session?.user) return;
+        fetch("/api/favorites")
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (active && Array.isArray(data?.favorites) && data.favorites.includes(templateSlug)) {
+              setFavorited(true);
+            }
+          })
+          .catch(() => {});
+      });
+    }
+
+    return () => {
+      active = false;
+    };
+  }, [initialFavorited, supabase, templateSlug]);
 
   const handleToggle = async (e: React.MouseEvent) => {
     e.preventDefault();

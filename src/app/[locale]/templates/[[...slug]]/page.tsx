@@ -1,3 +1,4 @@
+import { TEMPLATE_UPDATED_AT } from "@/config/template-updates";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -10,7 +11,6 @@ import TemplateThumbnail from "@/components/TemplateThumbnail";
 import Schema from "@/components/seo/Schema";
 import SocialShare from "@/components/SocialShare";
 import FavoriteButton from "@/components/FavoriteButton";
-import { createClient } from "@/lib/supabase/server";
 import { CATEGORIES } from "@/constants";
 import {
   FileText,
@@ -193,10 +193,31 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
       candidates.find((c) => c.length <= 47) ??
       docName;
 
+    const TEMPLATE_SEO_OVERRIDES: Record<string, { metaTitle?: string; description?: string }> = {
+      "invoice-timesheet": {
+        metaTitle: "Free Timesheet Invoice Template for Hourly Work (PDF & Word)",
+        description:
+          "Free timesheet invoice template for hourly billing, contractors, and VAs. Includes daily hours log, hourly rate calculation, and PDF or Word export — no sign-up.",
+      },
+      "invoice-plumbing": {
+        metaTitle: "Free Plumbing Invoice Template (Parts & Labor)",
+        description:
+          "Free plumbing invoice template with itemized parts, labor, and service-call fees. View the completed example, edit online, and export to PDF or Word — no sign-up.",
+      },
+    };
+    const seoOverride = TEMPLATE_SEO_OVERRIDES[template.slug];
+    const cleanSummary = (template.description || "").replace(/\.+$/, "").trim();
+    const formatSuffix = " Edit online and export free to PDF or Word — no sign-up.";
+    const uniqueDescription =
+      seoOverride?.description ??
+      (cleanSummary && cleanSummary.length + 1 + formatSuffix.length <= 160
+        ? `${cleanSummary}.${formatSuffix}`
+        : `Download a free ${baseName.toLowerCase()} template. Editable fields, PDF and Word export, no sign-up and no watermark. Fill it in and send it in minutes.`);
+
     return SEOEngine.generateMetadata({
       title: `${baseName} Template | Customize & Download`,
-      metaTitle,
-      description: `Download a free ${baseName.toLowerCase()} template. Editable fields, PDF and Word export, no sign-up and no watermark. Fill it in and send it in minutes.`,
+      metaTitle: seoOverride?.metaTitle ?? metaTitle,
+      description: uniqueDescription,
       slug: `/templates/${template.categorySlug}/${template.slug}`,
       locale,
       categoryName: template.categoryName,
@@ -288,43 +309,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   }) as Metadata;
 }
 
-// ── Server component wrapper for FavoriteButton ───────────────────────────────
-// Fetches the initial favorite state from Supabase server-side so the button
-// renders with the correct filled/empty heart on first paint (no flicker).
-async function FavoriteButtonWrapper({
-  templateSlug,
-  locale,
-}: {
-  templateSlug: string;
-  locale: string;
-}) {
-  let initialFavorited = false;
-  try {
-    const supabase = await createClient();
-    if (supabase) {
-      const { data: { user } } = await supabase.auth.getUser();
-      if (user) {
-        const { data } = await supabase
-          .from("favorites")
-          .select("id")
-          .eq("user_id", user.id)
-          .eq("template_slug", templateSlug)
-          .single();
-        initialFavorited = !!data;
-      }
-    }
-  } catch {
-    // Silently skip — user simply starts with unfavorited state
-  }
-  return (
-    <FavoriteButton
-      templateSlug={templateSlug}
-      locale={locale}
-      initialFavorited={initialFavorited}
-      size="md"
-    />
-  );
-}
+export const revalidate = 3600;
 
 export default async function TemplatesPage({ params, searchParams }: PageProps) {
   const { locale, slug = [] } = await params;
@@ -397,6 +382,12 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
     }
   }
 
+  // Canonicalize mismatched category slugs on a template detail URL
+  // (e.g. /en/templates/resumes/invoice-plumbing -> /en/templates/invoices/invoice-plumbing).
+  if (slug.length >= 2 && activeTemplate && slug[0] !== activeTemplate.categorySlug) {
+    permanentRedirect(`/${locale}/templates/${activeTemplate.categorySlug}/${activeTemplate.slug}`);
+  }
+
   // Return a real 404 for a garbage top-level path (e.g. /templates/random-xyz)
   // that is neither a known category nor a known template — avoids indexable
   // soft-404 / doorway pages. Valid category listings and their long-tail niche
@@ -452,11 +443,12 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
 
     // Freshness: visible "Updated …" + schema dateModified. Templates skew to
     // current-year ("…2026") searches, so a recent modified date helps.
-    const updatedLabel = new Date(siteConfig.contentUpdated).toLocaleDateString(
+    const updatedAt = TEMPLATE_UPDATED_AT[activeTemplate.slug] ?? siteConfig.contentUpdated;
+    const updatedLabel = new Date(updatedAt).toLocaleDateString(
       INTL_LOCALE[locale as keyof typeof INTL_LOCALE] ?? "en-US",
       { year: "numeric", month: "long" },
     );
-    const templateSchemaWithDate = { ...templateSchemaJson, dateModified: siteConfig.contentUpdated };
+    const templateSchemaWithDate = { ...templateSchemaJson, dateModified: updatedAt };
 
     // HowTo schema built from the "How to use" steps — can win extended SERP
     // real estate for "how to …" template queries.
@@ -532,10 +524,11 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
                     return /\bformats?$/i.test(base) ? base : `${base} ${t.templateNoun}`;
                   })()}
                 </h1>
-                {/* Favorite button — shows correct initial state from server session */}
-                <FavoriteButtonWrapper
+                {/* Favorite button — hydrates signed-in state client-side */}
+                <FavoriteButton
                   templateSlug={activeTemplate.slug}
                   locale={locale}
+                  size="md"
                 />
               </div>
               <p className="text-zinc-500 dark:text-zinc-400 text-sm leading-relaxed">
@@ -818,6 +811,16 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
   // homepage and the sitemap.
   if (categorySlug) {
     templates = templates.filter((t) => t.categorySlug === categorySlug);
+  }
+  if (nicheSlug && !q) {
+    // Surface templates matching this profession/niche first so pages like
+    // /templates/invoices/plumber link prominently to invoice-plumbing.
+    const stem = nicheSlug.replace(/s$/, "").slice(0, 5).toLowerCase();
+    templates = [...templates].sort((a, b) => {
+      const aHit = `${a.slug} ${a.title} ${a.description}`.toLowerCase().includes(stem) ? 1 : 0;
+      const bHit = `${b.slug} ${b.title} ${b.description}`.toLowerCase().includes(stem) ? 1 : 0;
+      return bHit - aHit;
+    });
   }
   if (q) {
     templates = templates.filter(

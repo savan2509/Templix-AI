@@ -17,7 +17,7 @@ interface PageProps {
 }
 
 export async function generateStaticParams(): Promise<{ locale: string; slug: string }[]> {
-  const locales = ["en", "es", "de", "fr", "ar"];
+  const locales = ["en"];
   return locales.flatMap((locale) =>
     comparisonPosts.map((post) => ({ locale, slug: post.slug }))
   );

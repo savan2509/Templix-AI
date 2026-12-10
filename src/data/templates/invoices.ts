@@ -662,34 +662,22 @@ export const invoicesTemplates = [
               { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Amount" }] }] }
             ] },
             { type: "tableRow", content: [
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Week 1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "June 1-3" }] }] },
               { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Inbox management & scheduling" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "40" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,800.00" }] }] }
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "24" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,080.00" }] }] }
             ] },
             { type: "tableRow", content: [
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Week 2" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "June 4-5" }] }] },
               { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Market research & data analysis" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "40" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,800.00" }] }] }
-            ] },
-            { type: "tableRow", content: [
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Week 3" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "CRM data entry & reporting" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "40" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,800.00" }] }] }
-            ] },
-            { type: "tableRow", content: [
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Week 4" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Client communications & support" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "40" }] }] },
-              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,800.00" }] }] }
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "16" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$720.00" }] }] }
             ] }
           ] },
           { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}" }] },
           { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
           { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Total Due: " }, { type: "text", text: "{{total}}" }] },
-          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Note: " }, { type: "text", text: "All 160 logged hours are verified against the project management timesheet export. Payment due within 30 days." }] }
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Note: " }, { type: "text", text: "See the attached timesheet for the daily hours. Payment due within 30 days." }] }
         ]
       }
     }

@@ -35,7 +35,7 @@ interface PageProps {
 // ── Static generation ─────────────────────────────────────────────────────────
 
 export async function generateStaticParams(): Promise<{ locale: string; topic: string }[]> {
-  const locales = ["en", "es", "de", "fr", "ar"];
+  const locales = ["en"];
   return locales.flatMap((locale) =>
     FAQ_TOPIC_SLUGS.map((topic) => ({ locale, topic }))
   );

@@ -1281,12 +1281,12 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
   },
   "invoice-timesheet": {
     hourlyRate: "$45.00",
-    totalHours: "160",
-    subtotal: "$7,200.00",
+    totalHours: "40",
+    subtotal: "$1,800.00",
     tax: "8%",
-    taxAmount: "$576.00",
-    total: "$7,776.00",
-    amountDue: "$7,776.00"
+    taxAmount: "$144.00",
+    total: "$1,944.00",
+    amountDue: "$1,944.00"
   },
   "invoice-milestone": {
     subtotal: "$8,000.00",
@@ -2051,10 +2051,7 @@ export const SLUG_BRAND: Record<string, string> = {
 export const SLUG_EXTRA_DEFAULTS: Record<string, Record<string, string>> = {
   "invoice-timesheet": {
     billingPeriodStart: "June 1, 2026",
-    billingPeriodEnd: "June 5, 2026",
-    // Must match the daily log in the preview table (Mon/Wed/Fri × 8h = 24h),
-    // or the header contradicts the visible rows.
-    totalHours: "24"
+    billingPeriodEnd: "June 5, 2026"
   },
   "invoice-milestone": {
     contractRef: "MSA-2026-0042",

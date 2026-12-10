@@ -80,7 +80,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 // ── Static generation hint ────────────────────────────────────────────────────
 export async function generateStaticParams() {
-  return STATIC_BLOG_POSTS.map((p) => ({ slug: p.slug }));
+  return STATIC_BLOG_POSTS
+    .filter((p) => !p.slug.startsWith("templix-ai-vs-"))
+    .map((p) => ({ locale: "en", slug: p.slug }));
 }
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
@@ -758,7 +760,11 @@ export default async function BlogArticlePage({ params }: PageProps) {
                     {related.map((rel) => (
                       <Link
                         key={rel.id}
-                        href={`/${locale}/blog/${rel.slug}`}
+                        href={
+                          rel.slug.startsWith("templix-ai-vs-")
+                            ? `/${locale}/compare/${rel.slug}`
+                            : `/${locale}/blog/${rel.slug}`
+                        }
                         className="group block space-y-1"
                       >
                         <p className="text-sm font-semibold text-zinc-800 dark:text-zinc-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors line-clamp-2 leading-snug">
@@ -789,7 +795,11 @@ export default async function BlogArticlePage({ params }: PageProps) {
                 .map((p) => (
                   <Link
                     key={p.id}
-                    href={`/${locale}/blog/${p.slug}`}
+                    href={
+                      p.slug.startsWith("templix-ai-vs-")
+                        ? `/${locale}/compare/${p.slug}`
+                        : `/${locale}/blog/${p.slug}`
+                    }
                     className="group flex flex-col rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 overflow-hidden hover:shadow-md hover:-translate-y-0.5 transition-all"
                   >
                     <div className="relative aspect-[16/9] w-full overflow-hidden">

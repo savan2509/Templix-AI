@@ -477,6 +477,62 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
         "Yes, both, free and with no sign-up. The exported file carries no watermark, so you can send it to a client or your accountant exactly as it appears in the preview.",
     },
   ],
+  "invoice-plumbing": [
+    {
+      question: "What should a plumbing invoice include?",
+      answer:
+        "A complete plumbing invoice lists your business name, license number if required, customer name and service address, invoice number, service date, due date, a description of the problem diagnosed, itemized parts with quantities, labor hours or flat-rate repair charges, any service-call fee, tax, total due, and your workmanship warranty terms.",
+    },
+    {
+      question: "How do plumbers show parts and labor on an invoice?",
+      answer:
+        "Keep parts and labor on separate lines so homeowners and property managers can see exact material costs alongside diagnostic, hydro-jetting, or pipe-repair labor. Separating them reduces billing questions and helps commercial clients categorize maintenance expenses.",
+    },
+    {
+      question: "Should I list a service-call fee separately?",
+      answer:
+        "Yes. Showing the call-out or diagnostic fee as its own line—and noting if it is credited toward an approved repair—prevents disputes and sets clear pricing expectations before work begins.",
+    },
+    {
+      question: "Can I customize and download this plumbing invoice as PDF or Word?",
+      answer:
+        "Yes. Edit the parts, labor rates, warranty period, and tax percentage directly on this page and export a print-ready PDF or editable Word file with no sign-up and no watermark.",
+    },
+  ],
+  "invoice-timesheet": [
+    {
+      question: "What is a timesheet invoice used for?",
+      answer:
+        "A timesheet invoice bills a client for logged hours by combining a summary invoice—with invoice number, billing period, hourly rate, tax, and total due—with a period-by-period breakdown of tasks and hours worked.",
+    },
+    {
+      question: "How should I format hours and rates on a timesheet invoice?",
+      answer:
+        "List each work period or date range, summarize the tasks completed, show the hours logged (rounded consistently to 0.1 or 0.25 hours), and multiply by your hourly rate so the client can verify the subtotal in seconds.",
+    },
+    {
+      question: "Do I need to attach a daily time log?",
+      answer:
+        "For retainers, virtual assistant work, and multi-week contractor engagements, referencing or attaching a daily log exported from Toggl, Harvest, or Clockify speeds up accounts-payable approval and eliminates follow-up questions.",
+    },
+    {
+      question: "Is this timesheet invoice template free to export?",
+      answer:
+        "Yes. Customize your billing period, hourly rate, logged hours, and tax rate online, then download a clean PDF or editable Word document with no account and no watermark.",
+    },
+  ],
+  "invoice-contractor": [
+    {
+      question: "How do contractors separate materials, labor, and progress payments?",
+      answer:
+        "Itemize materials with quantities, list trade labor by hours or scope stage, and show any prior deposits or retainage deductions on separate lines so the client can reconcile the net balance due against the contract.",
+    },
+    {
+      question: "Can I edit tax and payment terms on this contractor invoice?",
+      answer:
+        "Yes. Every line item, tax percentage, and payment term is editable in the browser, and you can export to PDF or Word with no sign-up.",
+    },
+  ],
   "invoice-proforma": [
     {
       question: "What is a proforma invoice?",

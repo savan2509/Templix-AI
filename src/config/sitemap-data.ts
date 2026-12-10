@@ -1,3 +1,4 @@
+import { TEMPLATE_UPDATED_AT } from "./template-updates";
 import { MetadataRoute } from "next";
 import { STATIC_BLOG_POSTS } from "@/lib/blog-data";
 import { comparisonPosts } from "@/lib/blog/posts-comparisons";
@@ -72,9 +73,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
 
   // ── Deduplicated Template detail pages ──────────────────────────────────────
+  // Exclude slugs that 301-redirect to a merged equivalent so sitemap.xml never
+  // advertises redirecting URLs to Googlebot.
+  const RETIRED_TEMPLATE_SLUGS = new Set(["freelance-contract", "residential-lease-agreement"]);
   const seenTemplates = new Set<string>();
   const templateEntries = allFallbackTemplates
     .filter((t) => {
+      if (RETIRED_TEMPLATE_SLUGS.has(t.slug)) return false;
       const key = `${t.categorySlug}/${t.slug}`;
       if (seenTemplates.has(key)) return false;
       seenTemplates.add(key);
@@ -82,6 +87,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
     .map((t) =>
       entry(`/templates/${t.categorySlug}/${t.slug}`, {
+        lastModified: safeDate(TEMPLATE_UPDATED_AT[t.slug]),
         changeFrequency: "weekly",
         priority: 0.75,
         images: [`${baseUrl}/cat-${t.categorySlug}-cover.jpg`],
@@ -118,15 +124,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entry(`/templates/${category}/${niche}`, { changeFrequency: "weekly", priority: 0.8 })
     ),
 
-    // Blog articles
-    ...STATIC_BLOG_POSTS.map((post) =>
-      entry(`/blog/${post.slug}`, {
-        lastModified: safeDate(post.updatedAt ?? post.publishedAt),
-        changeFrequency: "monthly",
-        priority: 0.7,
-        images: post.image ? [`${baseUrl}${post.image}`] : undefined,
-      })
-    ),
+    // Blog articles (exclude comparisonPosts which live canonically under /compare/)
+    ...STATIC_BLOG_POSTS
+      .filter((post) => !post.slug.startsWith("templix-ai-vs-"))
+      .map((post) =>
+        entry(`/blog/${post.slug}`, {
+          lastModified: safeDate(post.updatedAt ?? post.publishedAt),
+          changeFrequency: "monthly",
+          priority: 0.7,
+          images: post.image ? [`${baseUrl}${post.image}`] : undefined,
+        })
+      ),
 
     // Software Comparison pages
     ...comparisonPosts.map((post) =>
