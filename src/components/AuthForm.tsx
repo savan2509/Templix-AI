@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
+import { trackCTAClick } from "@/lib/analytics";
 import {
   Sparkles,
   Mail,
@@ -30,9 +31,10 @@ interface Props {
   /** Where to send the user after a successful sign-in (e.g. back to the editor
    * they were gated from). Must be an internal path; falls back to the dashboard. */
   next?: string;
+  initialTab?: Tab;
 }
 
-export default function AuthForm({ locale, googleEnabled = false, next }: Props) {
+export default function AuthForm({ locale, googleEnabled = false, next, initialTab = "signin" }: Props) {
   const router = useRouter();
   // Memoised: an unstable client would retrigger the confirmation poll below.
   const supabase = useMemo(() => createClient(), []);
@@ -41,7 +43,7 @@ export default function AuthForm({ locale, googleEnabled = false, next }: Props)
   // internal path to prevent open-redirects) or the dashboard by default.
   const dest = next && next.startsWith("/") && !next.startsWith("//") ? next : `/${locale}/dashboard`;
 
-  const [tab, setTab] = useState<Tab>("signin");
+  const [tab, setTab] = useState<Tab>(initialTab);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
@@ -108,13 +110,14 @@ export default function AuthForm({ locale, googleEnabled = false, next }: Props)
     const cookieVal = encodeURIComponent(JSON.stringify(userData));
     document.cookie = `templix_guest_session=${cookieVal}; path=/; max-age=31536000; SameSite=Lax`;
 
-    setSuccess(isSignUpAction ? `Welcome ${userName}! Account created successfully.` : `Welcome back ${userName}! Signing you in...`);
+    setSuccess(isSignUpAction ? `Welcome ${userName}! Account created successfully.` : `Welcome back ${userName}! Opening workspace...`);
     setLoading(true);
+    trackCTAClick(isSignUpAction ? "auth_local_signup" : "auth_local_signin", dest);
 
     setTimeout(() => {
       router.push(dest);
       router.refresh();
-    }, 600);
+    }, 350);
   };
 
   // Google OAuth via Supabase. Redirects out to Google and comes back to
@@ -507,6 +510,22 @@ export default function AuthForm({ locale, googleEnabled = false, next }: Props)
           </p>
         </form>
       )}
+
+      {/* Fast browser-workspace option so visitors can customize & export right away */}
+      <div className="mt-5 pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-2 text-center">
+        <button
+          id="btn-instant-workspace"
+          type="button"
+          disabled={loading}
+          onClick={() => activateLocalSession("workspace@templix.local", "Guest Creator", false)}
+          className="w-full py-2.5 px-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-zinc-50 hover:bg-zinc-100 dark:bg-zinc-800/60 dark:hover:bg-zinc-800 text-xs font-semibold text-zinc-700 dark:text-zinc-200 transition-colors disabled:opacity-50"
+        >
+          Continue with Instant Local Workspace (No Email Wait)
+        </button>
+        <p className="text-[11px] text-zinc-400 dark:text-zinc-500">
+          Saves edits in this browser for immediate PDF & Word export.
+        </p>
+      </div>
     </div>
   );
 }

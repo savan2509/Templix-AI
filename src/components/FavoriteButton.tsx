@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { createClient } from "@/lib/supabase/client";
+import { loadLocalFavorites, setLocalFavorite } from "@/lib/local-workspace";
 import { Heart } from "lucide-react";
 
 interface Props {
@@ -11,8 +12,8 @@ interface Props {
   size?: "sm" | "md";
 }
 
-// Heart button that toggles a template as a favorite.
-// Requires Supabase auth — redirects to login if not signed in.
+// Heart button that toggles a template as a favorite (Supabase synced when
+// authenticated with Supabase, with seamless local-workspace fallback).
 export default function FavoriteButton({
   templateSlug,
   locale: _locale,
@@ -23,19 +24,10 @@ export default function FavoriteButton({
   const [favorited, setFavorited] = useState(initialFavorited);
   const [loading, setLoading] = useState(false);
 
-  // Keep in sync when the server-rendered value changes, check local storage,
-  // and hydrate DB favorites for signed-in users client-side so template pages
-  // don't need dynamic server cookies().
   useEffect(() => {
     let active = true;
-    try {
-      const stored = JSON.parse(localStorage.getItem("templix_local_favorites") || "[]");
-      if (stored.includes(templateSlug)) {
-        setFavorited(true);
-        return;
-      }
-    } catch {}
-    setFavorited(initialFavorited);
+    const locallyFavorited = loadLocalFavorites().includes(templateSlug);
+    setFavorited(locallyFavorited || initialFavorited);
 
     if (supabase) {
       supabase.auth.getSession().then(({ data: { session } }) => {
@@ -43,7 +35,9 @@ export default function FavoriteButton({
         fetch("/api/favorites")
           .then((r) => (r.ok ? r.json() : null))
           .then((data) => {
-            if (active && Array.isArray(data?.favorites) && data.favorites.includes(templateSlug)) {
+            if (!active || !Array.isArray(data?.favorites)) return;
+            const inDb = data.favorites.includes(templateSlug);
+            if (inDb) {
               setFavorited(true);
             }
           })
@@ -60,37 +54,25 @@ export default function FavoriteButton({
     e.preventDefault();
     e.stopPropagation();
 
-    // Check if guest user session is active
-    const isGuest = typeof window !== "undefined" && Boolean(localStorage.getItem("templix_guest_user"));
+    const isGuest =
+      typeof window !== "undefined" && Boolean(localStorage.getItem("templix_guest_user"));
 
-    // If Supabase not configured or guest user, use client-side favorites
+    const toggleLocally = () => {
+      const nextState = !favorited;
+      setLocalFavorite(templateSlug, nextState);
+      setFavorited(nextState);
+    };
+
     if (!supabase || isGuest) {
-      try {
-        const stored = JSON.parse(localStorage.getItem("templix_local_favorites") || "[]");
-        let updated: string[];
-        if (stored.includes(templateSlug)) {
-          updated = stored.filter((s: string) => s !== templateSlug);
-          setFavorited(false);
-        } else {
-          updated = [...stored, templateSlug];
-          setFavorited(true);
-        }
-        localStorage.setItem("templix_local_favorites", JSON.stringify(updated));
-      } catch {}
+      toggleLocally();
       return;
     }
 
-    const { data: { user } } = await supabase.auth.getUser();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
     if (!user) {
-      // Auto-favorite in local storage and allow immediate bookmarking
-      try {
-        const stored = JSON.parse(localStorage.getItem("templix_local_favorites") || "[]");
-        const updated = stored.includes(templateSlug)
-          ? stored.filter((s: string) => s !== templateSlug)
-          : [...stored, templateSlug];
-        localStorage.setItem("templix_local_favorites", JSON.stringify(updated));
-        setFavorited(updated.includes(templateSlug));
-      } catch {}
+      toggleLocally();
       return;
     }
 
@@ -101,25 +83,24 @@ export default function FavoriteButton({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ templateSlug }),
       });
+      if (!res.ok) {
+        toggleLocally();
+        return;
+      }
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error);
-      setFavorited(data.favorited);
+      const next = Boolean(data.favorited);
+      setLocalFavorite(templateSlug, next);
+      setFavorited(next);
     } catch {
-      // Silently keep local state consistent
+      toggleLocally();
     } finally {
       setLoading(false);
     }
   };
 
-  // Sized up: the old 3.5/4 heart in a 7/9 box was hard to see and a small
-  // touch target (well under the ~44px recommended minimum on the detail page).
   const iconSize = size === "sm" ? "h-5 w-5" : "h-6 w-6";
-  const btnSize = size === "sm"
-    ? "h-10 w-10 rounded-xl"
-    : "h-12 w-12 rounded-2xl";
+  const btnSize = size === "sm" ? "h-10 w-10 rounded-xl" : "h-12 w-12 rounded-2xl";
 
-  // Rendered on the server too: returning null until mount made the heart pop in
-  // late (and vanish entirely on cards that only reveal it on hover).
   return (
     <button
       id={`favorite-btn-${templateSlug}`}
@@ -134,7 +115,9 @@ export default function FavoriteButton({
       } ${loading ? "opacity-60 cursor-not-allowed scale-95" : "hover:scale-110 active:scale-95"}`}
     >
       <Heart
-        className={`${iconSize} transition-all duration-200 ${favorited ? "fill-red-500 stroke-red-500" : "fill-transparent"}`}
+        className={`${iconSize} transition-all duration-200 ${
+          favorited ? "fill-red-500 stroke-red-500" : "fill-transparent"
+        }`}
       />
     </button>
   );

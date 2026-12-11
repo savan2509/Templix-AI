@@ -254,6 +254,51 @@ body {
   color: rgb(82 82 91);
   font-style: italic;
 }
+.ProseMirror table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+.ProseMirror th,
+.ProseMirror td {
+  border: 1px solid rgb(228 228 231);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  min-width: 72px;
+}
+.ProseMirror th {
+  background-color: rgb(244 244 245);
+  font-weight: 700;
+}
+.ProseMirror .selectedCell {
+  background-color: rgb(239 246 255);
+}
+.ProseMirror hr {
+  border: none;
+  border-top: 1px solid rgb(228 228 231);
+  margin: 1.25rem 0;
+}
+
+@media print {
+  nav,
+  footer,
+  [data-editor-print-hide] {
+    display: none !important;
+  }
+  .editor-workspace-root {
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+  .ProseMirror {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+}
 
 /* ─── Hide scrollbar utility (used by horizontal filter strips) ──────────────── */
 .scrollbar-none { scrollbar-width: none; -ms-overflow-style: none; }

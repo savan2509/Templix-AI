@@ -1,8 +1,5 @@
 import { redirect } from "next/navigation";
-import { cookies } from "next/headers";
-import { auth } from "@/auth";
-import { parseGuestSessionCookie } from "@/lib/guest-session";
-import { createClient } from "@/lib/supabase/server";
+import { getAuthenticatedAppUser, resolveDbUserId } from "@/lib/auth-user";
 import { db, isDbOnline } from "@/lib/db";
 import EditorCanvas from "@/features/editor/components/EditorCanvas";
 
@@ -24,18 +21,12 @@ interface PageProps {
 export default async function EditorRoutePage({ params, searchParams }: PageProps) {
   const { locale, docId } = await params;
   const resolvedSearchParams = await searchParams;
-  const session = await auth();
-  const supabase = await createClient();
-  const { data: { user: sbUser } } = supabase
-    ? await supabase.auth.getUser()
-    : { data: { user: null } };
-  const cookieStore = await cookies();
-  const guestUserId = parseGuestSessionCookie(cookieStore.get("templix_guest_session")?.value)?.id;
+  const user = await getAuthenticatedAppUser();
 
-  const userId = sbUser?.id || session?.user?.id || guestUserId;
   const isNew = docId === "new";
+  const isLocalDoc = docId.startsWith("local_");
 
-  if (!userId) {
+  if (!user) {
     const qs = new URLSearchParams();
     Object.entries(resolvedSearchParams).forEach(([k, v]) => {
       if (v !== undefined) qs.set(k, v);
@@ -50,14 +41,13 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
     content: [
       {
         type: "paragraph",
-        content: [{ type: "text", text: "Start writing your document here..." }]
-      }
-    ]
+        content: [{ type: "text", text: "Start writing your document here..." }],
+      },
+    ],
   };
 
   let prefills: Record<string, string> = {};
 
-  // Extract variables prefills from searchParams query
   Object.entries(resolvedSearchParams).forEach(([key, val]) => {
     if (key.startsWith("field_") && val) {
       prefills[key.replace("field_", "")] = val;
@@ -71,16 +61,16 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
     if (isDbOnline && process.env.DATABASE_URL) {
       try {
         const dbTemplate = await db.template.findUnique({
-          where: { slug: templateSlug }
+          where: { slug: templateSlug },
         });
         if (dbTemplate) {
           selectedTemplate = {
             slug: dbTemplate.slug,
             title: dbTemplate.title,
-            content: dbTemplate.content as any
+            content: dbTemplate.content as any,
           };
         }
-      } catch (_err) {
+      } catch {
         console.warn("DB template load bypass in editor.");
       }
     }
@@ -92,15 +82,15 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
       // absent from the URL (like computed taxAmount) never render raw {{...}}.
       prefills = { ...getTemplateValues(selectedTemplate), ...prefills };
     }
-  } else {
-    // Load existing document from DB
-    if (isDbOnline && process.env.DATABASE_URL && userId) {
+  } else if (!isLocalDoc) {
+    const dbUserId = await resolveDbUserId(user, false);
+    if (dbUserId) {
       try {
         const doc = await db.document.findFirst({
           where: {
             id: docId,
-            userId,
-          }
+            userId: dbUserId,
+          },
         });
 
         if (doc) {
@@ -109,7 +99,7 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
         } else {
           redirect(`/${locale}/dashboard`);
         }
-      } catch (_err) {
+      } catch {
         redirect(`/${locale}/dashboard`);
       }
     } else {
@@ -123,7 +113,7 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
       initialTitle={initialTitle}
       initialContent={initialContent}
       prefills={prefills}
-      isLoggedIn={Boolean(userId)}
+      isLoggedIn={true}
     />
   );
 }

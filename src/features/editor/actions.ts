@@ -1,56 +1,120 @@
 "use server";
 
-import { auth } from "@/auth";
-import { db } from "@/lib/db";
+import crypto from "node:crypto";
 import { revalidatePath } from "next/cache";
+import { db, isDbOnline } from "@/lib/db";
+import { getAuthenticatedAppUser, resolveDbUserId } from "@/lib/auth-user";
+import { getRewritePrompt, PromptVersion } from "./prompts";
+
+export interface SaveDocumentResult {
+  success: boolean;
+  id?: string;
+  storage?: "db" | "local";
+  error?: string;
+}
 
 export async function saveDocumentAction(
   docId: string,
   title: string,
-  content: any
-): Promise<{ success: boolean; id?: string }> {
+  content: any,
+  locale = "en"
+): Promise<SaveDocumentResult> {
   try {
-    const session = await auth();
-
-    // Login is disabled: without an account/database there is nothing to persist
-    // to, so treat save as a successful no-op (the document lives in the editor).
-    if (!session?.user?.id || !process.env.DATABASE_URL) {
-      return { success: true };
+    const user = await getAuthenticatedAppUser();
+    if (!user) {
+      return { success: false, error: "Please sign in to save documents." };
     }
 
-    // Check if docId is "new" - if so, create a new record
-    const isNew = docId.startsWith("new") || docId === "new-doc-temp";
+    const safeTitle = (title || "").trim() || "Untitled Document";
+    const isNew = !docId || docId === "new" || docId.startsWith("new-");
+    const isLocalId = docId.startsWith("local_");
 
-    if (isNew) {
-      const doc = await db.document.create({
-        data: {
-          title,
-          content: content as any,
-          userId: session.user.id
+    if (!isLocalId && isDbOnline && process.env.DATABASE_URL) {
+      const dbUserId = await resolveDbUserId(user, true);
+      if (dbUserId) {
+        if (isNew) {
+          const doc = await db.document.create({
+            data: {
+              title: safeTitle,
+              content: content as any,
+              userId: dbUserId,
+            },
+          });
+          revalidatePath(`/${locale}/dashboard`);
+          return { success: true, id: doc.id, storage: "db" };
         }
-      });
-      revalidatePath("/en/dashboard");
-      return { success: true, id: doc.id };
-    } else {
-      await db.document.update({
-        where: {
-          id: docId,
-          userId: session.user.id
-        },
-        data: {
-          title,
-          content: content as any
+
+        const updated = await db.document.updateMany({
+          where: {
+            id: docId,
+            userId: dbUserId,
+          },
+          data: {
+            title: safeTitle,
+            content: content as any,
+          },
+        });
+
+        if (updated.count > 0) {
+          revalidatePath(`/${locale}/dashboard`);
+          return { success: true, id: docId, storage: "db" };
         }
-      });
-      return { success: true, id: docId };
+
+        const created = await db.document.create({
+          data: {
+            title: safeTitle,
+            content: content as any,
+            userId: dbUserId,
+          },
+        });
+        revalidatePath(`/${locale}/dashboard`);
+        return { success: true, id: created.id, storage: "db" };
+      }
     }
+
+    // Offline / local workspace fallback: persist cleanly under a local_ id
+    // managed by EditorCanvas & DashboardWorkspace in the user's browser.
+    const localId = isLocalId
+      ? docId
+      : `local_${crypto.randomBytes(6).toString("hex")}`;
+    return { success: true, id: localId, storage: "local" };
   } catch (error) {
     console.error("Failed to execute saveDocumentAction Server Action:", error);
-    return { success: false };
+    return { success: false, error: "Could not save document right now." };
   }
 }
 
-import { getRewritePrompt, PromptVersion } from "./prompts";
+export async function duplicateDocumentAction(
+  docId: string,
+  locale = "en"
+): Promise<{ success: boolean; id?: string; error?: string }> {
+  try {
+    const user = await getAuthenticatedAppUser();
+    if (!user) return { success: false, error: "Sign in required." };
+    if (!isDbOnline || !process.env.DATABASE_URL) {
+      return { success: false, error: "Database unavailable." };
+    }
+    const dbUserId = await resolveDbUserId(user, false);
+    if (!dbUserId) return { success: false, error: "Account record not found." };
+
+    const existing = await db.document.findFirst({
+      where: { id: docId, userId: dbUserId },
+    });
+    if (!existing) return { success: false, error: "Document not found." };
+
+    const copy = await db.document.create({
+      data: {
+        title: `${existing.title} (Copy)`,
+        content: existing.content as any,
+        userId: dbUserId,
+      },
+    });
+    revalidatePath(`/${locale}/dashboard`);
+    return { success: true, id: copy.id };
+  } catch {
+    return { success: false, error: "Failed to duplicate document." };
+  }
+}
 
 export async function rewriteTextAction(
   text: string,
@@ -58,12 +122,10 @@ export async function rewriteTextAction(
   tone: string = "professional"
 ): Promise<{ success: boolean; result?: string; error?: string }> {
   try {
-    // Login is disabled: the AI assistant is available to everyone. It runs a
-    // real rewrite when GEMINI_API_KEY is set, otherwise a local stub.
     const apiKey = process.env.GEMINI_API_KEY;
     if (!apiKey) {
       console.warn("No GEMINI_API_KEY defined, running simulated response rewrite.");
-      const cleanText = text.replace(/<\/?[^>]+(>|$)/g, ""); // Strip html tags for simple simulated return
+      const cleanText = text.replace(/<\/?[^>]+(>|$)/g, "");
       const simulatedText = `[AI ${tone} rewrite stub (Prompt ${version})] ${cleanText}`;
       return { success: true, result: simulatedText };
     }
@@ -79,10 +141,10 @@ export async function rewriteTextAction(
       body: JSON.stringify({
         contents: [
           {
-            parts: [{ text: promptText }]
-          }
-        ]
-      })
+            parts: [{ text: promptText }],
+          },
+        ],
+      }),
     });
 
     if (!res.ok) {

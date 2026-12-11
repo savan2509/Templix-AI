@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { cookies } from "next/headers";
 import { Sparkles, FileText, Star, Zap } from "lucide-react";
-import { auth } from "@/auth";
-import { parseGuestSessionCookie } from "@/lib/guest-session";
-import { createClient } from "@/lib/supabase/server";
+import { getAuthenticatedAppUser } from "@/lib/auth-user";
 import { getEnabledOAuthProviders } from "@/lib/supabase/providers";
+import { allFallbackTemplates } from "@/data/templates-fallback";
 import AuthForm from "@/components/AuthForm";
 
 export const metadata: Metadata = {
@@ -37,20 +35,27 @@ const features = [
 
 export default async function LoginPage({ params, searchParams }: Props) {
   const { locale } = await params;
-  const { next } = await searchParams;
+  const { next, tab } = await searchParams;
   const dest = safeNext(next, locale);
+  const initialTab = tab === "signup" ? "signup" : "signin";
 
   // Already signed in → skip the form and go where they were headed (the page
   // that gated them, via ?next=) or the dashboard.
-  const supabase = await createClient();
-  if (supabase) {
-    const { data: { user } } = await supabase.auth.getUser();
-    if (user) redirect(dest);
+  if (await getAuthenticatedAppUser()) redirect(dest);
+
+  // If the visitor clicked "Customize in Editor" on a template, extract its title
+  // so the login screen reminds them exactly which document opens after sign-in.
+  let pendingTemplateTitle: string | null = null;
+  if (next && next.includes("template=")) {
+    try {
+      const parsed = new URL(next, "https://templix.local");
+      const slug = parsed.searchParams.get("template");
+      if (slug) {
+        const matched = allFallbackTemplates.find((t) => t.slug === slug);
+        pendingTemplateTitle = matched?.title ?? slug.replace(/-/g, " ");
+      }
+    } catch {}
   }
-  const naSession = await auth();
-  if (naSession?.user) redirect(dest);
-  const cookieStore = await cookies();
-  if (parseGuestSessionCookie(cookieStore.get("templix_guest_session")?.value)) redirect(dest);
 
   // Only offer OAuth buttons for providers that are actually enabled — a
   // disabled one redirects the user to a raw Supabase JSON error page.
@@ -114,8 +119,8 @@ export default async function LoginPage({ params, searchParams }: Props) {
       </div>
 
       {/* ── Right panel: auth form ─────────────────────────────────────── */}
-      <div className="flex-1 flex flex-col items-center justify-center overflow-y-auto px-6 py-8 bg-zinc-50 dark:bg-zinc-950">
-        <div className="w-full max-w-md">
+      <div className="flex-1 flex flex-col items-center overflow-y-auto px-6 py-6 bg-zinc-50 dark:bg-zinc-950">
+        <div className="w-full max-w-md my-auto">
           {/* Mobile logo */}
           <Link
             href={`/${locale}`}
@@ -128,15 +133,28 @@ export default async function LoginPage({ params, searchParams }: Props) {
           </Link>
 
           {/* Card */}
-          <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl shadow-xl p-6 sm:p-8">
-            <div className="mb-6">
-              <h2 className="text-2xl font-black text-zinc-900 dark:text-white tracking-tight">Welcome back</h2>
+          <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl shadow-xl p-6 sm:p-7">
+            {pendingTemplateTitle && (
+              <div className="mb-4 rounded-xl border border-blue-200/80 dark:border-blue-900/50 bg-blue-50/70 dark:bg-blue-950/30 px-3.5 py-2.5 text-xs">
+                <p className="font-bold text-blue-800 dark:text-blue-200 truncate">
+                  Unlocking: {pendingTemplateTitle}
+                </p>
+                <p className="text-blue-700/80 dark:text-blue-300/80 mt-0.5">
+                  Your edits are kept — sign in to open the full editor and export PDF or Word.
+                </p>
+              </div>
+            )}
+
+            <div className="mb-5">
+              <h2 className="text-2xl font-black text-zinc-900 dark:text-white tracking-tight">
+                {pendingTemplateTitle ? "Sign in to edit & export" : "Welcome back"}
+              </h2>
               <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-                Sign in to your account or create a new one.
+                Sign in to your account or create a free workspace in seconds.
               </p>
             </div>
 
-            <AuthForm locale={locale} googleEnabled={providers.google} next={next} />
+            <AuthForm locale={locale} googleEnabled={providers.google} next={next} initialTab={initialTab} />
           </div>
 
           {/* Footer */}

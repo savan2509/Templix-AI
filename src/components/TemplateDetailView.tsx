@@ -6,6 +6,8 @@ import DocumentPaper from "./DocumentPaper";
 import { getTemplateValues } from "@/features/templates/sample-values";
 import { getDictionary } from "@/lib/i18n";
 import { createClient } from "@/lib/supabase/client";
+import { parseGuestSessionCookie } from "@/lib/guest-session";
+import { trackCTAClick } from "@/lib/analytics";
 import { aiFillTemplateAction } from "@/features/tools/ai-actions";
 import SocialShare from "./SocialShare";
 import { siteConfig } from "@/config/site";
@@ -57,29 +59,40 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
         ? t.qualityAudit
         : t.qualityStandard;
 
+  const defaultFieldValues = getTemplateValues(template);
+
   // Initialize form state for the template's declared fields (shared sample values).
-  const [fieldValues, setFieldValues] = useState<Record<string, string>>(() =>
-    getTemplateValues(template)
-  );
+  const [fieldValues, setFieldValues] = useState<Record<string, string>>(defaultFieldValues);
 
   // User auth state:
   //   null  → auth resolving
-  //   true  → signed in (unlimited usage)
+  //   true  → signed in (Supabase or local guest session cookie)
   //   false → signed out / guest preview; editing requires sign-in
   const [canEdit, setCanEdit] = useState<boolean | null>(null);
 
   useEffect(() => {
+    const hasGuestCookie = () => {
+      const match = document.cookie
+        .split(";")
+        .map((c) => c.trim())
+        .find((c) => c.startsWith("templix_guest_session="));
+      if (!match) return false;
+      const raw = match.slice("templix_guest_session=".length);
+      return Boolean(parseGuestSessionCookie(raw));
+    };
+
+    const guestActive = hasGuestCookie() || Boolean(localStorage.getItem("templix_guest_user") && hasGuestCookie());
     const supabase = createClient();
     if (!supabase) {
-      setCanEdit(true);
+      setCanEdit(guestActive);
       return;
     }
     let active = true;
     supabase.auth.getUser().then(({ data: { user } }) => {
-      if (active) setCanEdit(!!user);
+      if (active) setCanEdit(Boolean(user) || guestActive);
     });
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
-      setCanEdit(!!session?.user);
+      setCanEdit(Boolean(session?.user) || hasGuestCookie());
     });
     return () => {
       active = false;
@@ -116,11 +129,14 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
   const getEditorUrl = () => {
     const params = new URLSearchParams();
     params.set("template", template.slug);
+    // Serialize only modified fields — /editor/new already layers sample defaults
+    // underneath, so keeping defaults out keeps redirect URLs short and clean.
     Object.entries(fieldValues).forEach(([k, v]) => {
-      params.set(`field_${k}`, v);
+      if (v && v !== defaultFieldValues[k]) {
+        params.set(`field_${k}`, v);
+      }
     });
-    const editorUrl = `/${locale}/editor/new?${params.toString()}`;
-    return editorUrl;
+    return `/${locale}/editor/new?${params.toString()}`;
   };
 
   return (
@@ -206,16 +222,17 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
             <div className="pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-3">
               <a
                 href={getEditorUrl()}
+                onClick={() => trackCTAClick("customize_in_editor", template.slug)}
                 className="btn-shimmer w-full h-12 bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white font-semibold text-sm rounded-xl shadow-md shadow-blue-500/20 flex items-center justify-center gap-1.5 transition-all active:scale-98 cursor-pointer"
               >
                 <PenTool className="h-4 w-4" />
-                <span>{t.customizeInEditor}</span>
+                <span>{canEdit === true ? t.customizeInEditor : "Sign In & Customize in Editor"}</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </a>
-              <p className="text-[10px] text-center text-zinc-400">
+              <p className="text-[11px] text-center text-zinc-500 dark:text-zinc-400">
                 {canEdit === true
-                  ? "Unlimited free document creations enabled for your account"
-                  : "Preview free. Sign in to edit the document and export PDF or Word."}
+                  ? "Opens directly in full editor — export clean PDF or Word (.docx) anytime."
+                  : "Free preview — sign in or use quick local workspace to edit & export PDF/Word."}
               </p>
 
               {/* Social Share Component */}
