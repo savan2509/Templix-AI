@@ -534,6 +534,54 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
         "Yes. Every line item, tax percentage, and payment term is editable in the browser, and you can export to PDF or Word after signing in.",
     },
   ],
+  "invoice-blank": [
+    {
+      question: "What can I use a blank invoice template for?",
+      answer:
+        "A blank invoice template works for any product sale, consulting fee, or service job where you want standard invoice numbers, dates, itemized rows, tax calculation, and payment instructions without industry-specific fields getting in the way.",
+    },
+    {
+      question: "How do I edit and export this blank invoice?",
+      answer:
+        "Enter your company, client, dates, and payment terms in the preview fields, then click Customize in Editor and sign in to adjust line items and export a watermark-free PDF or Word document.",
+    },
+  ],
+  "invoice-simple": [
+    {
+      question: "What makes a simple invoice template effective?",
+      answer:
+        "A clean one-page simple invoice keeps only the essentials—invoice number, due date, sender and client details, concise service rows, subtotal, tax, and amount due—so clients can verify and approve payment immediately.",
+    },
+    {
+      question: "Can I download this simple invoice as PDF or Word?",
+      answer:
+        "Yes. Preview your details live on this page, then sign in to open the editor and export to PDF or editable Word (.docx) with no watermark.",
+    },
+  ],
+  "invoice-handyman": [
+    {
+      question: "How should a handyman invoice show service calls, labor, and materials?",
+      answer:
+        "List the service-call or diagnostic visit on its own line, separate repair tasks and hourly labor from hardware and parts, and note your workmanship warranty period so homeowners know exactly what they are paying for.",
+    },
+    {
+      question: "Can I include the job property address on this handyman invoice?",
+      answer:
+        "Yes. The template includes a dedicated property address field, which is especially helpful when billing landlords, realtors, or property managers across multiple units.",
+    },
+  ],
+  "invoice-independent-contractor": [
+    {
+      question: "What should an independent contractor invoice include for 1099 clients?",
+      answer:
+        "Include your legal or business name matching your W-9, client billing details, contract or PO reference, dates, scope summary, itemized hours or deliverables, reimbursable expenses, tax treatment, and ACH or wire instructions.",
+    },
+    {
+      question: "Should independent contractors charge sales tax on invoices?",
+      answer:
+        "Sales tax rules vary by state and service type—many consulting and contract services are 0% taxed while certain deliverables or materials may be taxable. Set the tax field to 0% or your applicable local rate before sending.",
+    },
+  ],
   "invoice-proforma": [
     {
       question: "What is a proforma invoice?",
@@ -558,6 +606,40 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
   ],
 };
 
+/** Extracts distinct section headings and table headers from the document AST. */
+function extractStructure(editorState?: { content?: any[] }): {
+  sections: string[];
+  columns: string[];
+} {
+  const sections: string[] = [];
+  const columns: string[] = [];
+  const skipHeading = /^(from|bill to|prepared by|date|summary)$/i;
+  const textOf = (node: any): string => {
+    if (!node) return "";
+    if (node.type === "text") return node.text || "";
+    if (Array.isArray(node.content)) return node.content.map(textOf).join("");
+    return "";
+  };
+
+  for (const node of editorState?.content ?? []) {
+    if (node.type === "heading" && (node.attrs?.level === 2 || node.attrs?.level === 3)) {
+      const heading = textOf(node).replace(/\s+/g, " ").trim();
+      if (heading && !skipHeading.test(heading) && !sections.includes(heading)) {
+        sections.push(heading);
+      }
+    } else if (node.type === "table") {
+      const firstRow = node.content?.[0];
+      for (const cell of firstRow?.content ?? []) {
+        const col = textOf(cell).replace(/\s+/g, " ").trim();
+        if (col && !columns.includes(col)) {
+          columns.push(col);
+        }
+      }
+    }
+  }
+  return { sections, columns };
+}
+
 /** Unique, per-template on-page copy. */
 export function getTemplateCopy(template: {
   slug?: string;
@@ -565,36 +647,65 @@ export function getTemplateCopy(template: {
   description?: string;
   categorySlug?: string;
   categoryName?: string;
-  content?: { fields?: string[] };
+  content?: { fields?: string[]; editorState?: { content?: any[] } };
 }): TemplateCopy {
   const frame = frameFor(template.categorySlug);
   const focused = SEARCH_TEMPLATE_CONTENT[template.slug ?? ""];
   const name = baseName(template.title);
   const lower = noun(template.title);
 
-  // The field list is genuinely different for every template, which is what
-  // keeps these pages from reading as 180 copies of one another.
+  // The field list and document structure are genuinely different for every
+  // template, which keeps these pages from reading as identical clones.
   const fields = (template.content?.fields ?? []).map(humanizeField);
+  const { sections, columns } = extractStructure(template.content?.editorState);
+  const sectionText = sections.slice(0, 4).join(", ");
+  const columnText = columns.slice(0, 4).join(", ");
+  const descClean = (template.description ?? "").replace(/\.+$/, "").trim();
 
   const intro =
     `This free ${lower} template is a ready-to-use document you can fill in, ` +
     `export and send today. ${template.description ?? ""} ` +
+    (sectionText ? `Its pre-built layout covers ${sectionText}. ` : "") +
     `Use it to ${frame.purpose}. Every field is editable, the preview updates as you type, ` +
     `and the finished file downloads as PDF or Word with no watermark after signing in to the editor.`;
+
+  const dynamicAudience = [
+    descClean
+      ? `${descClean} — ready to customize and preview before exporting`
+      : `Teams and individuals preparing a ${lower} with structured fields`,
+    ...frame.audience.slice(1),
+  ];
+
+  const dynamicSteps = [
+    fields.length >= 2
+      ? `Fill in the key fields (${fields.slice(0, 4).join(", ")}) in the preview form to update the ${lower} live.`
+      : frame.steps[0],
+    columnText
+      ? `Sign in to open the editor and replace the sample table rows (${columnText}) with your own figures.`
+      : frame.steps[1],
+    ...frame.steps.slice(2),
+  ];
+
+  const dynamicTips = [
+    sectionText
+      ? `Review every section in your ${lower} (${sectionText}) so nothing in the sample copy is left unchanged.`
+      : frame.tips[0],
+    ...frame.tips.slice(1),
+  ];
 
   return {
     intro: focused?.intro ?? intro.replace(/\s+/g, " ").trim(),
     whoForHeading: `Who this ${lower} template is for`,
-    whoFor: focused?.audience ?? frame.audience,
+    whoFor: focused?.audience ?? dynamicAudience,
     includedHeading: `What's included in this ${lower} template`,
     included:
       fields.length > 0
         ? fields
         : ["Every section pre-formatted and ready to edit"],
     howToHeading: `How to use this ${lower} template`,
-    howTo: focused?.steps ?? frame.steps,
+    howTo: focused?.steps ?? dynamicSteps,
     tipsHeading: `${name}: mistakes to avoid`,
-    tips: focused?.tips ?? frame.tips,
+    tips: focused?.tips ?? dynamicTips,
   };
 }
 

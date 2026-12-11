@@ -73,7 +73,7 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
   },
   "invoice-freelancer": {
     metaTitle: "Free Freelancer Invoice Template (PDF & Word)",
-    description: "Free freelancer invoice template for flat-rate projects, milestones and client deliverables. Preview the $4,250.00 sample; sign in to edit and export PDF or Word.",
+    description: "Free freelancer invoice template for flat-rate projects, milestones and deliverables. Preview the $4,250.00 sample; sign in to edit and export PDF or Word.",
     intro: "Use this freelancer invoice template to bill flat-rate projects, design deliverables and development milestones clearly. The worked sample breaks down four deliverables totaling $4,250.00 before tax ($4,590.00 with 8% sample tax) and lists your payment method and due date. Customize the preview fields here, then sign in to edit the document and export PDF or Word.",
     audience: [
       "Independent freelancers, designers and web developers billing flat-rate projects",

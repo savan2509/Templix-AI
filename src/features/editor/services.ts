@@ -45,9 +45,11 @@ export async function exportToDocx(docJson: any, title: string) {
           node.content?.map((rowNode: any) => {
             const cells =
               rowNode.content?.map((cellNode: any) => {
-                // Table cell content mapping
+                // Collect every paragraph and text run in the cell
                 const cellText =
-                  cellNode.content?.[0]?.content?.[0]?.text || "";
+                  cellNode.content
+                    ?.map((p: any) => p.content?.map((c: any) => c.text || "").join("") || "")
+                    .join(" ") || "";
                 return new TableCell({
                   children: [new Paragraph({ text: cellText })],
                 });
@@ -108,8 +110,19 @@ export async function exportToPdf(docJson: any, title: string) {
   const margin = 50;
   const usableWidth = width - margin * 2;
 
+  // Standard Helvetica only encodes WinAnsi characters; map common symbols
+  // like ₹ and strip unsupported code points so PDF export never throws.
+  const sanitizePdfText = (input: string) =>
+    (input || "")
+      .replace(/₹/g, "Rs. ")
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[\u201C\u201D]/g, '"')
+      .replace(/\u2192/g, "->")
+      .replace(/\u2713|\u2714|\u2705/g, "[ok]")
+      .replace(/[^\x20-\x7E\xA0-\xFF]/g, "");
+
   // Title draw
-  page.drawText(title.toUpperCase(), {
+  page.drawText(sanitizePdfText(title.toUpperCase()), {
     x: margin,
     y: yPosition,
     size: 20,
@@ -121,7 +134,7 @@ export async function exportToPdf(docJson: any, title: string) {
   // Helper function to draw wrapped text
   const drawTextWrapped = (text: string, fontSize: number, isBold: boolean) => {
     const font = isBold ? helveticaBoldFont : helveticaFont;
-    const words = text.split(" ");
+    const words = sanitizePdfText(text).split(" ");
     let line = "";
     
     for (let i = 0; i < words.length; i++) {
@@ -173,7 +186,7 @@ export async function exportToPdf(docJson: any, title: string) {
       }
 
       if (node.type === "heading") {
-        const text = node.content?.map((c: any) => c.text).join("") || "";
+        const text = sanitizePdfText(node.content?.map((c: any) => c.text || "").join("") || "");
         const level = node.attrs?.level || 1;
         const fontSize = level === 1 ? 16 : 13;
         
@@ -188,7 +201,7 @@ export async function exportToPdf(docJson: any, title: string) {
       } 
       else if (node.type === "paragraph") {
         // Simple text runs join
-        const text = node.content?.map((c: any) => c.text).join("") || "";
+        const text = node.content?.map((c: any) => c.text || "").join("") || "";
         if (text.trim()) {
           drawTextWrapped(text, 10, false);
         } else {
@@ -197,8 +210,10 @@ export async function exportToPdf(docJson: any, title: string) {
       } 
       else if (node.type === "bulletList") {
         node.content?.forEach((li: any) => {
-          const text = li.content?.[0]?.content?.[0]?.text || "";
-          page.drawText("•", {
+          const text = sanitizePdfText(
+            li.content?.map((p: any) => p.content?.map((c: any) => c.text || "").join("") || "").join(" ") || ""
+          );
+          page.drawText("-", {
             x: margin,
             y: yPosition,
             size: 10,
@@ -233,9 +248,11 @@ export async function exportToPdf(docJson: any, title: string) {
         yPosition -= 12;
 
         node.content?.forEach((row: any) => {
-          const rowText = row.content?.map((cell: any) => {
-            return cell.content?.[0]?.content?.[0]?.text || "";
-          }).join(" | ");
+          const rowText = sanitizePdfText(
+            row.content?.map((cell: any) =>
+              cell.content?.map((p: any) => p.content?.map((c: any) => c.text || "").join("") || "").join(" ") || ""
+            ).join(" | ") || ""
+          );
           
           page.drawText(rowText, {
             x: margin + 10,

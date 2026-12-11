@@ -69,9 +69,11 @@ const RAW_STATIC_BLOG_POSTS: BlogPost[] = [
     tags: ["invoice", "freelancer", "billing", "PDF", "template"],
     readTime: 9,
     publishedAt: "2026-06-01",
+    updatedAt: "2026-12-11",
     featured: true,
     image: "/blog/blog-invoice-freelancers.jpg",
     content: `
+<p>Ready to bill a client? Start directly from our <a href="/en/templates/invoices/invoice-freelancer">freelancer invoice template</a> for milestone and flat-rate projects, the <a href="/en/templates/invoices/invoice-timesheet">timesheet invoice template</a> for weekly logged hours, or a <a href="/en/templates/invoices/invoice-simple">simple invoice template</a> for one-off retainers.</p>
 <h2>What Is a Freelance Invoice?</h2>
 <p>A freelance invoice is a <strong>formal billing document</strong> a self-employed professional sends to a client after completing work. It records the services provided, the agreed price, and the payment deadline — giving both parties a clear, legal record of the transaction. A proper billing system not only protects your cash flow but also elevates your brand status in the eyes of corporate clients.</p>
 

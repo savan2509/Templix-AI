@@ -842,7 +842,7 @@
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-freelancer</loc>
-    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -896,13 +896,13 @@
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-plumbing</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-timesheet</loc>
-    <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -1035,6 +1035,30 @@
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-credit-note</loc>
     <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-blank</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-self-employed</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-handyman</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-independent-contractor</loc>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -3290,7 +3314,7 @@
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/invoice-simple</loc>
-    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -4358,7 +4382,7 @@
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/blog/best-invoice-templates-for-freelancers</loc>
-    <lastmod>2026-06-01T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-11T00:00:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

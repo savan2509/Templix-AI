@@ -97,5 +97,37 @@ export const insights1: Record<string, TemplateInsight> = {
       "Many contracts hold back a retention or holdback amount from each milestone (commonly a small percentage) that is released only at project completion or after an acceptance period. Reflect it on the invoice: bill the milestone, then subtract the retained portion and note the accumulating retention balance, for example \"Milestone amount $10,000; retention held 10% (-$1,000); net due $9,000; retention to date $2,500.\"",
       "Tie every milestone invoice back to the governing agreement. A line such as \"Per Master Services Agreement dated 2026-03-15, Milestone 2 as defined in Schedule A\" links the payment to the contractually defined deliverable and its acceptance criteria. That reference is what makes the invoice enforceable and prevents arguments over whether a milestone was actually met."
     ]
+  },
+  "invoice-blank": {
+    heading: "Using a blank invoice template across products and services",
+    paragraphs: [
+      "A blank invoice template works best when you keep the structural backbone fixed—invoice number, issue date, due date, sender and client details, itemized table, tax line and payment instructions—while adapting the line rows to whatever you delivered. Leaving those standard elements in predictable spots makes it easy for any client accounts-payable clerk to process on first pass.",
+      "Do not leave sample rows or generic labels in the finished bill. Replace placeholder descriptions with specific quantities, unit prices and delivery dates so the client can reconcile the invoice against an email quote or purchase order without writing back.",
+      "If you collect sales tax, VAT or GST, keep the tax rate and tax amount on their own lines below the subtotal rather than folding tax into unit prices. If your business is not registered for tax, set the tax row to 0% or remove it in the editor before exporting."
+    ]
+  },
+  "invoice-self-employed": {
+    heading: "What sole proprietors should include on a self-employed invoice",
+    paragraphs: [
+      "As a sole proprietor or self-employed professional, your invoice establishes who performed the work, how payment should be routed, and what tax treatment applies. Using your legal name or registered DBA alongside a clean sequential invoice number avoids delays when a corporate accounting team enters you as a vendor.",
+      "Keep descriptions concise but concrete: pair each service name with the billing month, deliverable, or engagement reference that matches what you originally quoted.",
+      "Attach the finished PDF to a short email naming the invoice number and due date in the subject line, and list your preferred payment instructions (ACH, wire, card, or UPI) directly beneath the total."
+    ]
+  },
+  "invoice-handyman": {
+    heading: "Itemizing service calls, labor and hardware on a handyman invoice",
+    paragraphs: [
+      "Homeowners and property managers expect a handyman invoice to separate the diagnostic or service-call visit from hourly repair labor and hardware supplies. Listing the trip charge, each repair task, and materials like fasteners, caulk or replacement hinges prevents misunderstandings at the door.",
+      "Record the service property address separately when invoicing landlords or short-term rental hosts who manage multiple units. Matching each bill to a unit number and service date speeds up reimbursement and year-end maintenance tracking.",
+      "Include a brief workmanship warranty line (for example 90 days on labor, with hardware covered by manufacturer terms) and specify payment expectations clearly before leaving the job site."
+    ]
+  },
+  "invoice-independent-contractor": {
+    heading: "1099-ready invoicing for independent contractors",
+    paragraphs: [
+      "An independent contractor invoice should reference the governing contractor agreement or purchase order so the client's finance team can file it under vendor payouts cleanly. Keep your legal or business name consistent with the W-9 or tax registration record you provided at onboarding.",
+      "Separate contracted service fees from approved reimbursable expenses such as travel, materials or software licenses. Many accounting departments code consulting labor and pass-through expenses to different budgets and expect receipts for expenses.",
+      "When services are exempt from sales tax in your jurisdiction, show tax as 0% or omit the tax charge cleanly in the editor and list your ACH or wire details alongside a clear Net 15 or Net 30 due date."
+    ]
   }
 };

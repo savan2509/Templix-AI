@@ -19,27 +19,42 @@ export class TemplateEngine {
 
   /**
    * Replaces dynamic variables in the content with values from the prefill dictionary.
+   * Walks AST text nodes when given a JSON document so quotes, backslashes, or
+   * newlines in user values never corrupt JSON structure.
    */
   static renderTemplate(content: any, prefills: Record<string, string>): any {
     if (!content) return content;
-    const rawText = typeof content === "string" ? content : JSON.stringify(content);
-    let renderedText = rawText;
 
-    Object.entries(prefills).forEach(([key, val]) => {
-      // If val is empty, leave a placeholder marker
-      const replacement = val !== undefined && val !== "" ? val : `[${key}]`;
-      renderedText = renderedText.replace(new RegExp(`\\{\\{${key}\\}\\}`, "g"), replacement);
-    });
+    const replaceText = (text: string): string =>
+      text.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, (_match, key: string) => {
+        if (Object.prototype.hasOwnProperty.call(prefills, key)) {
+          const val = prefills[key];
+          return val !== undefined && val !== "" ? val : `[${key}]`;
+        }
+        return `[${key}]`;
+      });
 
     if (typeof content === "string") {
-      return renderedText;
+      return replaceText(content);
     }
 
-    try {
-      return JSON.parse(renderedText);
-    } catch (e) {
-      console.warn("TemplateEngine failed to parse rendered JSON, returning original content block", e);
-      return content;
-    }
+    const walk = (node: any): any => {
+      if (Array.isArray(node)) {
+        return node.map(walk);
+      }
+      if (node && typeof node === "object") {
+        const copy: Record<string, any> = { ...node };
+        if (typeof copy.text === "string") {
+          copy.text = replaceText(copy.text);
+        }
+        if (Array.isArray(copy.content)) {
+          copy.content = walk(copy.content);
+        }
+        return copy;
+      }
+      return node;
+    };
+
+    return walk(content);
   }
 }

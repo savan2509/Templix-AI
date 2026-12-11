@@ -188,19 +188,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
       candidates.find((c) => c.length <= 47) ??
       docName;
 
-    const TEMPLATE_SEO_OVERRIDES: Record<string, { metaTitle?: string; description?: string }> = {
-      "invoice-timesheet": {
-        metaTitle: "Free Timesheet Invoice Template for Hourly Work (PDF & Word)",
-        description:
-          "Free timesheet invoice template with daily hours, hourly rates and a worked example. Preview online; sign in to edit and export PDF or Word.",
-      },
-      "invoice-plumbing": {
-        metaTitle: "Free Plumbing Invoice Template (Parts & Labor)",
-        description:
-          "Free plumbing invoice template with parts, labor and service-call fees. Preview the example; sign in to edit and export PDF or Word.",
-      },
-    };
-    const seoOverride = SEARCH_TEMPLATE_CONTENT[template.slug] ?? TEMPLATE_SEO_OVERRIDES[template.slug];
+    const seoOverride = SEARCH_TEMPLATE_CONTENT[template.slug];
     const cleanSummary = (template.description || "").replace(/\.+$/, "").trim();
     const formatSuffix = " Sign in to edit and export free to PDF or Word.";
     const uniqueDescription =
@@ -629,7 +617,9 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
               </section>
               {SEARCH_TEMPLATE_CONTENT[activeTemplate.slug] && (
                 <section className="space-y-3">
-                  <h2 className="text-xl font-bold text-zinc-900 dark:text-white">Continue planning your event</h2>
+                  <h2 className="text-xl font-bold text-zinc-900 dark:text-white">
+                    {SEARCH_TEMPLATE_CONTENT[activeTemplate.slug].relatedHeading ?? "Continue planning your event"}
+                  </h2>
                   <ul className="space-y-2">
                     {SEARCH_TEMPLATE_CONTENT[activeTemplate.slug].related.map((resource) => (
                       <li key={resource.path}>
@@ -1037,6 +1027,30 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
 
             {/* Right Main Content Area */}
             <div className="lg:col-span-3 space-y-8">
+              {/* Featured template callout on profession landing pages */}
+              {profession && paginatedTemplates.length > 0 && (
+                <div className="p-4 sm:p-5 rounded-2xl border border-blue-200/80 dark:border-blue-900/60 bg-blue-50/60 dark:bg-blue-950/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div className="space-y-1">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+                      Recommended {profession.profession} Template
+                    </span>
+                    <p className="text-sm font-bold text-zinc-900 dark:text-white">
+                      {paginatedTemplates[0].title}
+                    </p>
+                    <p className="text-xs text-zinc-600 dark:text-zinc-400">
+                      {paginatedTemplates[0].description}
+                    </p>
+                  </div>
+                  <Link
+                    href={`/${locale}/templates/${paginatedTemplates[0].categorySlug}/${paginatedTemplates[0].slug}`}
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shrink-0 transition-colors"
+                  >
+                    <span>Open Template &amp; Example</span>
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
+              )}
+
               {/* Role & Industry Variants Pill Bar */}
               {categorySlug && getProfessionsByCategory(categorySlug).length > 0 && (
                 <div className="p-4 border border-zinc-200 dark:border-zinc-800 rounded-2xl bg-white dark:bg-zinc-900 shadow-xs space-y-2.5">

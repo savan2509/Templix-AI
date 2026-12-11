@@ -1304,6 +1304,48 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
     total: "$685.80",
     amountDue: "$685.80"
   },
+  "invoice-blank": {
+    subtotal: "$650.00",
+    tax: "8%",
+    taxAmount: "$52.00",
+    total: "$702.00",
+    amountDue: "$702.00",
+    paymentMethod: "Bank Transfer (ACH) or Card",
+    paymentTerms: "Net 30"
+  },
+  "invoice-self-employed": {
+    subtotal: "$1,400.00",
+    tax: "8%",
+    taxAmount: "$112.00",
+    total: "$1,512.00",
+    amountDue: "$1,512.00",
+    paymentTerms: "Net 15"
+  },
+  "invoice-handyman": {
+    serviceDate: "2026-07-02",
+    dueDate: "2026-07-17",
+    problemDescription: "Drywall hole repair, interior door realignment and weatherstripping replacement",
+    partsUsed: "Joint compound, drywall patch kit, hinges & weatherstripping",
+    partsCost: "$120.00",
+    laborCost: "$500.00",
+    subtotal: "$620.00",
+    tax: "8%",
+    taxAmount: "$49.60",
+    total: "$669.60",
+    amountDue: "$669.60",
+    warrantyPeriod: "90 days on workmanship"
+  },
+  "invoice-independent-contractor": {
+    contractRef: "ICA-2026-019",
+    projectScope: "Independent operational consulting and field coordination deliverables",
+    subtotal: "$3,100.00",
+    tax: "0%",
+    taxAmount: "$0.00",
+    total: "$3,100.00",
+    amountDue: "$3,100.00",
+    paymentMethod: "ACH Direct Deposit",
+    paymentTerms: "Net 30"
+  },
   // India — GST tax invoice. 50,000 taxable + 9% CGST + 9% SGST = 59,000.
   // Intra-state supply, so IGST is nil; swap to 18% IGST for inter-state.
   "invoice-gst": {
@@ -2053,6 +2095,10 @@ export const SLUG_BRAND: Record<string, string> = {
   // New quotations
   "quotation-security-services": "GuardWell Security Services",
   "quotation-amc": "TechCare IT Solutions",
+  "invoice-blank": "Northstar Business Services",
+  "invoice-self-employed": "ClearLine Studio",
+  "invoice-handyman": "Oakwood Home Repairs",
+  "invoice-independent-contractor": "Summit Advisory Contractors",
 };
 
 export const SLUG_EXTRA_DEFAULTS: Record<string, Record<string, string>> = {

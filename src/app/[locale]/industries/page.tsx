@@ -144,17 +144,17 @@ export default async function IndustriesPage({ params }: IndustriesHubProps) {
           {/* Trust Banner */}
           <div className="rounded-3xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/60 p-8 md:p-12 text-center space-y-4">
             <h3 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white">
-              Compliant, Professional & 100% Free
+              Structured, Editable &amp; Free to Preview
             </h3>
             <p className="text-sm text-zinc-500 dark:text-zinc-400 max-w-2xl mx-auto">
-              Every document is verified for format accuracy and includes export to PDF, Word DOCX, and live browser editing with our AI document assistant.
+              Preview industry templates free in your browser, then sign in to edit text in the AI document editor and export PDF or Word DOCX with no watermark.
             </p>
             <div className="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-zinc-600 dark:text-zinc-300">
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-500" /> No Registration Required
+                <CheckCircle2 className="h-4 w-4 text-emerald-500" /> Free Browser Preview
               </span>
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-500" /> Instant PDF & DOCX Export
+                <CheckCircle2 className="h-4 w-4 text-emerald-500" /> PDF &amp; DOCX Export
               </span>
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="h-4 w-4 text-emerald-500" /> Commercial Use Allowed

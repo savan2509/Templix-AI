@@ -84,7 +84,7 @@ export default async function ServicesHubPage({ params }: PageProps) {
             AI Document &amp; Content Writing Services
           </h1>
           <p className="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            Generate, customize, and export professional business documents in seconds. Powered by client-side browser engines and AI assistance — 100% free with no sign-up required.
+            Generate, customize, and export professional business documents in minutes. Preview templates free online, then sign in to edit with AI and export PDF or Word.
           </p>
         </div>
 
@@ -101,8 +101,8 @@ export default async function ServicesHubPage({ params }: PageProps) {
           <div className="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-sm">
             <CheckCircle className="h-6 w-6 text-green-600 dark:text-green-400 shrink-0" />
             <div>
-              <p className="font-bold text-sm text-zinc-900 dark:text-white">ATS &amp; Tax Compliant</p>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400">HRXML &amp; GST/VAT rules</p>
+              <p className="font-bold text-sm text-zinc-900 dark:text-white">Structured Layouts</p>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">ATS &amp; GST/VAT tax fields</p>
             </div>
           </div>
 
@@ -117,8 +117,8 @@ export default async function ServicesHubPage({ params }: PageProps) {
           <div className="flex items-center gap-3 p-4 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-sm">
             <Clock className="h-6 w-6 text-purple-600 dark:text-purple-400 shrink-0" />
             <div>
-              <p className="font-bold text-sm text-zinc-900 dark:text-white">No Account Needed</p>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400">Zero mandatory sign-up</p>
+              <p className="font-bold text-sm text-zinc-900 dark:text-white">Free Preview &amp; Export</p>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">Sign in to edit &amp; export</p>
             </div>
           </div>
         </div>

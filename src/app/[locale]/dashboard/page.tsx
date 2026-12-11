@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { revalidatePath } from "next/cache";
 import { cookies } from "next/headers";
+import { parseGuestSessionCookie } from "@/lib/guest-session";
 import { allFallbackTemplates } from "@/data/templates-fallback";
 
 interface SavedDoc { id: string; title: string; updatedAt: Date }
@@ -49,13 +50,7 @@ export default async function DashboardPage({ params }: DashboardProps) {
   const naSession = await auth();
 
   const cookieStore = await cookies();
-  const guestCookie = cookieStore.get("templix_guest_session");
-  let guestUser: any = null;
-  if (guestCookie?.value) {
-    try {
-      guestUser = JSON.parse(decodeURIComponent(guestCookie.value));
-    } catch {}
-  }
+  const guestUser = parseGuestSessionCookie(cookieStore.get("templix_guest_session")?.value);
 
   const user = sbUser
     ? {
@@ -74,14 +69,7 @@ export default async function DashboardPage({ params }: DashboardProps) {
           name: naSession.user.name ?? null,
           role: (naSession.user.role as string) || "USER",
         }
-      : guestUser
-        ? {
-            id: guestUser.id || "guest-user",
-            email: guestUser.email || "creator@templix-ai.local",
-            name: guestUser.name || "Guest Creator",
-            role: "USER",
-          }
-        : null;
+      : guestUser;
 
   if (!user) {
     redirect(`/${locale}/login`);

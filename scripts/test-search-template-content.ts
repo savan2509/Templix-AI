@@ -4,6 +4,8 @@ import { getTemplateDefaults, getTemplateValues } from "../src/features/template
 import { collectTemplateTokens } from "../src/features/templates/field-fallbacks";
 import { SEARCH_TEMPLATE_CONTENT } from "../src/features/templates/search-content";
 import { getTemplateCopy, getTemplateFaqs } from "../src/features/templates/template-content";
+import { getProfessionContent } from "../src/features/templates/profession-content";
+import { TemplateEngine } from "../src/features/templates/engine";
 import { getCategoryFaqs } from "../src/data/faq-category";
 import { generateProductSchema } from "../src/data/schemas/product";
 import { SEOEngine } from "../src/services/seo";
@@ -39,8 +41,14 @@ for (const [slug, copy] of Object.entries(SEARCH_TEMPLATE_CONTENT)) {
   assert.ok(copy.description.length <= 160, `${slug}: oversized meta description`);
   for (const link of copy.related) {
     if (link.path.startsWith("/templates/")) {
-      const target = find(link.path.split("/").at(-1)!);
-      assert.equal(link.path, `/templates/${target.categorySlug}/${target.slug}`);
+      const parts = link.path.split("/").filter(Boolean);
+      const cat = parts[1];
+      const targetSlug = parts[2];
+      const isProfession = Boolean(getProfessionContent(cat, targetSlug));
+      if (!isProfession) {
+        const target = find(targetSlug);
+        assert.equal(link.path, `/templates/${target.categorySlug}/${target.slug}`);
+      }
     } else {
       assert.ok(STATIC_BLOG_POSTS.some((post) => `/blog/${post.slug}` === link.path));
     }
@@ -51,6 +59,24 @@ const event = getTemplateValues(find("event-proposal"));
 for (const field of ["eventObjective", "successMeasures", "eventSchedule", "budgetNotes", "clientResponsibilities"]) {
   assert.ok(event[field].length > 40, `Event proposal needs useful ${field}`);
 }
+
+// Verify new market-gap templates reconcile cleanly and render distinct copy.
+for (const slug of ["invoice-blank", "invoice-self-employed", "invoice-simple", "invoice-handyman", "invoice-independent-contractor"]) {
+  const tpl = find(slug);
+  const vals = getTemplateValues(tpl);
+  for (const token of collectTemplateTokens(tpl)) {
+    assert.ok(vals[token]?.trim(), `${slug}: unresolved ${token}`);
+  }
+  const copy = getTemplateCopy(tpl);
+  assert.ok(copy.whoFor[0] !== getTemplateCopy(find("invoice-small-business")).whoFor[0], `${slug}: expected distinct copy`);
+}
+
+// Verify TemplateEngine safely handles quotes, backslashes, and newlines in prefills.
+const rendered = TemplateEngine.renderTemplate(
+  { type: "doc", content: [{ type: "paragraph", content: [{ type: "text", text: "Hello {{clientName}}" }] }] },
+  { clientName: 'Acme "Pro" \\ Co.\nSuite 200' },
+);
+assert.equal(rendered.content[0].content[0].text, 'Hello Acme "Pro" \\ Co.\nSuite 200');
 
 const cateringSchema = JSON.stringify(SEOEngine.generateTemplateSchema({
   title: "Catering Invoice Template",

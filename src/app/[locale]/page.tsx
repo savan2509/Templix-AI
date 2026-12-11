@@ -92,9 +92,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     ar: "قوالب مجانية: فواتير وسير ذاتية وعقود",
   };
   
-  // Kept strictly under 155 characters to avoid SERP truncation while highlighting no sign-up.
+  // Kept strictly under 155 characters to avoid SERP truncation while keeping account requirements accurate.
   const descriptions = {
-    en: "Create free invoices, resumes, contracts and proposals in minutes. Customize online with AI and export to PDF or Word — 100% free with no sign-up.",
+    en: "Create free invoices, resumes, contracts and proposals in minutes. Preview online, then sign in to customize with AI and export PDF or Word.",
     es: "Crea facturas, currículums y contratos gratis en minutos. Personaliza con IA y exporta a PDF o Word — 100% gratis y sin registro.",
     de: "Kostenlose Rechnungen, Lebensläufe und Verträge in Minuten erstellen. Mit KI anpassen und als PDF oder Word exportieren — ohne Registrierung.",
     fr: "Créez factures, CV et contrats gratuits en quelques minutes. Personnalisez avec l'IA et exportez en PDF ou Word — sans inscription.",
@@ -564,7 +564,7 @@ export default async function HomePage({ params }: PageProps) {
             <div className="text-center space-y-4 max-w-3xl mx-auto">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-xs font-semibold text-emerald-800 dark:text-emerald-300 shadow-xs hover:scale-105 transition-transform duration-300">
                 <ShieldCheck className="h-4 w-4 animate-bounce-subtle text-emerald-600 dark:text-emerald-400" />
-                <span>Verified Editorial & Security Standards</span>
+                <span>Document Structure &amp; Privacy Standards</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">
                 {t.complianceHeading}
@@ -655,7 +655,7 @@ export default async function HomePage({ params }: PageProps) {
                   Built to Professional Drafting Standards
                 </h2>
                 <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  Every template across our 530+ catalog is engineered for instant client trust, ATS compliance, and tax calculation precision.
+                  Every template across our 530+ catalog is formatted for clean client billing, single-column ATS parsing, and clear tax breakdowns.
                 </p>
               </div>
               <Link

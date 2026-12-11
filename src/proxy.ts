@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 import { PRODUCTION_URL } from "@/config/site";
+import { parseGuestSessionCookie } from "@/lib/guest-session";
 import { ALL_MASTER_LANDING_SLUGS } from "@/lib/landing-page-data";
 
 // Locale prefixes the app still recognizes in incoming URLs. Only `en` is served;
@@ -116,15 +117,22 @@ export default async function proxy(req: NextRequest) {
     return NextResponse.redirect(callback);
   }
 
-  // ── Supabase Session Refresh ────────────────────────────────────────────────
+  // ── Session Detection (Supabase, NextAuth, or Guest Workspace Cookie) ─────
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   const hasSupabaseCookie = req.cookies.getAll().some((c) => c.name.startsWith("sb-"));
+  const hasGuestCookie = Boolean(parseGuestSessionCookie(req.cookies.get("templix_guest_session")?.value));
+  const hasNextAuthCookie = req.cookies
+    .getAll()
+    .some((c) => /^(?:__Secure-)?(?:authjs|next-auth)\.session-token/.test(c.name) && Boolean(c.value));
 
   let sessionChecked = false;
   let hasUser = false;
 
-  if (supabaseUrl && supabaseKey) {
+  if (hasGuestCookie || hasNextAuthCookie) {
+    hasUser = true;
+    sessionChecked = true;
+  } else if (supabaseUrl && supabaseKey) {
     if (!hasSupabaseCookie) {
       // No auth cookie present (e.g. Googlebot or anonymous visitor) — skip
       // network call to Supabase while still knowing the visitor is signed out.
@@ -156,6 +164,11 @@ export default async function proxy(req: NextRequest) {
         // Continue if Supabase is unreachable
       }
     }
+  } else {
+    // Neither NextAuth, guest session, nor Supabase credentials are active:
+    // visitor is signed out, so protected editor routes redirect cleanly to login.
+    sessionChecked = true;
+    hasUser = false;
   }
 
   const VALID_BARE_ROUTES = [

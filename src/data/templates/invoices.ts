@@ -1984,6 +1984,247 @@ export const invoicesTemplates = [
         ]
       }
     }
+  },
+  {
+    id: "invoice-blank",
+    slug: "invoice-blank",
+    title: "Blank Invoice Template",
+    description: "Clean blank invoice template with universal line-item rows, subtotal, tax and payment details ready to customize for any product or service.",
+    isPremium: false,
+    categorySlug: "invoices",
+    categoryName: "Invoices",
+    content: {
+      title: "Blank Invoice Template",
+      fields: ["companyName", "companyAddress", "companyEmail", "clientName", "clientAddress", "invoiceNumber", "invoiceDate", "dueDate", "subtotal", "tax", "taxAmount", "total", "amountDue", "paymentMethod", "paymentTerms"],
+      layout: {
+        header: "INVOICE",
+        footer: "Thank you for your business. Please include the invoice number with your payment."
+      },
+      styles: { primaryColor: "#1d4ed8", secondaryColor: "#1e3a8a", layoutVariant: 0, headingStyle: 0 },
+      editorState: {
+        type: "doc",
+        content: [
+          { type: "heading", attrs: { level: 1 }, content: [{ type: "text", text: "INVOICE" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Invoice #: " }, { type: "text", text: "{{invoiceNumber}}   Issue Date: {{invoiceDate}}   Due Date: {{dueDate}}" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "From" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{companyName}} — {{companyAddress}} ({{companyEmail}})" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Bill To" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{clientName}} — {{clientAddress}}" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Itemized Charges" }] },
+          { type: "table", content: [
+            { type: "tableRow", content: [
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Description" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Qty" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Unit Price" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Amount" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Primary service or deliverable" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$250.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$250.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Additional work or product units" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "2" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$150.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$300.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Materials or reimbursable expenses" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$100.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$100.00" }] }] }
+            ] }
+          ] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Total Due: " }, { type: "text", text: "{{total}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Payment Instructions: " }, { type: "text", text: "{{paymentMethod}} — {{paymentTerms}}." }] }
+        ]
+      }
+    }
+  },
+  {
+    id: "invoice-self-employed",
+    slug: "invoice-self-employed",
+    title: "Self-Employed Invoice Template",
+    description: "Clean self-employed invoice template for sole proprietors and solo professionals with business contact, tax details and payment terms.",
+    isPremium: false,
+    categorySlug: "invoices",
+    categoryName: "Invoices",
+    content: {
+      title: "Self-Employed Invoice Template",
+      fields: ["companyName", "companyEmail", "clientName", "clientEmail", "invoiceNumber", "invoiceDate", "dueDate", "subtotal", "tax", "taxAmount", "total", "amountDue", "paymentTerms"],
+      layout: {
+        header: "SELF-EMPLOYED INVOICE",
+        footer: "Payment due per terms above. Thank you for your business."
+      },
+      styles: { primaryColor: "#0f766e", secondaryColor: "#134e4a", layoutVariant: 1, headingStyle: 1 },
+      editorState: {
+        type: "doc",
+        content: [
+          { type: "heading", attrs: { level: 1 }, content: [{ type: "text", text: "SELF-EMPLOYED INVOICE" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Invoice #: " }, { type: "text", text: "{{invoiceNumber}}   Date: {{invoiceDate}}   Due: {{dueDate}}" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "From (Sole Proprietor)" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{companyName}} ({{companyEmail}})" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Bill To" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{clientName}} ({{clientEmail}})" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Services Summary" }] },
+          { type: "table", content: [
+            { type: "tableRow", content: [
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Service" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Qty" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Amount" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Client advisory & strategy support" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$800.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Document review & preparation" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "2" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$400.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Project coordination" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$200.00" }] }] }
+            ] }
+          ] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Amount Due: " }, { type: "text", text: "{{total}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Terms: " }, { type: "text", text: "{{paymentTerms}}." }] }
+        ]
+      }
+    }
+  },
+  {
+    id: "invoice-handyman",
+    slug: "invoice-handyman",
+    title: "Handyman Invoice Template",
+    description: "Home repair and handyman invoice template separating service-call fees, repair labor hours, hardware materials and workmanship terms.",
+    isPremium: false,
+    categorySlug: "invoices",
+    categoryName: "Invoices",
+    content: {
+      title: "Handyman Invoice Template",
+      fields: ["companyName", "companyPhone", "clientName", "propertyAddress", "invoiceNumber", "serviceDate", "dueDate", "problemDescription", "partsUsed", "partsCost", "laborCost", "subtotal", "tax", "taxAmount", "total", "amountDue", "warrantyPeriod"],
+      layout: {
+        header: "HANDYMAN SERVICE INVOICE",
+        footer: "Thank you for trusting us with your home repair. Payment due on terms shown."
+      },
+      styles: { primaryColor: "#b45309", secondaryColor: "#451a03", layoutVariant: 2, headingStyle: 0 },
+      editorState: {
+        type: "doc",
+        content: [
+          { type: "heading", attrs: { level: 1 }, content: [{ type: "text", text: "HANDYMAN SERVICE INVOICE" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Invoice #: " }, { type: "text", text: "{{invoiceNumber}}   Service Date: {{serviceDate}}   Due: {{dueDate}}" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Service Provider" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{companyName}} ({{companyPhone}})" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Customer & Property" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{clientName}} — {{propertyAddress}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Work Requested: " }, { type: "text", text: "{{problemDescription}}" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Labor & Hardware Breakdown" }] },
+          { type: "table", content: [
+            { type: "tableRow", content: [
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Task or Material" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Qty / Hrs" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Amount" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Service call & job-site assessment" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1 visit" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$75.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Drywall patch & trim repair ($85/hr)" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "3 hrs" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$255.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Door hardware & seal install ($85/hr)" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "2 hrs" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$170.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Materials ({{partsUsed}})" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1 set" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "{{partsCost}}" }] }] }
+            ] }
+          ] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Parts: " }, { type: "text", text: "{{partsCost}}    Service & Labor: {{laborCost}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Total Due: " }, { type: "text", text: "{{total}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Workmanship Warranty: " }, { type: "text", text: "{{warrantyPeriod}}. Net 15 terms." }] }
+        ]
+      }
+    }
+  },
+  {
+    id: "invoice-independent-contractor",
+    slug: "invoice-independent-contractor",
+    title: "Independent Contractor Invoice Template",
+    description: "1099-ready independent contractor invoice template detailing contract reference, billable hours, approved expenses and payment terms.",
+    isPremium: false,
+    categorySlug: "invoices",
+    categoryName: "Invoices",
+    content: {
+      title: "Independent Contractor Invoice Template",
+      fields: ["companyName", "companyAddress", "companyEmail", "clientName", "clientAddress", "invoiceNumber", "invoiceDate", "dueDate", "contractRef", "projectScope", "subtotal", "tax", "taxAmount", "total", "amountDue", "paymentMethod", "paymentTerms"],
+      layout: {
+        header: "INDEPENDENT CONTRACTOR INVOICE",
+        footer: "Independent contractor services rendered under the referenced agreement."
+      },
+      styles: { primaryColor: "#1e40af", secondaryColor: "#172554", layoutVariant: 3, headingStyle: 1 },
+      editorState: {
+        type: "doc",
+        content: [
+          { type: "heading", attrs: { level: 1 }, content: [{ type: "text", text: "INDEPENDENT CONTRACTOR INVOICE" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Invoice #: " }, { type: "text", text: "{{invoiceNumber}}   Issued: {{invoiceDate}}   Due: {{dueDate}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Agreement Reference: " }, { type: "text", text: "{{contractRef}}" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Contractor" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{companyName}}, {{companyAddress}} ({{companyEmail}})" }] },
+          { type: "heading", attrs: { level: 3 }, content: [{ type: "text", text: "Bill To" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{clientName}}, {{clientAddress}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Scope: " }, { type: "text", text: "{{projectScope}}" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Contracted Services & Expenses" }] },
+          { type: "table", content: [
+            { type: "tableRow", content: [
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Deliverable / Period" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Qty / Hrs" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Rate" }] }] },
+              { type: "tableHeader", content: [{ type: "paragraph", content: [{ type: "text", text: "Amount" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Contracted consulting deliverables — Phase 1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "20 hrs" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$95.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$1,900.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Site coordination & status reporting" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "10 hrs" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$95.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$950.00" }] }] }
+            ] },
+            { type: "tableRow", content: [
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "Approved project materials & travel" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "1" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$250.00" }] }] },
+              { type: "tableCell", content: [{ type: "paragraph", content: [{ type: "text", text: "$250.00" }] }] }
+            ] }
+          ] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Total Due: " }, { type: "text", text: "{{total}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Payment: " }, { type: "text", text: "{{paymentMethod}} — {{paymentTerms}}." }] }
+        ]
+      }
+    }
   }
 ];
 

@@ -117,18 +117,18 @@ const CATEGORY_GRADIENT: Record<string, string> = {
 
 const CATEGORY_CHECKLISTS: Record<string, { title: string; subtitle: string; items: { label: string; desc: string }[] }> = {
   Invoices: {
-    title: "2026 Invoice Compliance & Fast Settlement Checklist",
+    title: "2026 Invoice Readiness & Fast Settlement Checklist",
     subtitle: "Verify these core line items before dispatching your billing documentation:",
     items: [
-      { label: "Sequential & Distinct ID", desc: "Maintain structured, unbroken numbering (e.g. INV-2026-001) for clean tax audits." },
-      { label: "Direct Payment Rails & Pay Now Button", desc: "Embed Stripe, ACH, or instant wire links directly on the PDF for 1-click settlement." },
-      { label: "Itemized Tax & SAC/HSN Codes", desc: "Clearly isolate gross subtotal from applicable GST/VAT percentages and line deductions." },
+      { label: "Sequential & Distinct ID", desc: "Maintain structured, unbroken numbering (e.g. INV-2026-001) for clean accounting records." },
+      { label: "Direct Payment Instructions", desc: "Include ACH, wire, card, or UPI details directly on the PDF so clients can pay promptly." },
+      { label: "Itemized Tax & SAC/HSN Codes", desc: "Clearly separate gross subtotal from applicable GST/VAT percentages and line deductions." },
       { label: "Explicit Due Dates & Late Terms", desc: "State exact calendar deadlines and recurring late-interest policies upfront." },
     ],
   },
   Resumes: {
     title: "2026 ATS Parsing & Recruiter Review Checklist",
-    subtitle: "Ensure your career blueprint achieves 100% parseability across modern AI screening bots:",
+    subtitle: "Help your resume parse cleanly across modern recruiting software and human screeners:",
     items: [
       { label: "Single-Column Linear Layout", desc: "Avoid multi-column tables, text boxes, and floating shapes that break ATS reading order." },
       { label: "X-Y-Z Action Formula Bullets", desc: "Structure bullet points as 'Accomplished [X], as measured by [Y], by doing [Z]'." },
@@ -173,7 +173,7 @@ const CATEGORY_CHECKLISTS: Record<string, { title: string; subtitle: string; ite
       { label: "Client-Side Processing", desc: "Verify sensitive financial and career data is processed in local browser memory." },
       { label: "Zero-Data Retention", desc: "Ensure models do not retain confidential drafts for training or public completion." },
       { label: "Clean Export Capabilities", desc: "Support instant watermark-free exports to standard PDF and editable DOCX formats." },
-      { label: "GDPR & Privacy Compliance", desc: "Ensure explicit consent governance and transparent cookie policies." },
+      { label: "Privacy Notice & Consent", desc: "Include transparent cookie and data-handling policies where required." },
     ],
   },
   Guides: {
@@ -183,7 +183,7 @@ const CATEGORY_CHECKLISTS: Record<string, { title: string; subtitle: string; ite
       { label: "Inverted Pyramid Structure", desc: "Front-load key findings and executive summaries on page 1 for 30-second reviews." },
       { label: "Structured Tabular Data", desc: "Convert long explanatory paragraphs into clear, comparative data tables." },
       { label: "Actionable Recommendations", desc: "End every section with concrete, assignable next steps and clear milestones." },
-      { label: "Compliance & Audit Timestamps", desc: "Maintain revision timestamps to ensure institutional compliance." },
+      { label: "Clear Revision Dates", desc: "Maintain visible revision dates so readers know when figures and guidance were updated." },
     ],
   },
 };

@@ -12,9 +12,9 @@ export const professionContentB: Record<string, any> = {
   "plumber": {
     profession: "Plumbers",
     category: "invoices",
-    metaTitle: "Free Plumber Invoice Template",
+    metaTitle: "Free Plumber Invoice Template (PDF & Word)",
     subtitle:
-      "A free plumber invoice template that splits parts from labour, itemises call-out and emergency fees, and exports to PDF or Word. Fully customizable, no sign-up, ready to send from the van.",
+      "A free plumber invoice template that splits parts from labour, itemises call-out and emergency fees, and previews online. Sign in to edit and export PDF or Word.",
     sections: [
       {
         heading: "Splitting labour, parts and the call-out fee",
@@ -56,7 +56,7 @@ export const professionContentB: Record<string, any> = {
       {
         question: "Is this plumber invoice template really free?",
         answer:
-          "Yes, completely free with no sign-up and no watermark. Customise your rates, call-out fee, logo and warranty wording, then export to PDF or Word and send it. You can save the layout as your standard and reuse it for every job.",
+          "Yes. Preview the layout and fill sample details free online, then sign in to edit and export to PDF or Word with no watermark. You can reuse the layout for every job.",
       },
     ],
   },

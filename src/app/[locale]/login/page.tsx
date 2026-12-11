@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { cookies } from "next/headers";
 import { Sparkles, FileText, Star, Zap } from "lucide-react";
+import { auth } from "@/auth";
+import { parseGuestSessionCookie } from "@/lib/guest-session";
 import { createClient } from "@/lib/supabase/server";
 import { getEnabledOAuthProviders } from "@/lib/supabase/providers";
 import AuthForm from "@/components/AuthForm";
@@ -44,6 +47,10 @@ export default async function LoginPage({ params, searchParams }: Props) {
     const { data: { user } } = await supabase.auth.getUser();
     if (user) redirect(dest);
   }
+  const naSession = await auth();
+  if (naSession?.user) redirect(dest);
+  const cookieStore = await cookies();
+  if (parseGuestSessionCookie(cookieStore.get("templix_guest_session")?.value)) redirect(dest);
 
   // Only offer OAuth buttons for providers that are actually enabled — a
   // disabled one redirects the user to a raw Supabase JSON error page.

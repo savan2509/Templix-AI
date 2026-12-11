@@ -6,9 +6,9 @@ export const professionContentD: Record<string, any> = {
   "freelancer": {
     profession: "Freelancers & Solopreneurs",
     category: "invoices",
-    metaTitle: "Free Freelancer Invoice Template",
+    metaTitle: "Free Freelancer Invoice Templates (PDF & Word)",
     subtitle:
-      "A free, customizable invoice template designed for independent freelancers, contractors, and solo creators. Bill hourly, by milestone, or on recurring retainers with instant PDF export.",
+      "Free, customizable freelancer invoice templates for independent contractors and solo creators. Bill flat-rate projects, hourly work, or retainers — preview free and sign in to export PDF or Word.",
     sections: [
       {
         heading: "Itemizing billable hours, project milestones, and expenses",
@@ -40,7 +40,7 @@ export const professionContentD: Record<string, any> = {
       {
         question: "Is this freelancer invoice template completely free?",
         answer:
-          "Yes! 100% free with no sign-up, watermark, or monthly subscription fees. Export to vector PDF or editable Word (.docx) anytime.",
+          "Yes. Preview the sample fields free online, then sign in to customize line items and export to PDF or Word (.docx) with no watermark or subscription fees.",
       },
     ],
   },

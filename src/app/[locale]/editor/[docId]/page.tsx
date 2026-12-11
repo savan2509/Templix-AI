@@ -1,10 +1,14 @@
 import { redirect } from "next/navigation";
+import { cookies } from "next/headers";
 import { auth } from "@/auth";
-import { db } from "@/lib/db";
+import { parseGuestSessionCookie } from "@/lib/guest-session";
+import { createClient } from "@/lib/supabase/server";
+import { db, isDbOnline } from "@/lib/db";
 import EditorCanvas from "@/features/editor/components/EditorCanvas";
 
 // Static fallback templates to load variables from if DB is absent
-import { allFallbackTemplates } from '@/data/templates-fallback';
+import { allFallbackTemplates } from "@/data/templates-fallback";
+import { getTemplateValues } from "@/features/templates/sample-values";
 
 interface PageProps {
   params: Promise<{
@@ -21,15 +25,23 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
   const { locale, docId } = await params;
   const resolvedSearchParams = await searchParams;
   const session = await auth();
+  const supabase = await createClient();
+  const { data: { user: sbUser } } = supabase
+    ? await supabase.auth.getUser()
+    : { data: { user: null } };
+  const cookieStore = await cookies();
+  const guestUserId = parseGuestSessionCookie(cookieStore.get("templix_guest_session")?.value)?.id;
 
+  const userId = sbUser?.id || session?.user?.id || guestUserId;
   const isNew = docId === "new";
 
-  // Editing requires login — enforced in the proxy/middleware, which redirects a
-  // signed-out visitor to /login?next=<this editor URL> before this ever renders
-  // (a real 307, which a streaming page-level redirect() can't guarantee).
-  // Existing saved documents belong to accounts, so send those requests home.
-  if (!isNew) {
-    redirect(`/${locale}`);
+  if (!userId) {
+    const qs = new URLSearchParams();
+    Object.entries(resolvedSearchParams).forEach(([k, v]) => {
+      if (v !== undefined) qs.set(k, v);
+    });
+    const nextPath = `/${locale}/editor/${docId}${qs.toString() ? `?${qs.toString()}` : ""}`;
+    redirect(`/${locale}/login?next=${encodeURIComponent(nextPath)}`);
   }
 
   let initialTitle = "Untitled Document";
@@ -43,7 +55,7 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
     ]
   };
 
-  const prefills: Record<string, string> = {};
+  let prefills: Record<string, string> = {};
 
   // Extract variables prefills from searchParams query
   Object.entries(resolvedSearchParams).forEach(([key, val]) => {
@@ -56,7 +68,7 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
     const templateSlug = resolvedSearchParams.template || "";
     let selectedTemplate: any = allFallbackTemplates.find((t) => t.slug === templateSlug) || null;
 
-    if (process.env.DATABASE_URL) {
+    if (isDbOnline && process.env.DATABASE_URL) {
       try {
         const dbTemplate = await db.template.findUnique({
           where: { slug: templateSlug }
@@ -76,15 +88,18 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
     if (selectedTemplate) {
       initialTitle = selectedTemplate.title;
       initialContent = selectedTemplate.content?.editorState || selectedTemplate.content || initialContent;
+      // Layer resolved template defaults underneath URL prefills so tokens
+      // absent from the URL (like computed taxAmount) never render raw {{...}}.
+      prefills = { ...getTemplateValues(selectedTemplate), ...prefills };
     }
   } else {
     // Load existing document from DB
-    if (process.env.DATABASE_URL) {
+    if (isDbOnline && process.env.DATABASE_URL && userId) {
       try {
-        const doc = await db.document.findUnique({
+        const doc = await db.document.findFirst({
           where: {
             id: docId,
-            userId: session?.user?.id || ""
+            userId,
           }
         });
 
@@ -92,12 +107,13 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
           initialTitle = doc.title;
           initialContent = doc.content;
         } else {
-          // Document not found or doesn't belong to user
           redirect(`/${locale}/dashboard`);
         }
       } catch (_err) {
-        console.warn("DB load bypass in editor page.");
+        redirect(`/${locale}/dashboard`);
       }
+    } else {
+      redirect(`/${locale}/dashboard`);
     }
   }
 
@@ -107,7 +123,7 @@ export default async function EditorRoutePage({ params, searchParams }: PageProp
       initialTitle={initialTitle}
       initialContent={initialContent}
       prefills={prefills}
-      isLoggedIn={true}
+      isLoggedIn={Boolean(userId)}
     />
   );
 }

@@ -15320,7 +15320,7 @@ export const invoicesExtra4Templates: any[] = [
     "id": "invoice-simple",
     "slug": "invoice-simple",
     "title": "Simple Invoice Template",
-    "description": "Minimalist one-page simple invoice for freelancers, small businesses, and personal use. Fill in 5 fields and download instantly.",
+    "description": "Minimalist one-page simple invoice for freelancers, small businesses, and personal use. Preview online, then sign in to edit and export PDF or Word.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
