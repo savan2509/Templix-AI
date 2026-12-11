@@ -20,7 +20,7 @@ export const CATEGORY_FAQS: Record<string, FAQItem[]> = {
     {
       question: "Can I download the invoice as PDF and Word?",
       answer:
-        "Yes. Every invoice template exports to both PDF and Word (DOCX), with no watermark and no account required. Send PDF to clients so the layout cannot shift, and keep the Word file if a client's finance system asks for an editable copy.",
+        "Yes. Every invoice template previews free online and exports to both PDF and Word (DOCX) after signing in, with no watermark. Send PDF to clients so the layout cannot shift, and keep the Word file if a client's finance system asks for an editable copy.",
     },
     {
       question: "How do I number my invoices?",
@@ -221,9 +221,9 @@ export const CATEGORY_FAQS: Record<string, FAQItem[]> = {
         "Every template features dynamic variable bindings (such as {{companyName}}, {{clientName}}, or {{total}}). When you customize a field in the sidebar or edit directly on the canvas, all corresponding instances across the document update instantly in real time.",
     },
     {
-      question: "Do I need to create an account or provide payment info to download?",
+      question: "Do I need an account or payment info to use the templates?",
       answer:
-        "No account, credit card, or email registration is required to customize and export documents. Everything executes directly inside your browser memory for maximum privacy and immediate drafting speed.",
+        "Previewing and filling sample fields on template pages is free with no payment info required. Signing in opens the full document editor so you can save, edit, and export PDF or Word files with no watermark.",
     },
   ],
 };

@@ -113,14 +113,21 @@ for (const t of allFallbackTemplates) {
     let expected = money(sub) + (showsTax ? money(sub) * rate : 0);
     if (fields.includes("shippingCost")) expected += money(values.shippingCost || "0");
     if (fields.includes("discount")) expected -= money(values.discount || "0");
+    // Catering lists gratuity outside the line-item table, included in event total.
+    if (slug === "invoice-catering" && fields.includes("gratuity") && values.gratuity) {
+      expected += money(values.gratuity);
+    }
     // A retainer already paid is deducted from the amount now due.
     if (values.retainerApplied) expected -= money(values.retainerApplied);
     if (!near(expected, money(total), 1)) {
       add(slug, "MATH", `subtotal ${sub}${showsTax && rate ? ` +${tax} tax` : ""} => ${expected.toFixed(2)} but total is ${total}`);
     }
   }
-  if (total && due && !near(money(total), money(due), 1)) {
-    add(slug, "MATH", `total ${total} != amountDue ${due}`);
+  if (total && due) {
+    const expectedDue = money(total) - (fields.includes("depositPaid") && values.depositPaid ? money(values.depositPaid) : 0);
+    if (!near(expectedDue, money(due), 1)) {
+      add(slug, "MATH", `expected amountDue ${expectedDue.toFixed(2)} != amountDue ${due}`);
+    }
   }
 
   // C. Dates.

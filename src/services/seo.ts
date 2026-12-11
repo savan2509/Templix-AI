@@ -249,7 +249,7 @@ export class SEOEngine {
         "PDF export",
         "Word/DOCX export",
         "AI-powered content customization",
-        "No sign-up required",
+        "Free preview (sign in to edit & export)",
         "No watermark",
       ].join(", "),
       offers: {

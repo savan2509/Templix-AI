@@ -4,6 +4,9 @@ import { getTemplateDefaults, getTemplateValues } from "../src/features/template
 import { collectTemplateTokens } from "../src/features/templates/field-fallbacks";
 import { SEARCH_TEMPLATE_CONTENT } from "../src/features/templates/search-content";
 import { getTemplateCopy, getTemplateFaqs } from "../src/features/templates/template-content";
+import { getCategoryFaqs } from "../src/data/faq-category";
+import { generateProductSchema } from "../src/data/schemas/product";
+import { SEOEngine } from "../src/services/seo";
 import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
 
 const find = (slug: string) => {
@@ -48,4 +51,23 @@ const event = getTemplateValues(find("event-proposal"));
 for (const field of ["eventObjective", "successMeasures", "eventSchedule", "budgetNotes", "clientResponsibilities"]) {
   assert.ok(event[field].length > 40, `Event proposal needs useful ${field}`);
 }
-console.log("Search template checks passed: catering totals, timesheet regression, proposal fields, copy and internal links.");
+
+const cateringSchema = JSON.stringify(SEOEngine.generateTemplateSchema({
+  title: "Catering Invoice Template",
+  description: "Test",
+  slug: "/templates/invoices/invoice-catering",
+  locale: "en",
+}));
+const cateringProductSchema = JSON.stringify(generateProductSchema({
+  slug: "invoice-catering",
+  title: "Catering Invoice Template",
+  description: "Test",
+  categoryName: "Invoices",
+  categorySlug: "invoices",
+}));
+const sharedFaqsText = JSON.stringify([...getCategoryFaqs("invoices"), ...getCategoryFaqs(null)]);
+for (const payload of [cateringSchema, cateringProductSchema, sharedFaqsText]) {
+  assert.ok(!/no sign-up|no account(,| required| or)/i.test(payload), "Shared template schemas/FAQs must not claim account-free export");
+}
+
+console.log("Search template checks passed: catering totals, timesheet regression, proposal fields, copy, schemas, FAQs and internal links.");

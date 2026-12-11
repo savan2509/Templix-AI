@@ -84,11 +84,21 @@ for (const tpl of invoices) {
     } else {
       expected = subtotal;
       if (!isNaN(tax)) expected += tax;
+      if (tpl.slug === "invoice-catering" && fields.includes("gratuity") && !isNaN(num(values.gratuity))) {
+        expected += num(values.gratuity);
+      }
       if (fields.includes("shippingCost") && !isNaN(shipping)) expected += shipping;
       if (fields.includes("discount") && !isNaN(discount)) expected -= discount;
     }
     if (Math.abs(expected - total) > 0.01) {
       issues.push(`total ${money(total)} != expected ${money(expected)}`);
+    }
+    if (fields.includes("depositPaid") && !isNaN(num(values.depositPaid))) {
+      const due = num(values.amountDue);
+      const expectedDue = total - num(values.depositPaid);
+      if (isNaN(due) || Math.abs(expectedDue - due) > 0.01) {
+        issues.push(`amountDue ${money(due)} != total - depositPaid (${money(expectedDue)})`);
+      }
     }
   }
 

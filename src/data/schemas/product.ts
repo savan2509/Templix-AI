@@ -102,7 +102,7 @@ export function generateProductSchema(input: ProductSchemaInput): object {
           "@type": "Organization",
           name: "Templix AI Editorial Team",
         },
-        reviewBody: `This free ${title.toLowerCase()} is professionally designed, fully editable, and exports to PDF and Word in seconds — no sign-up required.`,
+        reviewBody: `This free ${title.toLowerCase()} includes a live browser preview with editable fields and exports to PDF and Word after signing in — no watermark.`,
         publisher: {
           "@type": "Organization",
           name: "Templix AI",
