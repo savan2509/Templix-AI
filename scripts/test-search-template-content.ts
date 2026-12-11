@@ -1,0 +1,51 @@
+import assert from "node:assert/strict";
+import { allFallbackTemplates } from "../src/data/templates-fallback";
+import { getTemplateDefaults, getTemplateValues } from "../src/features/templates/sample-values";
+import { collectTemplateTokens } from "../src/features/templates/field-fallbacks";
+import { SEARCH_TEMPLATE_CONTENT } from "../src/features/templates/search-content";
+import { getTemplateCopy, getTemplateFaqs } from "../src/features/templates/template-content";
+import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
+
+const find = (slug: string) => {
+  const template = allFallbackTemplates.find((item) => item.slug === slug);
+  assert.ok(template, `Missing template: ${slug}`);
+  return template;
+};
+
+for (const resolve of [getTemplateValues, getTemplateDefaults]) {
+  const catering = resolve(find("invoice-catering"));
+  assert.equal(catering.subtotal, "$9,040.00");
+  assert.equal(catering.gratuity, "$1,627.20");
+  assert.equal(catering.taxAmount, "$723.20");
+  assert.equal(catering.total, "$11,390.40", "Catering total includes gratuity and tax");
+  assert.equal(catering.depositPaid, "$4,556.16");
+  assert.equal(catering.amountDue, "$6,834.24", "Received deposit is deducted once");
+  const timesheet = resolve(find("invoice-timesheet"));
+  assert.equal(timesheet.subtotal, "$1,800.00", "40 hours at $45/hour");
+  assert.equal(timesheet.total, "$1,944.00");
+}
+
+for (const [slug, copy] of Object.entries(SEARCH_TEMPLATE_CONTENT)) {
+  const template = find(slug);
+  const values = getTemplateValues(template);
+  for (const token of collectTemplateTokens(template)) {
+    assert.ok(values[token]?.trim(), `${slug}: unresolved ${token}`);
+  }
+  assert.equal(getTemplateCopy(template).intro, copy.intro);
+  assert.deepEqual(getTemplateFaqs(template), copy.faqs);
+  assert.ok(copy.description.length <= 160, `${slug}: oversized meta description`);
+  for (const link of copy.related) {
+    if (link.path.startsWith("/templates/")) {
+      const target = find(link.path.split("/").at(-1)!);
+      assert.equal(link.path, `/templates/${target.categorySlug}/${target.slug}`);
+    } else {
+      assert.ok(STATIC_BLOG_POSTS.some((post) => `/blog/${post.slug}` === link.path));
+    }
+  }
+}
+
+const event = getTemplateValues(find("event-proposal"));
+for (const field of ["eventObjective", "successMeasures", "eventSchedule", "budgetNotes", "clientResponsibilities"]) {
+  assert.ok(event[field].length > 40, `Event proposal needs useful ${field}`);
+}
+console.log("Search template checks passed: catering totals, timesheet regression, proposal fields, copy and internal links.");

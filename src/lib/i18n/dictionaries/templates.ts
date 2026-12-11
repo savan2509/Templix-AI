@@ -67,7 +67,7 @@ const en = {
   qualityAts: "Tested & optimized for major Applicant Tracking Systems (ATS).",
   qualityAudit: "Formatted to standard invoice audit configurations.",
   qualityStandard: "Formatted to professional industry standards.",
-  qualityOffline: "Export to PDF and Word instantly, even offline.",
+  qualityOffline: "Sign in to edit and export PDF or Word.",
   livePreview: "Live Document Preview",
   liveLabel: "Live",
 };

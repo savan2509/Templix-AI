@@ -559,7 +559,7 @@ export const proposalsTemplates = [
     categoryName: "Proposals",
     content: {
       title: "Event Planning Proposal",
-      fields: ["companyName", "eventPlanner", "clientName", "eventName", "eventType", "eventDate", "venueLocation", "expectedGuests", "preparationSchedule", "proposalSignature"],
+      fields: ["companyName", "eventPlanner", "clientName", "eventName", "eventType", "eventDate", "venueLocation", "expectedGuests", "preparationSchedule", "eventObjective", "successMeasures", "eventSchedule", "budgetNotes", "clientResponsibilities", "proposalSignature"],
       layout: {
         header: "EVENT MANAGEMENT PROPOSAL",
         footer: "Catering and venue costs subject to headcount confirmation 14 days prior."
@@ -572,6 +572,9 @@ export const proposalsTemplates = [
           { type: "paragraph", content: [{ type: "text", text: "Prepared for {{clientName}} by {{companyName}} | Planner: {{eventPlanner}}" }] },
           { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Executive Summary" }] },
           { type: "paragraph", content: [{ type: "text", text: "A full-service plan for {{eventName}} ({{eventType}}) on {{eventDate}} at {{venueLocation}} for {{expectedGuests}}." }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Event Objective & Success Measures" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{eventObjective}}" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{successMeasures}}" }] },
           { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Services Included" }] },
           { type: "bulletList", content: [
             { type: "listItem", content: [{ type: "paragraph", content: [{ type: "text", text: "Venue sourcing, booking, and layout planning" }] }] },
@@ -610,6 +613,11 @@ export const proposalsTemplates = [
           ] },
           { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Timeline" }] },
           { type: "paragraph", content: [{ type: "text", text: "{{preparationSchedule}}" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Event-Day Schedule" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{eventSchedule}}" }] },
+          { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Budget Assumptions & Client Responsibilities" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{budgetNotes}}" }] },
+          { type: "paragraph", content: [{ type: "text", text: "{{clientResponsibilities}}" }] },
           { type: "heading", attrs: { level: 2 }, content: [{ type: "text", text: "Next Steps" }] },
           { type: "paragraph", content: [{ type: "text", text: "A signed proposal and deposit reserve your event date. Authorized by {{proposalSignature}}." }] }
         ]

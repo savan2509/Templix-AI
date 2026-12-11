@@ -1227,7 +1227,8 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
     tax: "8%",
     taxAmount: "$723.20",
     total: "$11,390.40",
-    amountDue: "$11,390.40"
+    depositPaid: "$4,556.16",
+    amountDue: "$6,834.24"
   },
   "invoice-tutoring": {
     subtotal: "$877.50",
@@ -1565,7 +1566,13 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
   },
   "event-proposal": {
     eventName: "Innovate Tech Summit 2026",
-    eventDate: "2026-11-20"
+    eventDate: "2026-11-20",
+    eventObjective: "Bring 250 customer and partner representatives together for product demonstrations and three practical workshops.",
+    successMeasures: "Track checked-in attendees, workshop participation and post-event feedback; agree target values with the client before booking.",
+    eventSchedule: "08:30 registration; 09:00 welcome and keynote; 10:30 workshops; 12:30 lunch; 14:00 demonstrations; 16:30 closing.",
+    budgetNotes: "Illustrative $10,000 estimate. Confirm supplier prices, taxes, staffing and contingency before approval. Travel and accommodation are excluded.",
+    clientResponsibilities: "Approve the venue and budget, confirm speakers and dietary requirements, and provide the final guest count 14 days before the event.",
+    proposalSignature: "Olivia Adams, Principal Event Planner"
   },
   "experience-letter": {
     responsibilities: "Full-stack development, database schema management, and code reviews."
@@ -3046,6 +3053,12 @@ function computeInvoiceTotals(template: any, currentValues: Record<string, strin
   if (invoiceFields.includes("shippingCost")) totalAmount += money(currentValues.shippingCost);
   if (invoiceFields.includes("discount")) totalAmount -= money(currentValues.discount);
 
+  // The catering example lists gratuity outside its line-item table. Include
+  // it in the event total, then deduct the deposit only from the balance due.
+  if (template.slug === "invoice-catering") {
+    totalAmount += money(currentValues.gratuity);
+  }
+
   if (template.slug === "invoice-legal-services") {
     const retainerStr = currentValues.retainerApplied || "2500";
     const retainer = parseFloat(retainerStr.replace(/[^\d.-]/g, ""));
@@ -3068,13 +3081,16 @@ function computeInvoiceTotals(template: any, currentValues: Record<string, strin
   }
 
   const totalStr = formatMoney(totalAmount);
+  const balanceStr = template.slug === "invoice-catering"
+    ? formatMoney(totalAmount - money(currentValues.depositPaid))
+    : totalStr;
 
   return {
     subtotal: subtotalOut,
     tax: showsTax ? taxVal : "0%",
     taxAmount: taxStrOut,
     total: totalStr,
-    amountDue: totalStr,
+    amountDue: balanceStr,
     grandTotal: totalStr,
     finalTotal: totalStr,
     totalDue: totalStr,

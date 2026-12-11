@@ -46,9 +46,7 @@ import {
   FileText,
   PenLine,
   Wrench,
-  CheckCircle2,
   ListChecks,
-  Zap,
   GitCompare,
 } from "lucide-react";
 
@@ -391,7 +389,7 @@ export default async function BlogArticlePage({ params }: PageProps) {
               </span>
               {(post as any).updatedAt && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">
-                  <Sparkles className="h-3 w-3 text-emerald-400" /> Updated {formatDate((post as any).updatedAt, locale)} (2026 Verified)
+                  <Sparkles className="h-3 w-3 text-emerald-400" /> Updated {formatDate((post as any).updatedAt, locale)}
                 </span>
               )}
               <span className="text-white/70 text-xs flex items-center gap-1">
@@ -494,46 +492,9 @@ export default async function BlogArticlePage({ params }: PageProps) {
                 <ArrowLeft className="h-3.5 w-3.5" /> {t.backToBlog}
               </Link>
 
-              {/* 2026 Freshness & Changelog Banner */}
-              <div className="mb-6 p-4 rounded-xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/30 flex items-start gap-3">
-                <Sparkles className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                <div className="text-xs leading-relaxed text-emerald-900 dark:text-emerald-200">
-                  <span className="font-bold">2026 Standards &amp; Compliance Audit:</span> This guide was reviewed and updated on <strong>{formatDate((post as any).updatedAt ?? post.publishedAt, locale)}</strong> to ensure all tax formulas (GST/VAT), ATS algorithm guidelines, and document template downloads align with current legal and commercial requirements.
-                </div>
-              </div>
-
-              {/* Executive Summary & Key Takeaways (SEO Featured Snippet Magnet) */}
-              <div className="mb-8 rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/40 dark:bg-blue-950/20 p-6 space-y-4 shadow-xs">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-blue-800 dark:text-blue-300 font-bold text-sm">
-                    <Zap className="h-4 w-4 text-blue-600 dark:text-blue-400" />
-                    <span>Executive Summary &amp; Key Takeaways</span>
-                  </div>
-                  <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">
-                    2026 Core Insights
-                  </span>
-                </div>
-                <p className="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium">
-                  {post.metaDescription || post.description}
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-blue-100 dark:border-blue-900/40 text-xs text-zinc-600 dark:text-zinc-400">
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-                    <span>Industry &amp; Legal Compliance Verified</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-                    <span>Free Downloadable Templates Attached</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-                    <span>Step-by-Step Practical Blueprint</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-                    <span>Zero Data-Retention Local Privacy</span>
-                  </div>
-                </div>
+              <div className="mb-8 rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/40 dark:bg-blue-950/20 p-6">
+                <h2 className="font-bold text-sm text-zinc-900 dark:text-white mb-2">About this guide</h2>
+                <p className="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">{post.metaDescription || post.description}</p>
               </div>
 
               {/* Prose content */}

@@ -1152,7 +1152,7 @@ export const invoicesTemplates = [
     categoryName: "Invoices",
     content: {
       title: "Catering Invoice Template",
-      fields: ["companyName", "companyEmail", "clientName", "clientEmail", "invoiceNumber", "invoiceDate", "eventDate", "venue", "guestCount", "menuPackage", "subtotal", "gratuity", "tax", "total", "amountDue", "paymentTerms"],
+      fields: ["companyName", "companyEmail", "clientName", "clientEmail", "invoiceNumber", "invoiceDate", "eventDate", "venue", "guestCount", "menuPackage", "subtotal", "gratuity", "tax", "taxAmount", "total", "depositPaid", "amountDue", "paymentTerms"],
       layout: {
         header: "CATERING INVOICE",
         footer: "Thank you for letting us cater your event! Final headcount due 7 days prior."
@@ -1203,8 +1203,10 @@ export const invoicesTemplates = [
           ] },
           { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Subtotal: " }, { type: "text", text: "{{subtotal}}    Gratuity (18%): {{gratuity}}" }] },
           { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Tax ({{tax}}): " }, { type: "text", text: "{{taxAmount}}" }] },
-          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Total Due: " }, { type: "text", text: "{{total}}" }] },
-          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Terms: " }, { type: "text", text: "{{paymentTerms}}. A 40% deposit reserved your date; the balance above is due before the event." }] }
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Event Total: " }, { type: "text", text: "{{total}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Deposit paid: " }, { type: "text", text: "{{depositPaid}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Balance due: " }, { type: "text", text: "{{amountDue}}" }] },
+          { type: "paragraph", content: [{ type: "text", marks: [{ type: "bold" }], text: "Terms: " }, { type: "text", text: "{{paymentTerms}}. The deposit shown above has already been received and deducted from the event total." }] }
         ]
       }
     }

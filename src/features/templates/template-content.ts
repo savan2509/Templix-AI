@@ -1,4 +1,5 @@
 import type { FAQItem } from "@/data/faq";
+import { SEARCH_TEMPLATE_CONTENT } from "./search-content";
 
 // Unique on-page copy for each template detail page.
 //
@@ -66,7 +67,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       "Replace the sender block with your own name, address and tax number.",
       "Add the client's legal name and billing address exactly as they gave it.",
       "Set a sequential invoice number and an explicit due date, not just \"Net 30\".",
-      "Enter each line item with a description, quantity and rate — the totals compute themselves.",
+      "Enter each line item with a description, quantity and rate — check the line amounts and totals before sending.",
       "Export to PDF and attach it to a short email naming the invoice number.",
     ],
     tips: [
@@ -78,7 +79,7 @@ const FRAMES: Record<string, CategoryFrame> = {
     faq: (n) => [
       {
         question: `Is this ${n} template really free?`,
-        answer: `Yes. You can fill it in, export it to PDF or Word, and send it to a client without creating an account, and the exported file carries no watermark or branding of ours.`,
+        answer: `Yes. You can fill it in, export it to PDF or Word, and send it to a client after signing in to the editor, and the exported file carries no watermark or branding of ours.`,
       },
       {
         question: `What must a ${n} include to be valid?`,
@@ -88,7 +89,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Can I edit the line items and tax rate?",
         answer:
-          "Yes. Add or remove rows, change descriptions and rates, and set your own tax percentage. The subtotal, tax and total recalculate from the rows, so the arithmetic on the page always adds up.",
+          "Yes. Add or remove rows, change descriptions and rates, and set your own tax percentage. Check the subtotal, tax and total after changing the rows.",
       },
       {
         question: "PDF or Word — which should I send?",
@@ -137,7 +138,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Do I need to pay or sign up to download it?",
         answer:
-          "No. Fill it in and export to PDF or Word for free, with no account and no watermark on the exported file.",
+          "The template is free. Sign in to edit it and export PDF or Word with no watermark.",
       },
     ],
   },
@@ -225,7 +226,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Can I export it to PDF and Word?",
         answer:
-          "Yes, both, free and without an account. Send the PDF so your layout and pricing table hold their position on the client's screen.",
+          "Yes, both, free after signing in. Send the PDF so your layout and pricing table hold their position on the client's screen.",
       },
     ],
   },
@@ -269,7 +270,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Is this template free to download?",
         answer:
-          "Yes. Edit it, export to PDF or Word, and send it — no account, no watermark, no limit on how many you create.",
+          "Yes. Edit it, export to PDF or Word, and send it — sign in to edit and export, with no watermark, no limit on how many you create.",
       },
     ],
   },
@@ -357,7 +358,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Can I export it to PDF and Word?",
         answer:
-          "Yes, both, free and without an account. Circulate the PDF and keep the Word file for colleagues who must add a section.",
+          "Yes, both, free after signing in. Circulate the PDF and keep the Word file for colleagues who must add a section.",
       },
     ],
   },
@@ -401,7 +402,7 @@ const FRAMES: Record<string, CategoryFrame> = {
       {
         question: "Is the template free to download?",
         answer:
-          "Yes — edit it, export to PDF or Word, no account required and no watermark on the file.",
+          "Yes. Sign in to edit the template and export PDF or Word with no watermark on the file.",
       },
     ],
   },
@@ -429,7 +430,7 @@ const FALLBACK: CategoryFrame = {
     {
       question: `Is this ${n} template free?`,
       answer:
-        "Yes. Fill it in, export to PDF or Word, and use it commercially — no account, no watermark, no limit.",
+        "Yes. Fill it in, export to PDF or Word, and use it commercially — sign in to edit and export, with no watermark, no limit.",
     },
     {
       question: "Can I edit every field?",
@@ -474,7 +475,7 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
     {
       question: "Can I download this GST invoice format in Word and PDF?",
       answer:
-        "Yes, both, free and with no sign-up. The exported file carries no watermark, so you can send it to a client or your accountant exactly as it appears in the preview.",
+        "Yes, both, free after signing in. The exported file carries no watermark, so you can send it to a client or your accountant exactly as it appears in the preview.",
     },
   ],
   "invoice-plumbing": [
@@ -496,7 +497,7 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
     {
       question: "Can I customize and download this plumbing invoice as PDF or Word?",
       answer:
-        "Yes. Edit the parts, labor rates, warranty period, and tax percentage directly on this page and export a print-ready PDF or editable Word file with no sign-up and no watermark.",
+        "Yes. Edit the parts, labor rates, warranty period, and tax percentage directly on this page and export a print-ready PDF or editable Word file after signing in, with no watermark.",
     },
   ],
   "invoice-timesheet": [
@@ -518,7 +519,7 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
     {
       question: "Is this timesheet invoice template free to export?",
       answer:
-        "Yes. Customize your billing period, hourly rate, logged hours, and tax rate online, then download a clean PDF or editable Word document with no account and no watermark.",
+        "Yes. Customize your billing period, hourly rate, logged hours, and tax rate online, then download a clean PDF or editable Word document after signing in, with no watermark.",
     },
   ],
   "invoice-contractor": [
@@ -530,7 +531,7 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
     {
       question: "Can I edit tax and payment terms on this contractor invoice?",
       answer:
-        "Yes. Every line item, tax percentage, and payment term is editable in the browser, and you can export to PDF or Word with no sign-up.",
+        "Yes. Every line item, tax percentage, and payment term is editable in the browser, and you can export to PDF or Word after signing in.",
     },
   ],
   "invoice-proforma": [
@@ -559,6 +560,7 @@ const SLUG_FAQS: Record<string, FAQItem[]> = {
 
 /** Unique, per-template on-page copy. */
 export function getTemplateCopy(template: {
+  slug?: string;
   title: string;
   description?: string;
   categorySlug?: string;
@@ -566,6 +568,7 @@ export function getTemplateCopy(template: {
   content?: { fields?: string[] };
 }): TemplateCopy {
   const frame = frameFor(template.categorySlug);
+  const focused = SEARCH_TEMPLATE_CONTENT[template.slug ?? ""];
   const name = baseName(template.title);
   const lower = noun(template.title);
 
@@ -577,21 +580,21 @@ export function getTemplateCopy(template: {
     `This free ${lower} template is a ready-to-use document you can fill in, ` +
     `export and send today. ${template.description ?? ""} ` +
     `Use it to ${frame.purpose}. Every field is editable, the preview updates as you type, ` +
-    `and the finished file downloads as PDF or Word with no watermark and no sign-up.`;
+    `and the finished file downloads as PDF or Word with no watermark after signing in to the editor.`;
 
   return {
-    intro: intro.replace(/\s+/g, " ").trim(),
+    intro: focused?.intro ?? intro.replace(/\s+/g, " ").trim(),
     whoForHeading: `Who this ${lower} template is for`,
-    whoFor: frame.audience,
+    whoFor: focused?.audience ?? frame.audience,
     includedHeading: `What's included in this ${lower} template`,
     included:
       fields.length > 0
         ? fields
         : ["Every section pre-formatted and ready to edit"],
     howToHeading: `How to use this ${lower} template`,
-    howTo: frame.steps,
+    howTo: focused?.steps ?? frame.steps,
     tipsHeading: `${name}: mistakes to avoid`,
-    tips: frame.tips,
+    tips: focused?.tips ?? frame.tips,
   };
 }
 
@@ -601,6 +604,8 @@ export function getTemplateFaqs(template: {
   title: string;
   categorySlug?: string;
 }): FAQItem[] {
+  const focused = SEARCH_TEMPLATE_CONTENT[template.slug ?? ""];
+  if (focused) return focused.faqs;
   if (template.slug && SLUG_FAQS[template.slug]) return SLUG_FAQS[template.slug];
   return frameFor(template.categorySlug).faq(noun(template.title));
 }
@@ -611,7 +616,7 @@ export function getTemplateFaqs(template: {
 // country when present, so each page reads as its own. English, matching the
 // detail-page copy above (the primary markets are US + India English).
 const HUB_DESC: Record<string, { adj: string; desc: string }> = {
-  invoices:         { adj: "Invoice",       desc: "bill clients and get paid faster, with fields that add up the totals for you" },
+  invoices:         { adj: "Invoice",       desc: "bill clients and get paid faster, with editable fields for the details and totals" },
   resumes:          { adj: "Resume",        desc: "get past the applicant-tracking bots and still read well to a hiring manager" },
   contracts:        { adj: "Contract",      desc: "put the scope, terms and payment in writing in plain English" },
   proposals:        { adj: "Proposal",      desc: "pitch the work and win the client with a clear, structured document" },
@@ -628,7 +633,7 @@ const HUB_DESC: Record<string, { adj: string; desc: string }> = {
 const CATEGORY_DEF: Record<string, { term: string; body: string }> = {
   invoices: {
     term: "an invoice",
-    body: "An invoice is a commercial document a seller issues to a buyer that itemizes the goods or services delivered, the amount owed, applicable tax, and how and when to pay. Freelancers, agencies, contractors and small businesses rely on invoices to get paid on time and to keep a compliant record for their accountant. A good invoice carries a unique number, both parties' details, a line-item table, the subtotal and tax, and clear payment terms. Every free invoice template here includes those fields, totals itself as you type, and exports to clean PDF and Word — no sign-up and no watermark.",
+    body: "An invoice is a commercial document a seller issues to a buyer that itemizes the goods or services delivered, the amount owed, applicable tax, and how and when to pay. Freelancers, agencies, contractors and small businesses rely on invoices to get paid on time and to keep a compliant record for their accountant. A good invoice carries a unique number, both parties' details, a line-item table, the subtotal and tax, and clear payment terms. Every free invoice template here includes those fields, lets you edit the figures, and exports to clean PDF and Word — sign in to edit and export with no watermark.",
   },
   resumes: {
     term: "a resume",
@@ -692,7 +697,7 @@ export function getHubIntro(
   return (
     `Browse free ${noun} designed to ${meta.desc}. ` +
     `Customize any of them online, then download as PDF or Word in minutes — ` +
-    `no sign-up and no watermark.${loc}`
+    `sign in to edit and export with no watermark.${loc}`
   );
 }
 
@@ -737,7 +742,7 @@ export function getCategorySeoKit(categorySlug: string, count: number): Category
     case "proposals":
       return {
         titleTag: `Free Business Proposal Templates (${count}+) | Templix AI`,
-        metaDescription: `Explore ${count} free business proposal templates built to win clients. Customize scope, pricing, and timelines with AI, then export to PDF or Word — no sign-up.`,
+        metaDescription: `Explore ${count} free business proposal templates for scope, pricing and timelines. Sign in to edit your proposal and export PDF or Word.`,
         h1: "Free Business Proposal Templates",
         onPageIntro: `Win more clients with a proposal that's easy to say yes to. Pick from ${count} templates covering scope, timeline, and pricing — built to look professional and read clearly.`,
         primaryKeyword: "business proposal template free",

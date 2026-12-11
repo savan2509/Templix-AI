@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
 import { FileText, ArrowRight, CheckCircle2, PenTool, Sparkles, Loader2 } from "lucide-react";
 import DocumentPaper from "./DocumentPaper";
 import { getTemplateValues } from "@/features/templates/sample-values";
@@ -43,7 +42,6 @@ interface TemplateDetailViewProps {
 }
 
 export default function TemplateDetailView({ locale, template }: TemplateDetailViewProps) {
-  const router = useRouter();
 
   const dict = getDictionary(locale);
   const t = dict.templates;
@@ -67,7 +65,7 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
   // User auth state:
   //   null  → auth resolving
   //   true  → signed in (unlimited usage)
-  //   false → signed out / guest (5 free templates limit)
+  //   false → signed out / guest preview; editing requires sign-in
   const [canEdit, setCanEdit] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -115,14 +113,14 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
     }
   };
 
-  const handleCustomizeClick = () => {
+  const getEditorUrl = () => {
     const params = new URLSearchParams();
     params.set("template", template.slug);
     Object.entries(fieldValues).forEach(([k, v]) => {
       params.set(`field_${k}`, v);
     });
     const editorUrl = `/${locale}/editor/new?${params.toString()}`;
-    router.push(editorUrl);
+    return editorUrl;
   };
 
   return (
@@ -156,10 +154,10 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
               <div className="p-3 rounded-xl border flex items-center justify-between text-xs bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200/80 dark:border-emerald-900/40 text-emerald-800 dark:text-emerald-200">
                 <div className="flex items-center gap-2 font-medium">
                   <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                  <span>Instant Guest Access (100% Free)</span>
+                  <span>Free template preview</span>
                 </div>
                 <span className="font-bold text-[11px] px-2.5 py-0.5 rounded-md bg-white dark:bg-zinc-800 shadow-xs border border-zinc-200 dark:border-zinc-700 text-emerald-700 dark:text-emerald-300">
-                  No Sign-Up Needed
+                  Sign in to edit & export
                 </span>
               </div>
             )}
@@ -206,18 +204,18 @@ export default function TemplateDetailView({ locale, template }: TemplateDetailV
             </div>
 
             <div className="pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-3">
-              <button
-                onClick={handleCustomizeClick}
+              <a
+                href={getEditorUrl()}
                 className="btn-shimmer w-full h-12 bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white font-semibold text-sm rounded-xl shadow-md shadow-blue-500/20 flex items-center justify-center gap-1.5 transition-all active:scale-98 cursor-pointer"
               >
                 <PenTool className="h-4 w-4" />
                 <span>{t.customizeInEditor}</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-              </button>
+              </a>
               <p className="text-[10px] text-center text-zinc-400">
                 {canEdit === true
                   ? "Unlimited free document creations enabled for your account"
-                  : "100% Free instant document drafting & PDF/Word exports — no sign-up required"}
+                  : "Preview free. Sign in to edit the document and export PDF or Word."}
               </p>
 
               {/* Social Share Component */}

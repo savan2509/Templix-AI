@@ -1,4 +1,5 @@
 import { TEMPLATE_UPDATED_AT } from "@/config/template-updates";
+import { SEARCH_TEMPLATE_CONTENT } from "@/features/templates/search-content";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -176,15 +177,9 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
 
     // The layout appends " | Templix AI" (13 chars), so the metaTitle must stay
     // under 47 for the rendered <title> to land in the 50-60 character budget.
-    // Lead with the "No Sign-Up" differentiator (our biggest CTR hook vs Canva/
-    // Zety), fitting the format keywords (PDF/Word) alongside it where the budget
-    // allows, and falling back to the format-only variant for longer names.
+    // Include the available export formats when they fit the title budget.
     const candidates = [
-      `Free ${docName} — PDF & No Sign-Up`,
-      `Free ${docName} — No Sign-Up`,
       `Free ${docName} (PDF & Word)`,
-      `Free ${docName} — PDF & Word`,
-      `Free ${docName} 2026`,
       `Free ${docName}`,
       docName,
     ];
@@ -197,22 +192,22 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
       "invoice-timesheet": {
         metaTitle: "Free Timesheet Invoice Template for Hourly Work (PDF & Word)",
         description:
-          "Free timesheet invoice template for hourly billing, contractors, and VAs. Includes daily hours log, hourly rate calculation, and PDF or Word export — no sign-up.",
+          "Free timesheet invoice template with daily hours, hourly rates and a worked example. Preview online; sign in to edit and export PDF or Word.",
       },
       "invoice-plumbing": {
         metaTitle: "Free Plumbing Invoice Template (Parts & Labor)",
         description:
-          "Free plumbing invoice template with itemized parts, labor, and service-call fees. View the completed example, edit online, and export to PDF or Word — no sign-up.",
+          "Free plumbing invoice template with parts, labor and service-call fees. Preview the example; sign in to edit and export PDF or Word.",
       },
     };
-    const seoOverride = TEMPLATE_SEO_OVERRIDES[template.slug];
+    const seoOverride = SEARCH_TEMPLATE_CONTENT[template.slug] ?? TEMPLATE_SEO_OVERRIDES[template.slug];
     const cleanSummary = (template.description || "").replace(/\.+$/, "").trim();
-    const formatSuffix = " Edit online and export free to PDF or Word — no sign-up.";
+    const formatSuffix = " Sign in to edit and export free to PDF or Word.";
     const uniqueDescription =
       seoOverride?.description ??
       (cleanSummary && cleanSummary.length + 1 + formatSuffix.length <= 160
         ? `${cleanSummary}.${formatSuffix}`
-        : `Download a free ${baseName.toLowerCase()} template. Editable fields, PDF and Word export, no sign-up and no watermark. Fill it in and send it in minutes.`);
+        : `Preview this free ${baseName.toLowerCase()} template. Sign in to customize the document and export PDF or Word with no watermark.`);
 
     return SEOEngine.generateMetadata({
       title: `${baseName} Template | Customize & Download`,
@@ -267,21 +262,15 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
     pageTitle = parts.join(" ");
   }
 
-  // Lead with the "No Sign-Up" differentiator, then fall back to the format/year
-  // variants searchers also use ("…PDF & Word", "…2026"). Only append what fits
-  // inside the 47-char budget (the layout adds " | Templix AI"); longer titles
-  // (e.g. niche/location variants) keep the bare, already-descriptive title.
-  const withBoth = `${pageTitle} — PDF & No Sign-Up`;
-  const withNoSignup = `${pageTitle} — No Sign-Up`;
-  const withFormat = `${pageTitle} 2026 — PDF & Word`;
-  const withYear = `${pageTitle} 2026`;
+  // Include export formats where they fit; keep longer titles descriptive.
+  const withFormat = `${pageTitle} (PDF & Word)`;
   // A profession landing page ships its own hand-written title + description
   // (unique copy, not a keyword-swap), so prefer those when this niche is one.
   const professionMeta = getProfessionContent(slug[0] || null, slug[1] || null);
   const metaTitle =
     categorySeoKit?.titleTag.replace(/\s*\|\s*Templix AI$/i, "") ??
     professionMeta?.metaTitle ??
-    ([withBoth, withNoSignup, withFormat, withYear].find((c) => c.length <= 47) ?? pageTitle);
+    (withFormat.length <= 47 ? withFormat : pageTitle);
 
   // Paginated pages self-canonicalize (page 2 → its own ?page=2 URL) so Google
   // crawls templates on pages 2+; page 1 keeps the clean category URL. A search
@@ -298,7 +287,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
     canonical,
     description: categorySeoKit?.metaDescription
       ?? professionMeta?.subtitle
-      ?? `Download free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Editable, print-ready layouts that export to PDF and Word — no sign-up and no watermark.`,
+      ?? `Browse free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Sign in to customize a layout and export PDF or Word with no watermark.`,
     slug: slugPath,
     locale,
     categoryName: category || undefined,
@@ -638,6 +627,20 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
                   ))}
                 </div>
               </section>
+              {SEARCH_TEMPLATE_CONTENT[activeTemplate.slug] && (
+                <section className="space-y-3">
+                  <h2 className="text-xl font-bold text-zinc-900 dark:text-white">Continue planning your event</h2>
+                  <ul className="space-y-2">
+                    {SEARCH_TEMPLATE_CONTENT[activeTemplate.slug].related.map((resource) => (
+                      <li key={resource.path}>
+                        <Link href={`/${locale}${resource.path}`} className="text-blue-600 dark:text-blue-400 underline underline-offset-4">
+                          {resource.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
             </article>
 
             {/* Contextual Internal Linking Grids */}

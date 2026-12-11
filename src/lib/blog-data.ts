@@ -955,9 +955,11 @@ Warm regards,
     tags: ["project proposal", "proposal template", "scope of work", "business", "planning"],
     readTime: 8,
     publishedAt: "2026-06-27",
+    updatedAt: "2026-12-11",
     featured: true,
     image: "/blog/blog-business-proposal.jpg",
     content: `
+<p>Planning an event? Start with the <a href="/en/templates/proposals/event-proposal">event proposal template</a> for objectives, guest counts, a sample budget and planning milestones. Once the scope is approved, use the <a href="/en/templates/invoices/invoice-catering">catering invoice template</a> to record menu charges, deposits and the balance due.</p>
 <h2>What Is a Project Proposal?</h2>
 <p>A project proposal is a <strong>formal document</strong> that outlines a proposed piece of work — its objectives, deliverables, timeline, and budget. It persuades a decision-maker to approve funding, resources, or a contract. Unlike a casual pitch, a proposal is a reference document both parties return to throughout the engagement, so precision matters.</p>
 

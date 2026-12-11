@@ -3,7 +3,7 @@ import type { Dict } from "../locales";
 const en = {
   tagline:
     "Empowering builders, creators, and consultants to generate pixel-perfect documents, resumes, proposals, and contracts in seconds. Beautiful typography, live editing, and AI-enabled presets.",
-  trustBadge: "100% free — no sign-up, no watermark",
+  trustBadge: "Free templates — PDF & Word export",
   newsletterTitle: "Subscribe to our Newsletter",
   newsletterDesc:
     "Receive premium free templates updates, document design tips, and product releases. No spam. Unsubscribe anytime.",
@@ -36,7 +36,7 @@ const en = {
   contactSupport: "Contact Support",
   designedWithPre: "Templix AI. Designed with",
   designedWithPost: "for frictionless drafting.",
-  freeForever: "Free forever · No account required",
+  freeForever: "Free templates · Sign in to edit and export",
 };
 
 type Shape = typeof en;

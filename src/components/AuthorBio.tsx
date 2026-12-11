@@ -39,7 +39,7 @@ export default function AuthorBio({ publishedAt, updatedAt, readTime }: AuthorBi
               <ShieldCheck className="h-4 w-4 text-blue-600 dark:text-blue-400" />
             </div>
             <p className="text-xs text-zinc-500 dark:text-zinc-400">
-              Reviewed by Finance &amp; Document Structuring Specialists
+              Practical guides to using Templix AI templates
             </p>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function AuthorBio({ publishedAt, updatedAt, readTime }: AuthorBi
       <div className="flex items-start gap-2.5 text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
         <CheckCircle2 className="h-4 w-4 text-emerald-500 shrink-0 mt-0.5" />
         <span>
-          <strong>E-E-A-T Quality Standard:</strong> All guides, templates, and calculators produced by Templix AI are created and audited by business document specialists to ensure accurate tax formulas, standard legal terms, and ATS parser compatibility.
+          Examples illustrate document structure. Check the details, calculations and requirements for your own situation before using a template.
         </span>
       </div>
     </div>
