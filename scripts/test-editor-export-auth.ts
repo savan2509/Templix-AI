@@ -44,6 +44,10 @@ async function run() {
     "packing-slip-template",
     "bill-of-sale-template",
     "promissory-note-template",
+    "conditional-lien-waiver",
+    "statement-of-account",
+    "weekly-timesheet-template",
+    "late-rent-notice-letter",
   ]) {
     const tpl = allFallbackTemplates.find((t) => t.slug === slug);
     assert.ok(tpl, `Template ${slug} exists`);

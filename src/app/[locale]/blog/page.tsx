@@ -89,7 +89,7 @@ export default async function BlogListingPage({ params, searchParams }: PageProp
   const { locale } = await params;
   const { category = "All", page = "1" } = await searchParams;
   const currentPage = Math.max(1, parseInt(page, 10) || 1);
-  const POSTS_PER_PAGE = 10;
+  const POSTS_PER_PAGE = 18;
   const t = getDictionary(locale).blog;
   const c = getDictionary(locale).common;
 
@@ -500,13 +500,42 @@ export default async function BlogListingPage({ params, searchParams }: PageProp
           </div>
 
           {/* SEO & Professional Document Writing Guides */}
-          <div className="border-t border-zinc-200 dark:border-zinc-800 pt-12 space-y-4">
-            <h3 className="text-xl font-bold text-zinc-900 dark:text-white">
-              {t.seoHeading}
-            </h3>
-            <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              {t.seoText1}<a href={`/${locale}/templates`} className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoTemplatesLink}</a>{t.seoText2}<a href="https://en.wikipedia.org/wiki/Invoice" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoWikiLink}</a>{t.seoText3}<a href="https://www.w3.org/standards/" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoLinkedInLink}</a>{t.seoText4}
-            </p>
+          <div className="border-t border-zinc-200 dark:border-zinc-800 pt-12 space-y-6">
+            <div className="space-y-2">
+              <h3 className="text-xl font-bold text-zinc-900 dark:text-white">
+                {t.seoHeading}
+              </h3>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
+                {t.seoText1}<a href={`/${locale}/templates`} className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoTemplatesLink}</a>{t.seoText2}<a href="https://en.wikipedia.org/wiki/Invoice" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoWikiLink}</a>{t.seoText3}<a href="https://www.w3.org/standards/" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline">{t.seoLinkedInLink}</a>{t.seoText4}
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/50 p-5 space-y-3">
+              <p className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+                High-Demand Templates &amp; Workflow Hubs
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: "Plumbing Invoice Template", href: `/${locale}/templates/invoices/invoice-plumbing` },
+                  { label: "Timesheet Invoice Template", href: `/${locale}/templates/invoices/invoice-timesheet` },
+                  { label: "Freelancer Invoice Template", href: `/${locale}/templates/invoices/invoice-freelancer` },
+                  { label: "Catering Invoice Template", href: `/${locale}/templates/invoices/invoice-catering` },
+                  { label: "Event Proposal Template", href: `/${locale}/templates/proposals/event-proposal` },
+                  { label: "AI Consulting SOW Template", href: `/${locale}/templates/proposals/ai-consulting-statement-of-work` },
+                  { label: "Conditional Lien Waiver", href: `/${locale}/templates/contracts/conditional-lien-waiver` },
+                  { label: "Statement of Account", href: `/${locale}/templates/invoices/statement-of-account` },
+                  { label: "All 95 Use-Case Blueprints", href: `/${locale}/use-cases` },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
 
         </div>

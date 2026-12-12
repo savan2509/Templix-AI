@@ -4117,6 +4117,54 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/conditional-lien-waiver</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/unconditional-lien-waiver</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/statement-of-account</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/donation-receipt-template</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/security-deposit-receipt</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/reports/weekly-timesheet-template</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/reports/meeting-minutes-template</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/letters/late-rent-notice-letter</loc>
+    <lastmod>2026-12-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://templix-ai.whitesparksoft.com/en/industries/construction</loc>
     <lastmod>2026-08-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>

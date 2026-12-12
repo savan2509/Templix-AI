@@ -607,4 +607,292 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "construction subcontractor invoice", path: "/templates/invoices/invoice-subcontractor-construction" },
     ],
   },
+  "conditional-lien-waiver": {
+    metaTitle: "Conditional Lien Waiver Form (PDF & Word)",
+    description: "Free conditional lien waiver template on progress payment. Protect contractor and subcontractor lien rights until funds clear. Export PDF or Word.",
+    intro: "Never surrender statutory mechanic's lien rights before a progress check actually clears. This conditional lien waiver releases claims strictly up to the stated 'through date' and only once the named check or ACH transfer is paid by the bank.",
+    audience: [
+      "Subcontractors submitting progress draw paperwork to general contractors or property owners",
+      "Material suppliers protecting lien rights pending check clearance or ACH settlement",
+      "General contractors collecting compliant draw releases for construction loan disbursements",
+    ],
+    steps: [
+      "Enter the Claimant, Hiring Customer, Property Owner, and exact job site street address.",
+      "Specify the Maker of Check, Check/ACH Amount, and the Progress Through Date covered.",
+      "List any retainage held back or unresolved Change Orders under Disputed Exceptions.",
+      "Sign before a check is deposited; once cleared, pair final payment with an Unconditional Waiver.",
+    ],
+    tips: [
+      "Make sure the Through Date matches the exact cutoff date of your progress invoice, not a later calendar date.",
+      "Always carve out contract retainage and unsigned change orders in writing so they remain enforceable.",
+    ],
+    faqs: [
+      {
+        question: "When should a contractor use a Conditional Lien Waiver instead of an Unconditional Waiver?",
+        answer: "Use a Conditional Lien Waiver whenever you have not yet received cleared funds in your bank account—such as when handing a draw packet to the general contractor alongside your progress invoice.",
+      },
+      {
+        question: "Does a progress waiver wipe out retainage rights?",
+        answer: "Not if you explicitly exclude retainage and pending change orders in the Exceptions field and match the Through Date strictly to the billed period.",
+      },
+    ],
+    relatedHeading: "Related construction lien & billing forms",
+    related: [
+      { label: "unconditional lien waiver template", path: "/templates/contracts/unconditional-lien-waiver" },
+      { label: "construction change order template", path: "/templates/proposals/construction-change-order" },
+      { label: "contractor invoice template", path: "/templates/invoices/invoice-contractor" },
+    ],
+  },
+  "unconditional-lien-waiver": {
+    metaTitle: "Unconditional Lien Waiver Form (PDF & Word)",
+    description: "Free unconditional lien waiver and release template for cleared progress or final construction payments. Customize online and export PDF or Word.",
+    intro: "Issue a legally clean unconditional release only after construction draw funds have settled and cleared your business bank account. Includes explicit statutory warning language and dedicated exclusions for remaining retainage or unresolved extras.",
+    audience: [
+      "Specialty trade subcontractors confirming receipt of cleared draw payments",
+      "General contractors finalizing progress or completion payouts with owners and lenders",
+      "Construction accounting teams archiving clean lien release packets per draw cycle",
+    ],
+    steps: [
+      "Verify cleared bank settlement before replacing a Conditional Waiver with this Unconditional Release.",
+      "Enter exact amount actually received, payment through date, and project address details.",
+      "Document any excluded retainage or unbilled extras explicitly in the Exceptions box.",
+      "Sign and store alongside deposited check copies or ACH remittance receipts.",
+    ],
+    tips: [
+      "Never sign an Unconditional Waiver on the promise of a mailed check—an unconditional release can extinguish lien rights even if a check later bounces.",
+      "Double-check that progress releases leave final retainage listed in Excluded Items.",
+    ],
+    faqs: [
+      {
+        question: "Why does an unconditional lien waiver include an execution warning?",
+        answer: "Most US state lien statutes require prominent notice warning claimants that an unconditional waiver becomes immediately enforceable upon signing, even if payment was not actually received.",
+      },
+      {
+        question: "Can retained funds be excluded from an unconditional progress waiver?",
+        answer: "Yes. List unpaid contract retainage percentages and unapproved change orders in the Excluded Items field so only the paid period is released.",
+      },
+    ],
+    relatedHeading: "Related contractor agreements & invoices",
+    related: [
+      { label: "conditional lien waiver template", path: "/templates/contracts/conditional-lien-waiver" },
+      { label: "subcontractor agreement template", path: "/templates/contracts/subcontractor-agreement" },
+      { label: "construction subcontractor invoice", path: "/templates/invoices/invoice-subcontractor-construction" },
+    ],
+  },
+  "statement-of-account": {
+    metaTitle: "Statement of Account Template (PDF & Word)",
+    description: "Free customer statement of account template summarizing open invoices, aging periods, credits, and total balance due. Export clean PDF or Word.",
+    intro: "Consolidate multiple open, current, and overdue invoices into one clean Statement of Account so commercial accounts payable teams settle balances faster without digging through email threads.",
+    audience: [
+      "B2B agencies and service firms sending monthly end-of-period balance summaries",
+      "Bookkeepers and A/R specialists managing Net 30 and past-due client ledgers",
+      "Wholesalers and retainers consolidating recurring monthly charges onto one page",
+    ],
+    steps: [
+      "Set Statement Number, Statement Date, and the billing window covered (e.g., June 1 – July 12).",
+      "List each unpaid or open invoice by original issue date, reference ID, aging bucket, and open balance.",
+      "Confirm the automatically reconciled Subtotal and Total Balance Due match your ledger.",
+      "Include clear ACH routing, wire, or check remittance instructions at the bottom.",
+    ],
+    tips: [
+      "Send Statements of Account around the 1st and 15th of each month to catch AP check-run cutoffs before invoices age past 45 days.",
+      "Attach or link to any invoice marked 30+ Days Past Due when emailing the statement.",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a Statement of Account and an Invoice?",
+        answer: "An invoice requests payment for a specific delivery or milestone, while a Statement of Account summarizes all open invoices, credits, and overdue balances across a date window.",
+      },
+      {
+        question: "Does a Statement of Account replace a tax invoice?",
+        answer: "No—use your itemized invoices for tax and GST/VAT input documentation, and send a Statement of Account as a consolidated payment summary.",
+      },
+    ],
+    relatedHeading: "Related billing & accounts receivable forms",
+    related: [
+      { label: "payment reminder invoice", path: "/templates/invoices/invoice-payment-reminder" },
+      { label: "cash payment receipt template", path: "/templates/invoices/cash-payment-receipt" },
+      { label: "small business invoice template", path: "/templates/invoices/invoice-small-business" },
+    ],
+  },
+  "donation-receipt-template": {
+    metaTitle: "Free Donation Receipt Template (PDF & Word)",
+    description: "Free 501(c)(3) donation receipt template with donor acknowledgment, federal EIN, gift amount, and IRS quid pro quo statement. Export PDF or Word.",
+    intro: "Provide donors with an audit-ready charitable tax acknowledgment immediately after a contribution. Includes organization 501(c)(3) federal EIN, campaign designation, payment method, and the explicit IRS Section 170(f)(8) no-goods-or-services statement.",
+    audience: [
+      "Nonprofit organizations and charities issuing contemporaneous receipts for $250+ gifts",
+      "Schools, foundations, and community alliances running fundraising campaigns",
+      "Treasurers preparing organized year-end donor tax substantiation records",
+    ],
+    steps: [
+      "Enter the nonprofit legal name, 501(c)(3) federal EIN, and official mailing address.",
+      "Fill in Donor Name, gift date, campaign designation, payment method, and exact gift amount.",
+      "Verify the Quid Pro Quo Disclosure confirms whether any goods, dinners, or auction items were received.",
+      "Export a signed PDF receipt for email delivery or donor archive.",
+    ],
+    tips: [
+      "For single gifts of $250 or more in the United States, donors generally need written acknowledgment containing a no-goods-or-services statement before filing taxes.",
+      "If a donor received dinner tickets or merchandise, subtract fair market value rather than marking the full payment deductible.",
+    ],
+    faqs: [
+      {
+        question: "What must a 501(c)(3) donation receipt include?",
+        answer: "Include the legal charity name, federal EIN or registration number, donation date and dollar amount, donor name, and an explicit statement stating whether any goods or services were provided in return.",
+      },
+      {
+        question: "Can this donation receipt also be used for corporate sponsorship or pledge acknowledgments?",
+        answer: "Use this receipt for charitable gifts; for commercial brand sponsorships where promotional benefits are delivered, pair with a Sponsorship Proposal or Agreement.",
+      },
+    ],
+    relatedHeading: "Related nonprofit & receipt templates",
+    related: [
+      { label: "nonprofit fundraising proposal", path: "/templates/proposals/nonprofit-fundraising-proposal" },
+      { label: "cash payment receipt template", path: "/templates/invoices/cash-payment-receipt" },
+      { label: "invoice receipt template", path: "/templates/invoices/invoice-receipt" },
+    ],
+  },
+  "security-deposit-receipt": {
+    metaTitle: "Security Deposit Receipt Template (Free PDF)",
+    description: "Free rental security deposit receipt template confirming escrow account, lease dates, move-in inspection baseline, and refund terms. Export PDF.",
+    intro: "Document move-in security deposits transparently for both landlords and tenants. Records deposit amount, monthly rent, escrow bank account details where required, move-in inspection confirmation, and statutory return timelines.",
+    audience: [
+      "Residential landlords and property managers collecting move-in deposits",
+      "Tenants requesting formal proof of escrow holding and deposit refund terms",
+      "Real estate leasing agents assembling clean move-in documentation folders",
+    ],
+    steps: [
+      "Enter Landlord Name, Property Management address, Tenant Name(s), and leased unit address.",
+      "Confirm Lease Start, Lease End, monthly rent rate, and exact Security Deposit Amount paid.",
+      "Add the financial institution and escrow account notice where state or local rules require it.",
+      "Have both landlord and tenant sign alongside the move-in walk-through checklist.",
+    ],
+    tips: [
+      "Keep security deposit funds separate from general operating accounts—many jurisdictions mandate dedicated escrow accounts and interest disclosures.",
+      "Attach timestamped move-in photos and a signed condition checklist to avoid move-out disputes.",
+    ],
+    faqs: [
+      {
+        question: "Should a security deposit receipt be separate from the monthly rent receipt?",
+        answer: "Yes. Separating refundable security deposit funds from monthly rent receipts keeps escrow accounting clean and makes end-of-lease deduction or refund tracking straightforward.",
+      },
+      {
+        question: "How quickly must a residential security deposit be returned?",
+        answer: "Statutory timelines vary by state and city (commonly 14 to 45 days after lease termination and key return), so align the Statutory Refund Terms field with local landlord-tenant law.",
+      },
+    ],
+    relatedHeading: "Related landlord & rental documents",
+    related: [
+      { label: "rent receipt template", path: "/templates/invoices/rent-receipt" },
+      { label: "rental agreement template", path: "/templates/contracts/rental-agreement" },
+      { label: "late rent notice letter", path: "/templates/letters/late-rent-notice-letter" },
+    ],
+  },
+  "weekly-timesheet-template": {
+    metaTitle: "Free Weekly Timesheet Template (PDF & Word)",
+    description: "Free weekly employee and contractor timesheet tracking Monday-to-Friday regular hours, overtime, task codes, and manager approval. Export PDF or Word.",
+    intro: "Standardize weekly time tracking before generating payroll or client invoices. Organizes Monday-through-Friday project codes, regular hours, overtime breakdowns, deliverable notes, and dual employee/supervisor sign-off on one scannable page.",
+    audience: [
+      "Hourly employees, contractors, and consultants logging billable client weeks",
+      "Project managers approving weekly overtime and sprint task allocations",
+      "Payroll and billing administrators reconciling approved hours into invoices",
+    ],
+    steps: [
+      "Record Timesheet ID, Week Ending date, Employee Name, and approving manager.",
+      "Log daily task codes with regular vs. overtime hours across Monday through Friday.",
+      "Summarize total regular hours, overtime hours, and key weekly deliverables.",
+      "Collect employee and supervisor approval signatures before billing on an invoice.",
+    ],
+    tips: [
+      "Verify project task codes match your client Statement of Work so client finance approvers recognize every line.",
+      "Convert approved weekly hours straight into a billable PDF using our Timesheet Invoice template.",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a weekly timesheet and a timesheet invoice?",
+        answer: "A weekly timesheet tracks and approves daily hours worked internally or with a manager, whereas a timesheet invoice applies hourly/overtime rates, taxes, and payment instructions for client billing.",
+      },
+      {
+        question: "Can contractors track overtime separately on a weekly timesheet?",
+        answer: "Yes—separating regular hours from authorized overtime prevents surprise rate disputes when submitting biweekly or monthly client invoices.",
+      },
+    ],
+    relatedHeading: "Convert approved hours into billing",
+    related: [
+      { label: "timesheet invoice template", path: "/templates/invoices/invoice-timesheet" },
+      { label: "hourly rate invoice template", path: "/templates/invoices/invoice-hourly-rate" },
+      { label: "weekly status report template", path: "/templates/reports/weekly-status-report" },
+    ],
+  },
+  "meeting-minutes-template": {
+    metaTitle: "Free Meeting Minutes Template (PDF & Word)",
+    description: "Free meeting minutes template for boards and project teams with attendance, key resolutions, action item owners, and next meeting schedule.",
+    intro: "Turn long team syncs or board meetings into crisp, accountable documentation. Captures quorum attendance, apologies, executive decisions, an Action Items table with assigned owners and deadlines, and next meeting scheduling.",
+    audience: [
+      "Chiefs of staff, project managers, and team leads running weekly operational syncs",
+      "Corporate secretaries and nonprofit boards maintaining formal governance records",
+      "Client account leads documenting kickoff agreements and action follow-ups",
+    ],
+    steps: [
+      "Enter Meeting Title, organization name, date, time window, venue/video link, chair, and note taker.",
+      "Record attendees present and absent apologies cleanly at the top.",
+      "Summarize concrete resolutions agreed upon rather than word-for-word transcripts.",
+      "Assign every follow-up task an owner, target date, and status inside the Action Items table.",
+    ],
+    tips: [
+      "Circulate finished meeting minutes within 24 hours so owners confirm due dates while context is fresh.",
+      "Start the next meeting by reviewing Open Action Items at the top of the agenda.",
+    ],
+    faqs: [
+      {
+        question: "What should formal meeting minutes focus on?",
+        answer: "Focus on decisions ratified, budget or timeline approvals, attendance quorum, and specific action items with owner names and due dates rather than narrative dialogue.",
+      },
+      {
+        question: "Can this meeting minutes template be used for nonprofit or HOA boards?",
+        answer: "Yes—it includes attendance quorum, apologies, chairperson approval sign-off, and next meeting notice suited for both business teams and formal boards.",
+      },
+    ],
+    relatedHeading: "Related operations & team guides",
+    related: [
+      { label: "meeting notes AI generator", path: "/use-cases/meeting-notes-generator" },
+      { label: "project status report template", path: "/templates/reports/project-status-report" },
+      { label: "weekly timesheet template", path: "/templates/reports/weekly-timesheet-template" },
+    ],
+  },
+  "late-rent-notice-letter": {
+    metaTitle: "Late Rent Notice Letter Template (Free PDF)",
+    description: "Free past-due late rent notice letter detailing overdue rent period, contractual late fee, final grace deadline, and payment options. Export PDF or Word.",
+    intro: "Send a courteous, clear written notice when residential rent passes the lease due date. Clearly breaks down overdue base rent, lease-authorized late fee, total balance due, and final cure deadline alongside accepted payment methods.",
+    audience: [
+      "Independent landlords and property managers sending initial past-due reminders",
+      "HOA or apartment leasing offices standardizing written late-payment documentation",
+      "Housing administrators keeping written communication trails compliant with local rules",
+    ],
+    steps: [
+      "Enter Landlord Name, contact info, Tenant Name, and exact rental unit address.",
+      "Fill in the overdue rental period, original due date, base rent, and contractual late fee.",
+      "Set a clear Final Cure Deadline and specify approved payment channels (ACH, portal, check).",
+      "Deliver per lease notice provisions (email plus posted/mailed copy where required).",
+    ],
+    tips: [
+      "Always verify state statutory grace periods and maximum late-fee caps before assessing or sending a late fee.",
+      "Avoid inflammatory threats—a calm, factual accounting notice gets faster payment response and stands up cleanly in housing court if needed.",
+    ],
+    faqs: [
+      {
+        question: "Is a Late Rent Notice the same as an eviction notice?",
+        answer: "No. A polite Late Rent Notice is a formal payment reminder and ledger summary sent shortly after the due date or grace period; statutory Pay-or-Quit eviction notices follow stricter state-specific forms and service rules.",
+      },
+      {
+        question: "When should landlords charge a late fee on overdue rent?",
+        answer: "Only after any lease-stated and state-mandated grace period expires, and strictly at the rate stated in the signed residential lease agreement.",
+      },
+    ],
+    relatedHeading: "Related landlord & rental notices",
+    related: [
+      { label: "rental agreement template", path: "/templates/contracts/rental-agreement" },
+      { label: "rent receipt template", path: "/templates/invoices/rent-receipt" },
+      { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
+    ],
+  },
 };

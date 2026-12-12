@@ -21,4 +21,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "promissory-note-template": "2026-12-12",
   "construction-change-order": "2026-12-12",
   "subcontractor-scope-of-work": "2026-12-12",
+  "conditional-lien-waiver": "2026-12-12",
+  "unconditional-lien-waiver": "2026-12-12",
+  "statement-of-account": "2026-12-12",
+  "donation-receipt-template": "2026-12-12",
+  "security-deposit-receipt": "2026-12-12",
+  "weekly-timesheet-template": "2026-12-12",
+  "meeting-minutes-template": "2026-12-12",
+  "late-rent-notice-letter": "2026-12-12",
 };

@@ -4,12 +4,14 @@ import { getTemplateDefaults, getTemplateValues } from "../src/features/template
 import { collectTemplateTokens } from "../src/features/templates/field-fallbacks";
 import { SEARCH_TEMPLATE_CONTENT } from "../src/features/templates/search-content";
 import { getTemplateCopy, getTemplateFaqs } from "../src/features/templates/template-content";
+import { getTemplateInsight } from "../src/features/templates/template-insights";
 import { getProfessionContent } from "../src/features/templates/profession-content";
 import { TemplateEngine } from "../src/features/templates/engine";
 import { getCategoryFaqs } from "../src/data/faq-category";
 import { generateProductSchema } from "../src/data/schemas/product";
 import { SEOEngine } from "../src/services/seo";
 import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
+import { ALL_USE_CASE_SLUGS } from "../src/lib/use-case-data";
 
 const find = (slug: string) => {
   const template = allFallbackTemplates.find((item) => item.slug === slug);
@@ -49,6 +51,9 @@ for (const [slug, copy] of Object.entries(SEARCH_TEMPLATE_CONTENT)) {
         const target = find(targetSlug);
         assert.equal(link.path, `/templates/${target.categorySlug}/${target.slug}`);
       }
+    } else if (link.path.startsWith("/use-cases/")) {
+      const ucSlug = link.path.replace("/use-cases/", "");
+      assert.ok(ALL_USE_CASE_SLUGS.includes(ucSlug), `${slug}: invalid use-case link ${link.path}`);
     } else {
       assert.ok(STATIC_BLOG_POSTS.some((post) => `/blog/${post.slug}` === link.path));
     }
@@ -88,6 +93,14 @@ for (const slug of [
   "promissory-note-template",
   "construction-change-order",
   "subcontractor-scope-of-work",
+  "conditional-lien-waiver",
+  "unconditional-lien-waiver",
+  "statement-of-account",
+  "donation-receipt-template",
+  "security-deposit-receipt",
+  "weekly-timesheet-template",
+  "meeting-minutes-template",
+  "late-rent-notice-letter",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -98,6 +111,22 @@ for (const slug of [
   assert.ok(!renderedTpl.includes("{{"), `${slug}: rendered body contains raw token`);
   const copy = getTemplateCopy(tpl);
   assert.ok(copy.whoFor[0] !== getTemplateCopy(find("invoice-small-business")).whoFor[0], `${slug}: expected distinct copy`);
+}
+
+// Verify Statement of Account subtotal/total math and batch 6/7 template insights
+for (const resolve of [getTemplateValues, getTemplateDefaults]) {
+  const stmt = resolve(find("statement-of-account"));
+  assert.equal(stmt.subtotal, "$2,920.00");
+  assert.equal(stmt.total, "$2,920.00");
+}
+for (const insightSlug of [
+  "invoice-template-word",
+  "non-compete-agreement",
+  "salary-slip-format",
+  "resume-product-manager",
+  "saas-business-plan",
+]) {
+  assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }
 
 // Verify TemplateEngine safely handles quotes, backslashes, and newlines in prefills.
