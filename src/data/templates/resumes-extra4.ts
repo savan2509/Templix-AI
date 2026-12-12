@@ -2553,14 +2553,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-sales-v2",
     "slug": "resume-sales-v2",
-    "title": "Sales Resume Template",
+    "title": "Enterprise Sales & Account Executive Resume Template",
     "description": "High-impact sales resume with quota achievement %, pipeline metrics, territory expansion, and revenue growth KPIs.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-sales-v2.jpg",
     "content": {
-      "title": "Sales Resume Template",
+      "title": "Enterprise Sales & Account Executive Resume Template",
       "fields": [
         "fullName",
         "salesTitle",

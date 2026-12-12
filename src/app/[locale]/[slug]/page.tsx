@@ -137,7 +137,7 @@ export default async function MasterLandingPage({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 space-y-6">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-100/80 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-300 text-xs font-semibold">
-                  <Sparkles className="h-3.5 w-3.5" /> 100% Free AI Generator • No Sign-Up
+                  <Sparkles className="h-3.5 w-3.5" /> Interactive Template Builder &amp; Live Preview
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 dark:text-zinc-50 tracking-tight leading-tight">
@@ -150,7 +150,7 @@ export default async function MasterLandingPage({
 
                 <div className="flex flex-wrap gap-4 pt-2">
                   <div className="flex items-center gap-2 text-xs font-medium text-zinc-600 dark:text-zinc-400">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-500" /> ATS Parsed
+                    <CheckCircle2 className="h-4 w-4 text-emerald-500" /> {data.categorySlug === "resumes" || data.categorySlug === "letters" ? "ATS-Ready Format" : "Clean Layout & Totals"}
                   </div>
                   <div className="flex items-center gap-2 text-xs font-medium text-zinc-600 dark:text-zinc-400">
                     <CheckCircle2 className="h-4 w-4 text-emerald-500" /> Free PDF Export
@@ -221,7 +221,7 @@ export default async function MasterLandingPage({
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 pt-2">
               {[
-                { title: "ATS Optimized", desc: "100% HRXML Scannability" },
+                { title: data.categorySlug === "resumes" || data.categorySlug === "letters" ? "ATS Optimized" : "Structured Layouts", desc: data.categorySlug === "resumes" || data.categorySlug === "letters" ? "Clean HRXML Scannability" : "Clear Print & Digital Margins" },
                 { title: "AI Powered", desc: "Smart Rewriting Engine" },
                 { title: "Professional Templates", desc: "Recruiter Tested Blueprints" },
                 { title: "PDF Export", desc: "Vector Print Quality" },
@@ -251,7 +251,7 @@ export default async function MasterLandingPage({
               {[
                 { title: "Save Time", desc: "Generate completed documents in less than 2 minutes." },
                 { title: "Professional Design", desc: "Clean typography and crisp alignment margins." },
-                { title: "ATS Score 95+", desc: "Pass applicant tracking systems on the first scan." },
+                { title: data.categorySlug === "resumes" || data.categorySlug === "letters" ? "ATS-Ready Structure" : "Print-Ready Precision", desc: data.categorySlug === "resumes" || data.categorySlug === "letters" ? "Built for clean parsing by major ATS tools." : "Balanced spacing, totals, and signature lines." },
                 { title: "Easy Editing", desc: "Live inline editor with instant drag & drop formatting." },
                 { title: "No Design Skills Needed", desc: "Automated calculations and layout balancing." },
               ].map((b, i) => (

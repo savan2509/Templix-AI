@@ -391,7 +391,7 @@ export const readyToWrite20Posts: BlogPost[] = [
         <li><strong>5. Technical & Soft Skills:</strong> Categorize software proficiencies and certifications clearly.</li>
       </ul>
 
-      <p>Download our free <a href="/en/templates/resumes/resume-fresher">Entry-Level Fresher Resume Template</a> to get started immediately.</p>
+      <p>Download our free <a href="/en/templates/resumes/resume-fresher-graduate">Entry-Level Fresher Resume Template</a> to get started immediately.</p>
     `,
   },
 
@@ -628,7 +628,7 @@ export const readyToWrite20Posts: BlogPost[] = [
         <li><strong>Tiered Investment Table:</strong> Provide flexible monthly retainer tiers rather than an inflexible single quote.</li>
       </ol>
 
-      <p>Use our dedicated <a href="/en/templates/proposals/seo-proposal-template">SEO Proposal Template</a> to build your next client pitch.</p>
+      <p>Use our dedicated <a href="/en/templates/proposals/seo-services-proposal">SEO Proposal Template</a> to build your next client pitch.</p>
     `,
   },
 

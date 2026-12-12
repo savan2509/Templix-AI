@@ -52,16 +52,16 @@ export const PRODUCTS_DATA: ProductData[] = [
       { title: "Land More Interviews", desc: "Present hiring managers with scannable, metric-backed accomplishments." },
     ],
     faqs: [
-      { question: "Is this AI resume builder completely free?", answer: "Yes! Templix AI provides free resume editing and instant PDF/DOCX downloads without sign-up." },
+      { question: "Is this AI resume builder completely free?", answer: "Yes! Preview resume templates free online and export watermark-free PDF or DOCX files from your free workspace." },
       { question: "Are generated resumes ATS-friendly?", answer: "Yes! All layouts use single-column ATS typography compliant with major recruiting software." },
       { question: "Can I download my resume as a Word file?", answer: "Yes, dual export allows you to download both vector PDF and editable Word (.docx) files." },
     ],
     relatedTemplates: [
       { name: "Software Engineer Resume", href: "/templates/resumes/resume-software-engineer", category: "resumes" },
-      { name: "Fresher & Student Resume", href: "/templates/resumes/resume-fresher-student", category: "resumes" },
+      { name: "Fresher & Graduate Resume", href: "/templates/resumes/resume-fresher-graduate", category: "resumes" },
     ],
     relatedBlogs: [
-      { title: "How to Write an ATS-Friendly Resume in 2026", href: "/blog/how-to-write-ats-friendly-resume" },
+      { title: "How to Write an ATS-Friendly Resume in 2026", href: "/blog/how-to-write-an-ats-friendly-resume-2026" },
     ],
     relatedComparisons: [
       { title: "Templix AI vs Zety", href: "/compare/templix-ai-vs-zety" },
@@ -103,10 +103,10 @@ export const PRODUCTS_DATA: ProductData[] = [
       { question: "Is the ATS score check free?", answer: "Yes, 100% free with unlimited scans." },
     ],
     relatedTemplates: [
-      { name: "ATS Simple Resume Template", href: "/templates/resumes/resume-simple-ats", category: "resumes" },
+      { name: "ATS-Optimized Resume Template", href: "/templates/resumes/resume-ats-optimized", category: "resumes" },
     ],
     relatedBlogs: [
-      { title: "How to Write an ATS-Friendly Resume in 2026", href: "/blog/how-to-write-ats-friendly-resume" },
+      { title: "How to Write an ATS-Friendly Resume in 2026", href: "/blog/how-to-write-an-ats-friendly-resume-2026" },
     ],
     relatedComparisons: [
       { title: "Templix AI vs Rezi", href: "/compare/templix-ai-vs-rezi" },
@@ -142,14 +142,14 @@ export const PRODUCTS_DATA: ProductData[] = [
       { title: "Tailor Multiple Applications", desc: "Generate unique cover letters for 10 job postings in under 15 minutes." },
     ],
     faqs: [
-      { question: "Is the AI cover letter generator free?", answer: "Yes, 100% free with no sign-up or token limits." },
+      { question: "Is the AI cover letter generator free?", answer: "Yes — draft cover letters free online with no subscription or token fees." },
       { question: "Can I edit the generated copy?", answer: "Yes, edit any text directly in our interactive browser editor." },
     ],
     relatedTemplates: [
-      { name: "Student Cover Letter", href: "/templates/letters/cover-letter-internship", category: "letters" },
+      { name: "Internship Cover Letter", href: "/templates/letters/internship-cover-letter", category: "letters" },
     ],
     relatedBlogs: [
-      { title: "How to Format Professional Business Letters", href: "/blog/business-letter-formatting-guide" },
+      { title: "How to Format Professional Business Letters", href: "/blog/business-letter-format" },
     ],
     relatedComparisons: [
       { title: "Templix AI vs ChatGPT", href: "/compare/templix-ai-vs-chatgpt" },
@@ -185,7 +185,7 @@ export const PRODUCTS_DATA: ProductData[] = [
       { title: "Eliminate Math Mistakes", desc: "Automatic subtotal calculation prevents billing errors." },
     ],
     faqs: [
-      { question: "Is the invoice generator free?", answer: "Yes, 100% free with no sign-up or watermark." },
+      { question: "Is the invoice generator free?", answer: "Yes — preview invoice calculations free and export watermark-free PDFs from your free workspace." },
       { question: "Is my financial data stored on your servers?", answer: "No, invoice generation runs client-side in browser memory for privacy." },
     ],
     relatedTemplates: [
@@ -195,7 +195,7 @@ export const PRODUCTS_DATA: ProductData[] = [
       { title: "Invoice vs Receipt: Key Differences", href: "/blog/invoice-vs-receipt" },
     ],
     relatedComparisons: [
-      { title: "Templix AI vs Zoho Invoice", href: "/compare/templix-ai-vs-zoho-invoice" },
+      { title: "Templix AI vs Zoho Writer", href: "/compare/templix-ai-vs-zoho-writer" },
     ],
   },
   {
@@ -229,16 +229,16 @@ export const PRODUCTS_DATA: ProductData[] = [
     ],
     faqs: [
       { question: "Does this invoice generator handle CGST, SGST, and IGST?", answer: "Yes! Choose intra-state to split CGST/SGST equally, or inter-state to apply full IGST." },
-      { question: "Is the GST invoice generator free?", answer: "Yes, 100% free with no sign-up or watermark." },
+      { question: "Is the GST invoice generator free?", answer: "Yes — calculate GST splits free and export watermark-free tax invoices from your workspace." },
     ],
     relatedTemplates: [
-      { name: "GST Tax Invoice Template", href: "/templates/invoices/gst-invoice-format", category: "invoices" },
+      { name: "GST Tax Invoice Template", href: "/templates/invoices/invoice-gst", category: "invoices" },
     ],
     relatedBlogs: [
-      { title: "GST Invoice Rules and Tax Breakdown India", href: "/blog/gst-invoice-rules-india" },
+      { title: "GST Rates and Tax Invoice Rules India", href: "/blog/gst-rates-in-india-explained" },
     ],
     relatedComparisons: [
-      { title: "Templix AI vs ClearTax", href: "/compare/templix-ai-vs-cleartax" },
+      { title: "Templix AI vs Zoho Workplace", href: "/compare/templix-ai-vs-zoho-workplace" },
     ],
   },
   // Add product definitions for remaining 25 products...
@@ -271,8 +271,8 @@ export const PRODUCTS_DATA: ProductData[] = [
     faqs: [
       { question: "Is the proposal generator free?", answer: "Yes, 100% free to edit and download PDF." },
     ],
-    relatedTemplates: [{ name: "Web Design Proposal", href: "/templates/proposals/proposal-web-design", category: "proposals" }],
-    relatedBlogs: [{ title: "How to Write a Winning Business Proposal", href: "/blog/how-to-write-business-proposal" }],
+    relatedTemplates: [{ name: "Web Design Proposal", href: "/templates/proposals/web-design-proposal", category: "proposals" }],
+    relatedBlogs: [{ title: "How to Write a Business Proposal", href: "/blog/how-to-write-a-business-proposal" }],
     relatedComparisons: [{ title: "Templix AI vs Proposify", href: "/compare/templix-ai-vs-proposify" }],
   },
   {
@@ -301,7 +301,7 @@ export const PRODUCTS_DATA: ProductData[] = [
     faqs: [{ question: "Are contracts free to download?", answer: "Yes, 100% free PDF download." }],
     relatedTemplates: [{ name: "Service Agreement", href: "/templates/contracts/service-agreement", category: "contracts" }],
     relatedBlogs: [{ title: "Service Agreement vs Contract", href: "/blog/service-agreement-vs-contract" }],
-    relatedComparisons: [{ title: "Templix AI vs LawDepot", href: "/compare/templix-ai-vs-lawdepot" }],
+    relatedComparisons: [{ title: "Templix AI vs PandaDoc", href: "/compare/templix-ai-vs-pandadoc" }],
   },
   {
     slug: "ai-writer",
@@ -327,8 +327,8 @@ export const PRODUCTS_DATA: ProductData[] = [
     ],
     benefits: [{ title: "Write 10x Faster", desc: "Draft long-form copy in seconds." }],
     faqs: [{ question: "Is the AI writer free?", answer: "Yes, 100% free with unlimited generation." }],
-    relatedTemplates: [{ name: "Business Proposal", href: "/templates/proposals/proposal-web-design", category: "proposals" }],
-    relatedBlogs: [{ title: "How to Write an ATS-Friendly Resume", href: "/blog/how-to-write-ats-friendly-resume" }],
+    relatedTemplates: [{ name: "Business Proposal", href: "/templates/proposals/business-proposal", category: "proposals" }],
+    relatedBlogs: [{ title: "How to Write an ATS-Friendly Resume", href: "/blog/how-to-write-an-ats-friendly-resume-2026" }],
     relatedComparisons: [{ title: "Templix AI vs ChatGPT", href: "/compare/templix-ai-vs-chatgpt" }],
   },
 ];
@@ -349,7 +349,7 @@ REMAINING_SLUGS.forEach((slug) => {
     title: formattedName,
     metaTitle: `${formattedName} | Free Online Tool | Templix AI`,
     description: `Free online ${formattedName} tool. Fast, accurate, browser-based document productivity by Templix AI.`,
-    metaDescription: `Use ${formattedName} online for free. Export results instantly with zero watermark or sign-up.`,
+    metaDescription: `Use ${formattedName} online for free. Preview results live and export clean documents with zero watermark.`,
     primaryKeyword: formattedName.toLowerCase(),
     h1: formattedName,
     heroSubtitle: `Use our free online ${formattedName} tool to generate, format, and export documents in seconds.`,
@@ -367,11 +367,37 @@ REMAINING_SLUGS.forEach((slug) => {
       { step: 3, title: "Review Results", desc: "Inspect output text and formatting." },
       { step: 4, title: "Export", desc: "Download PDF or copy text directly." },
     ],
-    benefits: [{ title: "Fast & Free", desc: "No sign-up or payment required." }],
-    faqs: [{ question: `Is ${formattedName} free to use?`, answer: "Yes, 100% free on Templix AI." }],
-    relatedTemplates: [{ name: "Standard Invoice", href: "/templates/invoices/invoice-freelancer", category: "invoices" }],
-    relatedBlogs: [{ title: "How to Format Professional Business Letters", href: "/blog/business-letter-formatting-guide" }],
-    relatedComparisons: [{ title: "Templix AI vs ChatGPT", href: "/compare/templix-ai-vs-chatgpt" }],
+    benefits: [{ title: "Fast & Free", desc: "Instant online drafting and clean exports with no subscription fees." }],
+    faqs: [{ question: `Is ${formattedName} free to use?`, answer: "Yes, free on Templix AI with no subscription required." }],
+    relatedTemplates: [
+      slug === "receipt-generator"
+        ? { name: "Payment Receipt Template", href: "/templates/invoices/invoice-receipt", category: "invoices" }
+        : slug === "nda-generator"
+          ? { name: "Mutual NDA Template", href: "/templates/contracts/nda-template", category: "contracts" }
+          : slug.includes("quotation")
+            ? { name: "Price Quotation Template", href: "/templates/quotations/price-quotation", category: "quotations" }
+            : slug === "purchase-order-generator"
+              ? { name: "Purchase Order Template", href: "/templates/invoices/invoice-purchase-order", category: "invoices" }
+              : slug.includes("pdf")
+                ? { name: "Service Agreement Template", href: "/templates/contracts/service-agreement", category: "contracts" }
+                : { name: "Formal Business Letter", href: "/templates/letters/business-letter", category: "letters" },
+    ],
+    relatedBlogs: [
+      slug === "receipt-generator" || slug.includes("quotation") || slug === "purchase-order-generator"
+        ? { title: "Quote vs Invoice vs Estimate Differences", href: "/blog/quote-vs-invoice-vs-estimate-differences" }
+        : slug === "nda-generator"
+          ? { title: "Complete Guide to Business Contracts", href: "/blog/complete-guide-to-business-contracts-freelancers-agencies" }
+          : { title: "How to Format Professional Business Letters", href: "/blog/business-letter-format" },
+    ],
+    relatedComparisons: [
+      slug.includes("pdf")
+        ? { title: "Templix AI vs Smallpdf", href: "/compare/templix-ai-vs-smallpdf" }
+        : slug === "grammar-checker" || slug === "ai-rewrite-tool"
+          ? { title: "Templix AI vs Grammarly", href: "/compare/templix-ai-vs-grammarly" }
+          : slug === "nda-generator"
+            ? { title: "Templix AI vs PandaDoc", href: "/compare/templix-ai-vs-pandadoc" }
+            : { title: "Templix AI vs ChatGPT", href: "/compare/templix-ai-vs-chatgpt" },
+    ],
   });
 });
 

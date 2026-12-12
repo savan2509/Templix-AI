@@ -72,7 +72,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>How to Customize and Export Your Invoice</h2>
       <p>
-        If you prefer a visual web interface with automated tax calculations and instant PDF rendering, try our <a href="/en/templates/invoices">Free Invoice Templates</a> or launch the interactive <a href="/en/tools/invoice-generator">Invoice Generator Tool</a> to draft client invoices in under two minutes.
+        If you prefer a visual web interface with automated tax calculations and instant PDF rendering, try our <a href="/en/templates/invoices">Free Invoice Templates</a> or launch the interactive <a href="/en/tools/free-invoice-generator">Invoice Generator Tool</a> to draft client invoices in under two minutes.
       </p>
     `
   },
@@ -122,7 +122,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Download Free VA Invoice Blueprint</h2>
       <p>
-        Save time and ensure timely payments with our ready-to-use <a href="/en/templates/invoices/freelance-invoice">Freelance Invoice Template</a> or draft a formal agreement with our <a href="/en/templates/contracts/freelance-agreement">Freelance Agreement Template</a>.
+        Save time and ensure timely payments with our ready-to-use <a href="/en/templates/invoices/invoice-freelancer">Freelance Invoice Template</a> or draft a formal agreement with our <a href="/en/templates/contracts/freelance-agreement">Freelance Agreement Template</a>.
       </p>
     `
   },
@@ -212,7 +212,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Automate Tax Computations with Templix AI</h2>
       <p>
-        Never calculate tax rates manually. Use our <a href="/en/tools/invoice-generator">Free Online Invoice Generator</a> to automatically apply local tax percentages and produce print-ready PDF invoices.
+        Never calculate tax rates manually. Use our <a href="/en/tools/free-invoice-generator">Free Online Invoice Generator</a> to automatically apply local tax percentages and produce print-ready PDF invoices.
       </p>
     `
   },
@@ -253,7 +253,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Generate Professional Invoices in Seconds</h2>
       <p>
-        Create an audit-proof freelance invoice right now with Templix AI's <a href="/en/templates/invoices/freelance-invoice">Freelance Invoice Template</a>.
+        Create an audit-proof freelance invoice right now with Templix AI's <a href="/en/templates/invoices/invoice-freelancer">Freelance Invoice Template</a>.
       </p>
     `
   },
@@ -326,7 +326,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Build Your Resume with Templix AI</h2>
       <p>
-        Explore our curated single-column <a href="/en/templates/resumes">ATS Resume Templates</a> or verify your keywords using our free <a href="/en/tools/ats-resume-scanner">ATS Resume Scanner</a>.
+        Explore our curated single-column <a href="/en/templates/resumes">ATS Resume Templates</a> or verify your keywords using our free <a href="/en/tools/ats-resume-checker">ATS Resume Checker</a>.
       </p>
     `
   },
@@ -375,7 +375,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Start Your Career Pivot Today</h2>
       <p>
-        Choose an ATS-compliant template from our <a href="/en/templates/resumes">Resume Library</a> or generate a custom pitch with our <a href="/en/tools/cover-letter-generator">Cover Letter Generator</a>.
+        Choose an ATS-compliant template from our <a href="/en/templates/resumes">Resume Library</a> or generate a custom pitch with our <a href="/en/tools/ai-cover-letter-generator">Cover Letter Generator</a>.
       </p>
     `
   },
@@ -425,7 +425,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Build Your First Resume Free</h2>
       <p>
-        Launch your career with our <a href="/en/templates/resumes/entry-level-resume">Entry-Level Resume Blueprint</a> and pair it with an authentic <a href="/en/templates/letters/cover-letter-internship">Internship Cover Letter</a>.
+        Launch your career with our <a href="/en/templates/resumes/resume-entry-level">Entry-Level Resume Blueprint</a> and pair it with an authentic <a href="/en/templates/letters/internship-cover-letter">Internship Cover Letter</a>.
       </p>
     `
   },
@@ -470,7 +470,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Download ATS-Compliant Healthcare Resumes</h2>
       <p>
-        Format your clinical credentials cleanly with Templix AI's <a href="/en/templates/resumes/nurse-resume">Nursing &amp; Healthcare Resume Template</a>.
+        Format your clinical credentials cleanly with Templix AI's <a href="/en/templates/resumes/resume-registered-nurse">Nursing &amp; Healthcare Resume Template</a>.
       </p>
     `
   },
@@ -576,7 +576,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Draft Free Contracts Instantly</h2>
       <p>
-        Protect your livelihood with our <a href="/en/templates/contracts/freelance-agreement">Freelance Agreement Template</a> and <a href="/en/templates/contracts/non-disclosure-agreement">Standard NDA Template</a>.
+        Protect your livelihood with our <a href="/en/templates/contracts/freelance-agreement">Freelance Agreement Template</a> and <a href="/en/templates/contracts/nda-template">Standard NDA Template</a>.
       </p>
     `
   },
@@ -613,7 +613,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Create Your Web Design Agreement</h2>
       <p>
-        Start your web project securely with our <a href="/en/templates/contracts">Contract Blueprint Collection</a> and bill milestones accurately with our <a href="/en/templates/invoices/freelance-invoice">Invoice Templates</a>.
+        Start your web project securely with our <a href="/en/templates/contracts">Contract Blueprint Collection</a> and bill milestones accurately with our <a href="/en/templates/invoices/invoice-freelancer">Invoice Templates</a>.
       </p>
     `
   },
@@ -668,7 +668,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Download Ready-to-Use NDA Templates</h2>
       <p>
-        Protect your business IP with Templix AI's <a href="/en/templates/contracts/non-disclosure-agreement">Standard NDA Template</a>.
+        Protect your business IP with Templix AI's <a href="/en/templates/contracts/nda-template">Standard NDA Template</a>.
       </p>
     `
   },
@@ -976,7 +976,7 @@ export const batch2New20Posts: BlogPost[] = [
 
       <h2>Create Your First Document in Seconds</h2>
       <p>
-        Experience instant document creation today. Browse our <a href="/en/templates">532+ Free Document Blueprints</a> or create a customized invoice right now in our <a href="/en/tools/invoice-generator">Invoice Generator</a>.
+        Experience instant document creation today. Browse our <a href="/en/templates">Free Document Blueprints</a> or create a customized invoice right now in our <a href="/en/tools/free-invoice-generator">Invoice Generator</a>.
       </p>
     `
   },

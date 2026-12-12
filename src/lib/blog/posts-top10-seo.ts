@@ -348,7 +348,7 @@ export const top10SeoPosts: BlogPost[] = [
 </table>
 
 <h2>Experience Privacy-First AI Document Editing</h2>
-<p>Try our built-in AI assistant inside the <a href="/en/editor/new">Templix AI Document Editor</a> — completely free with no registration required.</p>
+<p>Explore our structured <a href="/en/templates">Templix AI Template Library</a> — preview layouts online free, then sign in or open an instant workspace for AI rewriting and clean PDF or Word exports.</p>
 `,
   },
 

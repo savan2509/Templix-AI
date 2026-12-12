@@ -2741,7 +2741,7 @@ Milestone: 40,000 USD MRR and 85% 6-month retention by Q4 2027.</code></pre>
 </ul>
 
 <h2>Generate Rent Receipts in Seconds</h2>
-<p>Skip the manual formatting. Our free <a href="/en/tools/rent-receipt-generator" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">rent receipt generator</a> fills in the tenant, landlord, amount and period, flags the revenue-stamp rule automatically, and lets you download or print a clean receipt — no sign-up.</p>
+<p>Skip manual formatting. Our <a href="/en/templates/invoices/rent-receipt" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">rent receipt template</a> lets you fill tenant, landlord, amount, and period fields live online — then sign in or start an instant workspace to export a clean printable PDF.</p>
 
 <h2>Frequently Asked Questions</h2>
 <h3>Do I need a revenue stamp on every rent receipt?</h3>
@@ -2797,7 +2797,7 @@ Milestone: 40,000 USD MRR and 85% 6-month retention by Q4 2027.</code></pre>
 </ul>
 
 <h2>Generate a Professional Payslip Free</h2>
-<p>Enter earnings and deductions into our free <a href="/en/tools/salary-slip-generator" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">salary slip generator</a> — it computes gross, total deductions and net pay, then lets you download or print a clean payslip. No sign-up, no watermark.</p>
+<p>Open our structured <a href="/en/templates/letters/salary-slip-format" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">salary slip format template</a> or <a href="/en/tools/salary-breakup-calculator" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">salary breakup calculator</a> to organize gross earnings, statutory deductions, and net pay before exporting clean PDF or Word files with zero watermark.</p>
 
 <h2>Frequently Asked Questions</h2>
 <h3>What's the difference between gross pay and net pay?</h3>

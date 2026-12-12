@@ -19,7 +19,7 @@ export const professionContentA: Record<string, any> = {
       {
         heading: "Licensing, usage rights and print sales",
         body:
-          "Licensing is where photography invoicing differs most from other trades, and it is worth spelling out on the invoice itself. A portrait client usually receives personal-use rights, while a business paying for the same images needs commercial usage, and that distinction should appear as a line item, not a verbal agreement. For commercial work, define the license by scope, duration and territory, for example web and social for one year, and price any extension such as print, billboard or perpetual rights as an add-on. Print and album sales, sales tax where images are considered a taxable product, and rush-delivery fees round out the picture. Because the template is free, fully customizable and needs no sign-up, you can save one version for weddings and another for commercial licensing, then export either to PDF or Word in seconds.",
+          "Licensing is where photography invoicing differs most from other trades, and it is worth spelling out on the invoice itself. A portrait client usually receives personal-use rights, while a business paying for the same images needs commercial usage, and that distinction should appear as a line item, not a verbal agreement. For commercial work, define the license by scope, duration and territory, for example web and social for one year, and price any extension such as print, billboard or perpetual rights as an add-on. Print and album sales, sales tax where images are considered a taxable product, and rush-delivery fees round out the picture. Because the template is free and customizable, you can preview it online, keep one version for weddings and another for commercial licensing in your workspace, then export either to PDF or Word.",
       },
     ],
     faqs: [
@@ -46,7 +46,7 @@ export const professionContentA: Record<string, any> = {
       {
         question: "Can I use this invoice for both weddings and commercial jobs?",
         answer:
-          "Yes. The template is free and fully customizable with no sign-up, so you can keep one version tailored to wedding packages and another for commercial licensing, then export whichever you need to PDF or Word.",
+          "Yes. You can preview the layout free online and sign in to keep separate presets tailored to wedding packages and commercial licensing, then export whichever you need to PDF or Word.",
       },
     ],
   },
@@ -56,7 +56,7 @@ export const professionContentA: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Graphic Designer Invoice Template",
     subtitle:
-      "A free graphic designer invoice template for logos, branding and print projects. Bill by project or by hour, itemize concepts, revision rounds and file handover, and export a professional PDF clients can pay without any account.",
+      "A free graphic designer invoice template for logos, branding and print projects. Bill by project or by hour, itemize concepts, revision rounds and file handover, and export a clean PDF.",
     sections: [
       {
         heading: "Project fees, hourly work and revision rounds",
@@ -71,7 +71,7 @@ export const professionContentA: Record<string, any> = {
       {
         heading: "Expenses, licensing and print management",
         body:
-          "Beyond your design time, several pass-through costs belong on the invoice so you are not absorbing them. Stock photography, premium fonts and icon licenses should be listed and, where appropriate, marked up or billed at cost with the license transferred to the client. If you manage printing, list the print run as a separate line from your design fee, since the markup and the creative work are different things. Usage licensing matters too: a logo used across a national campaign may warrant broader rights than a one-off flyer, and you can charge for extended or exclusive usage. Late-payment terms, typically net 14 or net 30 with a stated fee or percentage on overdue balances, keep cash flow predictable. Because the template is free, customizable and export-ready to PDF or Word with no sign-up, you can save presets for logo, branding and retainer work.",
+          "Beyond your design time, several pass-through costs belong on the invoice so you are not absorbing them. Stock photography, premium fonts and icon licenses should be listed and, where appropriate, marked up or billed at cost with the license transferred to the client. If you manage printing, list the print run as a separate line from your design fee, since the markup and the creative work are different things. Usage licensing matters too: a logo used across a national campaign may warrant broader rights than a one-off flyer, and you can charge for extended or exclusive usage. Late-payment terms, typically net 14 or net 30 with a stated fee or percentage on overdue balances, keep cash flow predictable. Because the template is free and customizable, you can preview online and use your workspace presets for logo, branding and retainer work before exporting to PDF or Word.",
       },
     ],
     faqs: [
@@ -108,7 +108,7 @@ export const professionContentA: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Web Developer Invoice Template",
     subtitle:
-      "A free web developer invoice template for freelance builds and retainers. Bill by milestone, sprint or hour, itemize development, hosting and third-party costs, and send a clean PDF invoice with clear net terms and no sign-up.",
+      "A free web developer invoice template for freelance builds and retainers. Bill by milestone, sprint or hour, itemize development, hosting and third-party costs, and export a clean PDF invoice with clear net terms.",
     sections: [
       {
         heading: "Milestones, hourly rates and sprints",
@@ -123,7 +123,7 @@ export const professionContentA: Record<string, any> = {
       {
         heading: "Third-party costs, hosting and payment terms",
         body:
-          "A web invoice is rarely just labor. Hosting, domains, SSL certificates, premium plugins, API subscriptions and paid themes are recurring or one-off costs that should be listed as pass-through lines, either billed at cost or bundled into a managed-hosting fee so the client knows what they are paying for. Keeping these separate from development hours also makes annual renewals predictable. Payment terms matter for cash flow: net 14 or net 30 is typical, with a late fee or interest clause on overdue invoices, and it is worth noting that final code or deployment to the client's production environment happens once the invoice is settled. Because the template is free, customizable and exports to PDF or Word without any sign-up, you can keep separate presets for project milestones, monthly retainers and ad-hoc hourly support.",
+          "A web invoice is rarely just labor. Hosting, domains, SSL certificates, premium plugins, API subscriptions and paid themes are recurring or one-off costs that should be listed as pass-through lines, either billed at cost or bundled into a managed-hosting fee so the client knows what they are paying for. Keeping these separate from development hours also makes annual renewals predictable. Payment terms matter for cash flow: net 14 or net 30 is typical, with a late fee or interest clause on overdue invoices, and it is worth noting that final code or deployment to the client's production environment happens once the invoice is settled. Because the template is free and customizable, you can preview online and use your workspace to keep separate presets for project milestones, monthly retainers and ad-hoc hourly support before exporting PDF or Word.",
       },
     ],
     faqs: [
@@ -160,7 +160,7 @@ export const professionContentA: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Tutor Invoice Template",
     subtitle:
-      "A free tutor invoice template for private lessons and exam prep. Bill by the hour or by lesson package, log session dates, apply sibling or block discounts, and send parents a clear PDF invoice with no account required.",
+      "A free tutor invoice template for private lessons and exam prep. Bill by the hour or by lesson package, log session dates, apply sibling or block discounts, and export a clear PDF invoice.",
     sections: [
       {
         heading: "Per-session, hourly and package billing",
@@ -175,7 +175,7 @@ export const professionContentA: Record<string, any> = {
       {
         heading: "Materials, travel and payment terms",
         body:
-          "Beyond lesson time, a few extras belong on a tutor invoice. If you provide workbooks, past papers, printed practice sets or a paid online platform, list them as separate materials lines rather than folding the cost into your hourly rate. Tutors who travel to a student's home can add a travel or mileage line for sessions beyond their usual area, keeping the teaching rate and the travel cost distinct. Most private tutoring is paid promptly, but stating a due date, such as payment within seven days of the invoice or before the next block begins, keeps things clear, and a small late fee is reasonable for chronically late payers. In many regions private tuition is tax-exempt or below the VAT threshold, so check your local rules before adding tax. The template is free, customizable and exports to PDF or Word with no sign-up.",
+          "Beyond lesson time, a few extras belong on a tutor invoice. If you provide workbooks, past papers, printed practice sets or a paid online platform, list them as separate materials lines rather than folding the cost into your hourly rate. Tutors who travel to a student's home can add a travel or mileage line for sessions beyond their usual area, keeping the teaching rate and the travel cost distinct. Most private tutoring is paid promptly, but stating a due date, such as payment within seven days of the invoice or before the next block begins, keeps things clear, and a small late fee is reasonable for chronically late payers. In many regions private tuition is tax-exempt or below the VAT threshold, so check your local rules before adding tax. The template is free to preview online and customize inside your workspace before exporting clean PDF or Word copies.",
       },
     ],
     faqs: [

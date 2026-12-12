@@ -293,9 +293,9 @@ export const professionContentF: Record<string, any> = {
           "Yes. You can add optional line items for post-launch maintenance retainers, CMS training sessions, and advanced SEO setup.",
       },
       {
-        question: "Is this quotation template free with instant PDF export?",
+        question: "Is this quotation template free with clean PDF export?",
         answer:
-          "Yes. 100% free with no account or sign-up needed, exporting cleanly to PDF and Word.",
+          "Yes. Preview your quotation free online, then sign in or open a quick browser workspace to export clean PDF and Word files.",
       },
     ],
   },
@@ -422,7 +422,7 @@ export const professionContentF: Record<string, any> = {
       {
         question: "Can I download this resume in Word and PDF?",
         answer:
-          "Yes. Edit directly online and export to both print-ready PDF and editable DOCX formats with no sign-up.",
+          "Yes. Preview live online, then sign in or use an instant workspace to export both print-ready PDF and editable DOCX formats.",
       },
     ],
   },

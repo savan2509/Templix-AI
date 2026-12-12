@@ -8,6 +8,9 @@ import { allFallbackTemplates } from "@/data/templates-fallback";
 import { ALL_TOOLS } from "@/data/tools";
 import { STATIC_BLOG_POSTS } from "@/lib/blog-data";
 import { comparisonPosts } from "@/lib/blog/posts-comparisons";
+import { professionRoutes } from "@/features/templates/profession-content";
+import { getAllFaqTopics } from "@/data/faq-topics";
+import { INDIVIDUAL_FAQS } from "@/data/faq-individual";
 import { PRODUCTS_DATA } from "@/data/products";
 import { SERVICES_DATA } from "@/data/services";
 import { INDUSTRIES_DATA } from "@/data/industries";
@@ -20,7 +23,6 @@ import {
   Wrench,
   Sparkles,
   BookOpen,
-  ArrowRight,
   GitCompare,
   Building2,
   ShieldCheck,
@@ -87,6 +89,8 @@ export default async function SitemapPage({ params }: PageProps) {
       templates: list,
     };
   });
+  const professions = professionRoutes();
+  const faqClusters = getAllFaqTopics();
   const blogOnlyPosts = STATIC_BLOG_POSTS.filter((p) => !p.slug.startsWith("templix-ai-vs-"));
 
   return (
@@ -116,6 +120,9 @@ export default async function SitemapPage({ params }: PageProps) {
             <a href="#templates" className="px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 hover:bg-blue-100">
               Templates ({allFallbackTemplates.length})
             </a>
+            <a href="#professions" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
+              Professions ({professions.length})
+            </a>
             <a href="#tools" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
               Tools ({ALL_TOOLS.length})
             </a>
@@ -130,6 +137,9 @@ export default async function SitemapPage({ params }: PageProps) {
             </a>
             <a href="#use-cases" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
               Use Cases ({ALL_USE_CASE_SLUGS.length})
+            </a>
+            <a href="#faq-topics" className="px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200">
+              FAQs ({faqClusters.length + INDIVIDUAL_FAQS.length})
             </a>
           </div>
 
@@ -177,6 +187,28 @@ export default async function SitemapPage({ params }: PageProps) {
                     ))}
                   </ul>
                 </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Section 1b: Profession & Role Landing Pages */}
+          <section id="professions" className="space-y-6 scroll-mt-24">
+            <div className="flex items-center gap-2.5 pb-3 border-b border-zinc-200 dark:border-zinc-800">
+              <Sparkles className="h-6 w-6 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-2xl font-bold text-zinc-900 dark:text-white">
+                Profession &amp; Industry Template Pages ({professions.length})
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+              {professions.map(({ category, niche }) => (
+                <Link
+                  key={`${category}-${niche}`}
+                  href={`/${locale}/templates/${category}/${niche}`}
+                  className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-blue-400 hover:bg-blue-50/40 dark:hover:bg-blue-950/20 text-xs font-semibold text-zinc-800 dark:text-zinc-200 transition-all truncate capitalize"
+                >
+                  {niche.replace(/-/g, " ")} ({category})
+                </Link>
               ))}
             </div>
           </section>
@@ -257,7 +289,7 @@ export default async function SitemapPage({ params }: PageProps) {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-              {blogOnlyPosts.slice(0, 48).map((post) => (
+              {blogOnlyPosts.map((post) => (
                 <Link
                   key={post.slug}
                   href={`/${locale}/blog/${post.slug}`}
@@ -267,17 +299,6 @@ export default async function SitemapPage({ params }: PageProps) {
                 </Link>
               ))}
             </div>
-            {blogOnlyPosts.length > 48 && (
-              <div className="pt-2 text-center">
-                <Link
-                  href={`/${locale}/blog`}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold hover:bg-blue-700 transition-colors"
-                >
-                  <span>Browse All {blogOnlyPosts.length} Guides in Blog Hub</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </div>
-            )}
           </section>
 
           {/* Section 6: Products, Services & Industry Solutions */}
@@ -320,6 +341,59 @@ export default async function SitemapPage({ params }: PageProps) {
             </div>
           </section>
 
+
+          {/* Section 6b: Workflow Use Cases */}
+          <section id="use-cases" className="space-y-6 scroll-mt-24">
+            <div className="flex items-center gap-2.5 pb-3 border-b border-zinc-200 dark:border-zinc-800">
+              <FileText className="h-6 w-6 text-violet-600 dark:text-violet-400" />
+              <h2 className="text-2xl font-bold text-zinc-900 dark:text-white">
+                Document Use Cases &amp; Role Guides ({ALL_USE_CASE_SLUGS.length})
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+              {ALL_USE_CASE_SLUGS.map((slug) => (
+                <Link
+                  key={slug}
+                  href={`/${locale}/use-cases/${slug}`}
+                  className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-violet-400 hover:bg-violet-50/40 dark:hover:bg-violet-950/20 text-xs font-semibold text-zinc-800 dark:text-zinc-200 transition-all truncate capitalize"
+                >
+                  {slug.replace(/-/g, " ")}
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          {/* Section 6c: FAQ Topic Clusters & Individual FAQs */}
+          <section id="faq-topics" className="space-y-6 scroll-mt-24">
+            <div className="flex items-center gap-2.5 pb-3 border-b border-zinc-200 dark:border-zinc-800">
+              <BookOpen className="h-6 w-6 text-teal-600 dark:text-teal-400" />
+              <h2 className="text-2xl font-bold text-zinc-900 dark:text-white">
+                FAQ Topic Guides ({faqClusters.length + INDIVIDUAL_FAQS.length})
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+              {faqClusters.map((topic) => (
+                <Link
+                  key={topic.slug}
+                  href={`/${locale}/faq/${topic.slug}`}
+                  className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-teal-400 text-xs font-bold text-zinc-900 dark:text-white transition-all truncate"
+                >
+                  {topic.h1}
+                </Link>
+              ))}
+              {INDIVIDUAL_FAQS.map((ind) => (
+                <Link
+                  key={ind.slug}
+                  href={`/${locale}/faq/${ind.slug}`}
+                  className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-teal-400 text-xs font-medium text-zinc-700 dark:text-zinc-300 transition-all truncate"
+                >
+                  {ind.question}
+                </Link>
+              ))}
+            </div>
+          </section>
 
           {/* Section 7: Company, Trust & Security */}
           <section className="p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 space-y-4">

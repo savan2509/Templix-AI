@@ -5,6 +5,7 @@ import { getCategoryHub, CATEGORY_HUBS } from "@/data/categories";
 import { allFallbackTemplates } from "@/data/templates-fallback";
 import { getProfessionsByCategory } from "@/features/templates/profession-content";
 import { SEOEngine } from "@/services/seo";
+import { normalizeLocaleHref } from "@/lib/seo/href";
 import Schema from "@/components/seo/Schema";
 import TemplateThumbnail from "@/components/TemplateThumbnail";
 import { siteConfig } from "@/config/site";
@@ -243,7 +244,7 @@ export default async function CategoryDetailPage({ params }: PageProps) {
               {category.relatedProducts.map((p, i) => (
                 <Link
                   key={i}
-                  href={p.href}
+                  href={normalizeLocaleHref(p.href, locale)}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-xs font-bold text-blue-600 dark:text-blue-400 hover:border-blue-500 transition-all"
                 >
                   <Sparkles className="h-3.5 w-3.5" />

@@ -140,7 +140,7 @@ export const longTailPosts: BlogPost[] = [
     <a href="/en/templates/business-plans/saas-startup" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-600 text-white font-bold text-xs hover:bg-amber-700 transition-colors">
       Use SaaS Business Plan Template &rarr;
     </a>
-    <a href="/en/category/business-plans" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-amber-300 dark:border-amber-700 text-amber-700 dark:text-amber-300 font-bold text-xs hover:bg-amber-100 dark:hover:bg-amber-900/50 transition-colors">
+    <a href="/en/category/business-plan" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-amber-300 dark:border-amber-700 text-amber-700 dark:text-amber-300 font-bold text-xs hover:bg-amber-100 dark:hover:bg-amber-900/50 transition-colors">
       View All Business Plans
     </a>
   </div>

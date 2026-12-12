@@ -6,7 +6,7 @@ export const invoicesExtra4Templates: any[] = [
     "id": "invoice-free-template",
     "slug": "invoice-free-template",
     "title": "Free Invoice Template",
-    "description": "Simple, professional free invoice template. Download as PDF or Word in seconds — no sign-up or credit card required.",
+    "description": "Simple, clean free invoice template. Preview live online, then sign in or open an instant workspace to customize and export PDF or Word.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
@@ -1500,14 +1500,14 @@ export const invoicesExtra4Templates: any[] = [
   {
     "id": "invoice-consulting-v2",
     "slug": "invoice-consulting-v2",
-    "title": "Consulting Invoice Template",
+    "title": "Retainer & Expense Consulting Invoice Template",
     "description": "Professional consulting invoice for management and IT consultants. Supports multi-phase engagements, expense reimbursement, and retainer offsets.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
     "image": "/templates/invoice-consulting-v2.jpg",
     "content": {
-      "title": "Consulting Invoice Template",
+      "title": "Retainer & Expense Consulting Invoice Template",
       "fields": [
         "firmName",
         "firmRegistrationNumber",
@@ -2119,14 +2119,14 @@ export const invoicesExtra4Templates: any[] = [
   {
     "id": "invoice-photography-v2",
     "slug": "invoice-photography-v2",
-    "title": "Photography Invoice Template",
+    "title": "Studio Photography Licensing Invoice Template",
     "description": "Photography studio invoice covering shoot fees, post-processing, print packages, travel costs, and image licensing rights.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
     "image": "/templates/invoice-photography-v2.jpg",
     "content": {
-      "title": "Photography Invoice Template",
+      "title": "Studio Photography Licensing Invoice Template",
       "fields": [
         "photographerFullName",
         "studioName",
@@ -3562,14 +3562,14 @@ export const invoicesExtra4Templates: any[] = [
   {
     "id": "invoice-contractor-v2",
     "slug": "invoice-contractor-v2",
-    "title": "Contractor Invoice Template",
+    "title": "Construction & Subcontractor Invoice Template",
     "description": "Construction contractor invoice with labor crew breakdown, materials, subcontractor costs, equipment, permit fees, and retention.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
     "image": "/templates/invoice-contractor-v2.jpg",
     "content": {
-      "title": "Contractor Invoice Template",
+      "title": "Construction & Subcontractor Invoice Template",
       "fields": [
         "contractorBusinessName",
         "contractorLicenseNumber",
@@ -6184,14 +6184,14 @@ export const invoicesExtra4Templates: any[] = [
   {
     "id": "invoice-cleaning-service-v2",
     "slug": "invoice-cleaning-service-v2",
-    "title": "Cleaning Service Invoice Template",
+    "title": "Recurring Commercial Cleaning Invoice Template",
     "description": "Residential and commercial cleaning service invoice with per-room pricing, deep-clean add-ons, supply charges, and recurring billing.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
     "image": "/templates/invoice-cleaning-service-v2.jpg",
     "content": {
-      "title": "Cleaning Service Invoice Template",
+      "title": "Recurring Commercial Cleaning Invoice Template",
       "fields": [
         "cleaningCompanyName",
         "cleaningLicenseNumber",
@@ -7127,14 +7127,14 @@ export const invoicesExtra4Templates: any[] = [
   {
     "id": "invoice-restaurant-v2",
     "slug": "invoice-restaurant-v2",
-    "title": "Restaurant Invoice Template",
+    "title": "Restaurant Catering & Bulk Order Invoice Template",
     "description": "Restaurant and catering invoice for bulk food orders, corporate events, office lunches, and recurring food delivery contracts.",
     "isPremium": false,
     "categorySlug": "invoices",
     "categoryName": "Invoices",
     "image": "/templates/invoice-restaurant-v2.jpg",
     "content": {
-      "title": "Restaurant Invoice Template",
+      "title": "Restaurant Catering & Bulk Order Invoice Template",
       "fields": [
         "restaurantName",
         "restaurantFSSAILicense",

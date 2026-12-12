@@ -4,7 +4,7 @@ export interface UseCaseData {
   metaTitle: string;
   description: string;
   metaDescription: string;
-  category: "Resumes" | "Invoices" | "Letters" | "Proposals" | "Contracts" | "Reports" | "AI Tools";
+  category: "Resumes" | "Invoices" | "Quotations" | "Letters" | "Proposals" | "Contracts" | "Reports" | "AI Tools";
   primaryKeyword: string;
   secondaryKeywords: string[];
   readTime: number;
@@ -145,10 +145,10 @@ export const USE_CASES_RAW: UseCaseData[] = [
     ],
     solution: "Templix AI provides single-column, HRXML-compliant fresher resume templates that prioritize academic projects, technical skill matrices, certifications, and leadership roles. Our AI writing assistant auto-suggests bullet points and exports clean, watermark-free PDFs.",
     features: [
-      { title: "ATS Single-Column HRXML Layouts", desc: "Guarantees 100% parsing accuracy across major ATS screeners like Workday, Taleo, and Greenhouse." },
+      { title: "ATS Single-Column HRXML Layouts", desc: "Structured cleanly for standard parsing across common ATS screeners like Workday, Taleo, and Greenhouse." },
       { title: "Project-First Structure", desc: "Puts academic projects, capstone repos, and certifications front and center." },
       { title: "AI Bullet Optimizer", desc: "Transforms basic project descriptions into high-impact, quantifiable accomplishment statements." },
-      { title: "Instant Watermark-Free Export", desc: "Download unlimited PDF and Microsoft Word (.docx) files free of charge." }
+      { title: "Watermark-Free PDF & Word Export", desc: "Preview online and export unlimited PDF and Microsoft Word (.docx) files with zero watermarks." }
     ],
     steps: [
       "Select the 'Fresher & Entry-Level ATS Resume' blueprint.",
@@ -178,21 +178,21 @@ export const USE_CASES_RAW: UseCaseData[] = [
     faqs: [
       { q: "How do I make a resume if I have no work experience?", a: "Focus on your academic projects, degree details, technical skill stack, online certifications, and student club leadership. Templix AI provides specialized blueprints for freshers." },
       { q: "Is Templix AI really 100% free for downloading resumes?", a: "Yes. Templix AI allows unlimited PDF and Word downloads without paywalls, trial credit cards, or watermarks." },
-      { q: "Are fresher resumes from Templix AI ATS-friendly?", a: "Yes. All Templix AI resume templates follow strict single-column HRXML formatting standards for 100% ATS parser compatibility." },
+      { q: "Are fresher resumes from Templix AI ATS-friendly?", a: "Yes. Templix AI resume templates follow clean single-column hierarchy, readable fonts, and standard headings designed for ATS parsing." },
       { q: "Can I edit my fresher resume in Microsoft Word later?", a: "Yes. You can export native editable .docx files alongside PDF formats." },
-      { q: "How many pages should a fresher resume be?", a: "A fresher resume should always be exactly 1 page long. Templix AI automatically optimizes line spacing to fit 1 page." }
+      { q: "How many pages should a fresher resume be?", a: "A fresher resume should usually fit cleanly on 1 concise page highlighting projects, skills, and education." }
     ],
     relatedLinks: [
       { title: "Free Resume Builder for Students", href: "/en/use-cases/resume-builder-for-students" },
       { title: "AI Resume Builder for Software Engineers", href: "/en/use-cases/resume-builder-for-software-engineers" },
       { title: "AI Cover Letter Generator for Freshers", href: "/en/use-cases/cover-letter-for-freshers" },
-      { title: "Templix AI vs Resume.io", href: "/en/blog/templix-ai-vs-resume-io" },
-      { title: "Templix AI vs Zety", href: "/en/blog/templix-ai-vs-zety" },
-      { title: "Templix AI vs Enhancv", href: "/en/blog/templix-ai-vs-enhancv" },
-      { title: "Templix AI vs Novorésumé", href: "/en/blog/templix-ai-vs-novoresume" },
-      { title: "Templix AI vs Rezi", href: "/en/blog/templix-ai-vs-rezi" },
-      { title: "Templix AI vs Kickresume", href: "/en/blog/templix-ai-vs-kickresume" },
-      { title: "Templix AI vs ChatGPT for Resumes", href: "/en/blog/templix-ai-vs-chatgpt" }
+      { title: "Templix AI vs Resume.io", href: "/en/compare/templix-ai-vs-resume-io" },
+      { title: "Templix AI vs Zety", href: "/en/compare/templix-ai-vs-zety" },
+      { title: "Templix AI vs Enhancv", href: "/en/compare/templix-ai-vs-enhancv" },
+      { title: "Templix AI vs Novorésumé", href: "/en/compare/templix-ai-vs-novoresume" },
+      { title: "Templix AI vs Rezi", href: "/en/compare/templix-ai-vs-rezi" },
+      { title: "Templix AI vs Kickresume", href: "/en/compare/templix-ai-vs-kickresume" },
+      { title: "Templix AI vs ChatGPT for Resumes", href: "/en/compare/templix-ai-vs-chatgpt" }
     ]
   },
 
@@ -257,7 +257,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     faqs: [
       { q: "How do I calculate tax on a freelance invoice?", a: "Templix AI automatically calculates sales tax, GST, or VAT based on your input tax percentage." },
       { q: "Can I add PayPal or Bank transfer info to my invoice?", a: "Yes. Templix AI has dedicated fields for SWIFT/IBAN bank transfers, PayPal, Zelle, and stripe payment links." },
-      { q: "Do I need to create an account to send an invoice?", a: "No account is required. Generate and export PDF invoices directly in your web browser." },
+      { q: "Do I need an account to create and export an invoice?", a: "You can preview invoices live online without signing in, then sign in or start an instant browser workspace to save edits and export PDF or Word files." },
       { q: "What invoice payment terms should freelancers use?", a: "Common terms include Net 15 or Net 30 days, or 'Due Upon Receipt' for small project milestones." },
       { q: "Can I export invoices as Microsoft Word files?", a: "Yes. You can download invoices as PDF or editable DOCX files." }
     ],
@@ -268,10 +268,10 @@ export const USE_CASES_RAW: UseCaseData[] = [
       { title: "Free GST Invoice Generator India", href: "/en/use-cases/gst-invoice-generator-india" },
       { title: "Contract Generator for Freelancers", href: "/en/use-cases/contract-generator" },
       { title: "Proposal Generator for Freelancers", href: "/en/use-cases/proposal-generator-for-freelancers" },
-      { title: "Templix AI vs Canva Docs", href: "/en/blog/templix-ai-vs-canva-docs" },
-      { title: "Templix AI vs Google Docs", href: "/en/blog/templix-ai-vs-google-docs" },
-      { title: "Templix AI vs Smallpdf", href: "/en/blog/templix-ai-vs-smallpdf" },
-      { title: "Templix AI vs Adobe Acrobat", href: "/en/blog/templix-ai-vs-adobe-acrobat" }
+      { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" },
+      { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+      { title: "Templix AI vs Smallpdf", href: "/en/compare/templix-ai-vs-smallpdf" },
+      { title: "Templix AI vs Adobe Acrobat", href: "/en/compare/templix-ai-vs-adobe-acrobat" }
     ]
   },
 
@@ -301,9 +301,9 @@ export const USE_CASES_RAW: UseCaseData[] = [
     ],
     solution: "Templix AI combines single-column HRXML ATS resume templates with integrated AI writing tools. Describe your work history or target role, and our AI polishes your bullet points and generates print-ready PDFs for free.",
     features: [
-      { title: "HRXML ATS Compliance", desc: "Guarantees 100% parsing accuracy on Taleo, Workday, Greenhouse, and Lever." },
-      { title: "AI Bullet Generator", desc: "Transforms plain duty descriptions into metric-driven accomplishment statements." },
-      { title: "100% Free Downloads", desc: "Download watermark-free PDF and editable DOCX files with zero subscription paywalls." },
+      { title: "ATS-Friendly Single-Column Layouts", desc: "Structured for reliable text parsing across systems such as Workday, Taleo, Greenhouse, and Lever." },
+      { title: "AI Bullet Generator", desc: "Turns plain duty descriptions into metric-driven accomplishment statements." },
+      { title: "Watermark-Free Downloads", desc: "Export clean PDF and editable DOCX files without paywalled watermarks." },
       { title: "Real-Time Visual Editor", desc: "See your resume update live in paper format as you fill in parameters." }
     ],
     steps: [
@@ -334,7 +334,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
       { q: "Is Templix AI Resume Builder really free?", a: "Yes. Templix AI is 100% free with unlimited PDF and Word exports." },
       { q: "Can I tailor my resume for specific job descriptions?", a: "Yes. Use our AI writing tools to match keywords from job postings directly into your skills and work history." },
       { q: "Does Templix AI support Word (.docx) downloads?", a: "Yes. You can export both PDF and editable DOCX files." },
-      { q: "Are my personal details stored on server databases?", a: "No. Templix AI processes resume rendering client-side in your browser for 100% data privacy." }
+      { q: "How are my resume edits saved?", a: "You can preview resumes online right away, then sign in or launch a local browser workspace to save drafts and export PDF or Word." }
     ],
     relatedLinks: [
       { title: "Free Resume Builder for Freshers", href: "/en/use-cases/resume-builder-for-freshers" },
@@ -342,11 +342,11 @@ export const USE_CASES_RAW: UseCaseData[] = [
       { title: "Free Resume Builder for Students", href: "/en/use-cases/resume-builder-for-students" },
       { title: "Resume Builder for Teachers", href: "/en/use-cases/resume-builder-for-teachers" },
       { title: "Resume Builder for Nurses", href: "/en/use-cases/resume-builder-for-nurses" },
-      { title: "Templix AI vs Resume.io", href: "/en/blog/templix-ai-vs-resume-io" },
-      { title: "Templix AI vs Zety", href: "/en/blog/templix-ai-vs-zety" },
-      { title: "Templix AI vs Enhancv", href: "/en/blog/templix-ai-vs-enhancv" },
-      { title: "Templix AI vs Novorésumé", href: "/en/blog/templix-ai-vs-novoresume" },
-      { title: "Templix AI vs Kickresume", href: "/en/blog/templix-ai-vs-kickresume" }
+      { title: "Templix AI vs Resume.io", href: "/en/compare/templix-ai-vs-resume-io" },
+      { title: "Templix AI vs Zety", href: "/en/compare/templix-ai-vs-zety" },
+      { title: "Templix AI vs Enhancv", href: "/en/compare/templix-ai-vs-enhancv" },
+      { title: "Templix AI vs Novorésumé", href: "/en/compare/templix-ai-vs-novoresume" },
+      { title: "Templix AI vs Kickresume", href: "/en/compare/templix-ai-vs-kickresume" }
     ]
   },
 
@@ -410,7 +410,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     faqs: [
       { q: "Is Templix AI Invoice Generator free?", a: "Yes. You can generate and download unlimited PDF invoices free of charge." },
       { q: "Can I generate GST invoices for Indian business compliance?", a: "Yes. Templix AI supports CGST, SGST, IGST tax splits and HSN/SAC codes." },
-      { q: "Does Templix AI store my client billing data?", a: "No. Invoice generation occurs in your browser with zero server data retention." },
+      { q: "Does Templix AI store my invoice drafts?", a: "Signed-in users can save drafts to their account or keep instant workspace drafts inside the browser, with full control to delete anytime." },
       { q: "Can I download invoices as Microsoft Word files?", a: "Yes. Both PDF and editable DOCX formats are supported." },
       { q: "How do I add payment instructions?", a: "Use the dedicated payment details field to include bank accounts, PayPal, or payment URLs." }
     ],
@@ -420,9 +420,9 @@ export const USE_CASES_RAW: UseCaseData[] = [
       { title: "Invoice Generator for Consultants", href: "/en/use-cases/invoice-generator-for-consultants" },
       { title: "Free GST Invoice Generator India", href: "/en/use-cases/gst-invoice-generator-india" },
       { title: "Contract Generator for Freelancers", href: "/en/use-cases/contract-generator" },
-      { title: "Templix AI vs Canva Docs", href: "/en/blog/templix-ai-vs-canva-docs" },
-      { title: "Templix AI vs Google Docs", href: "/en/blog/templix-ai-vs-google-docs" },
-      { title: "Templix AI vs Smallpdf", href: "/en/blog/templix-ai-vs-smallpdf" },
+      { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" },
+      { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+      { title: "Templix AI vs Smallpdf", href: "/en/compare/templix-ai-vs-smallpdf" },
       { title: "Templix AI vs Adobe Acrobat", href: "/en/compare/templix-ai-vs-adobe-acrobat" },
       { title: "Templix AI vs DocHub", href: "/en/compare/templix-ai-vs-dochub" },
     ],
@@ -434,7 +434,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     title: "Free Invoice Template for Word (Editable .docx Download)",
     metaTitle: "Free Invoice Template for Word: Editable .docx Download",
     description: "Get a professional invoice template you can open and edit directly in Microsoft Word. Fill in your details online, then export a clean, watermark-free .docx file.",
-    metaDescription: "Free invoice template for Word. Build it online, then download an editable .docx file with tax rows, payment terms, and your logo — no watermark, no sign-up.",
+    metaDescription: "Free invoice template for Word. Fill totals online, sign in to edit & export an editable .docx file with tax rows and payment terms — zero watermarks.",
     category: "Invoices",
     primaryKeyword: "invoice template for word",
     secondaryKeywords: ["word invoice template", "editable invoice template", "invoice template docx", "microsoft word invoice template", "free downloadable invoice template"],
@@ -449,15 +449,15 @@ export const USE_CASES_RAW: UseCaseData[] = [
     challenges: [
       "Blank Word invoice templates from generic template galleries have broken table formatting once you start editing.",
       "Manually calculating subtotals, tax, and totals inside a Word table instead of a real generator.",
-      "Most 'free' Word templates require an email signup or add a watermark to the download.",
+      "Most paid templates add subscription paywalls or a watermark to exported downloads.",
       "Re-typing the same business details every time a new client invoice is needed.",
     ],
-    solution: "Templix AI lets you fill in your invoice details in a live online editor — line items, tax, and totals calculate automatically — then export a clean, editable Microsoft Word (.docx) file alongside a print-ready PDF. You get the accuracy of a generator with the flexibility of a native Word document, with no watermark and no account required.",
+    solution: "Templix AI lets you preview and fill your invoice fields online — line items, tax, and totals compute cleanly — then sign in to edit the full document and export an editable Microsoft Word (.docx) file alongside a print-ready PDF with zero watermarks.",
     features: [
       { title: "True .docx Export", desc: "Downloads as a native Word file, not a locked PDF-to-Word conversion, so every field stays editable." },
-      { title: "Auto-Calculated Totals", desc: "Subtotal, tax, and grand total update automatically as you edit line items in the browser." },
-      { title: "Logo & Brand Colors", desc: "Add your logo and adjust accent colors before exporting, so the Word file matches your brand from the first open." },
-      { title: "No Watermark, No Sign-Up", desc: "Every export is a clean file with no Templix AI branding and no forced account creation." },
+      { title: "Auto-Calculated Totals", desc: "Subtotal, tax, and grand total reconcile clearly before you export." },
+      { title: "Custom Business Details", desc: "Include your company header, tax ID, and payment instructions before exporting to Word." },
+      { title: "Watermark-Free File Export", desc: "Every export produces clean DOCX and PDF files without Templix AI watermarks." },
     ],
     steps: [
       "Open the invoice editor and choose a Word-friendly invoice layout.",
@@ -489,7 +489,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     faqs: [
       { q: "Will the Word file keep its formatting when I open it?", a: "Yes. The .docx export is generated as a native Word document, so tables, fonts, and spacing render correctly in Microsoft Word, Word Online, and most Word-compatible apps." },
       { q: "Can I still edit the invoice after downloading the Word file?", a: "Yes. Every field — text, table rows, logo placement — stays fully editable once opened in Word, exactly like a normal document." },
-      { q: "Is there a watermark on the free Word invoice download?", a: "No. Templix AI invoices export completely watermark-free, with no account or payment required." },
+      { q: "Is there a watermark on the Word invoice download?", a: "No. Signed-in and instant-workspace users can export clean DOCX and PDF invoices completely watermark-free." },
       { q: "Can I also get the same invoice as a PDF?", a: "Yes. You can export the identical invoice as a print-ready PDF in addition to the Word file, using the same data." },
       { q: "Does the Word template support tax fields like GST or VAT?", a: "Yes. You can add percentage-based tax rows, and the total recalculates automatically before you export." },
     ],
@@ -513,7 +513,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     title: "Free Resume Template for Word (ATS-Friendly .docx Download)",
     metaTitle: "Free Resume Template for Word: ATS-Friendly .docx Download",
     description: "Download ATS-friendly resume templates for Microsoft Word. Edit online with AI bullet points, then export an editable .docx or PDF file with zero watermark.",
-    metaDescription: "Free ATS resume template for Word. Customize your skills and work history online, then export an editable .docx or PDF format — no paywalls or sign-up.",
+    metaDescription: "Free ATS resume template for Word. Customize your skills and work history online, then sign in to export editable .docx or PDF files with zero watermarks.",
     category: "Resumes",
     primaryKeyword: "resume template for word",
     secondaryKeywords: ["word resume template", "ATS resume template word", "editable resume template docx", "microsoft word resume template", "free cv template word"],
@@ -535,8 +535,8 @@ export const USE_CASES_RAW: UseCaseData[] = [
     features: [
       { title: "Native .docx Typography", desc: "Formats with standard ATS-safe fonts and clean margins that render identically in Microsoft Word." },
       { title: "AI Bullet Polish", desc: "Turns plain job descriptions into quantified achievement metrics before exporting." },
-      { title: "Single-Column HRXML Layout", desc: "Tested across Workday, Taleo, and Greenhouse to guarantee 100% parsing accuracy." },
-      { title: "100% Free Word Export", desc: "Download editable Word files instantly with no account, trial, or watermark." },
+      { title: "Single-Column ATS Layout", desc: "Formatted with clean section headings and readable text to support ATS systems like Workday and Taleo." },
+      { title: "Watermark-Free Word Export", desc: "Sign in or start a workspace to export editable Word and PDF files with zero watermarks." },
     ],
     steps: [
       "Choose a Word-optimized single-column ATS resume layout.",
@@ -563,7 +563,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     faqs: [
       { q: "Will the Word resume format pass ATS screeners?", a: "Yes. Templix AI Word resume templates use single-column layouts and standard header tags tested across Workday, Taleo, and Greenhouse." },
       { q: "Can I edit my resume in Word after downloading?", a: "Yes. The downloaded .docx file is a fully editable Microsoft Word document." },
-      { q: "Is there any cost or subscription required for Word export?", a: "No. Templix AI provides free Word and PDF downloads without watermarks or forced accounts." },
+      { q: "Is there any fee or watermark on Word resume exports?", a: "No. Templix AI lets you preview free online and sign in to export clean Word and PDF resumes without watermarks." },
       { q: "Can I download my resume as a PDF too?", a: "Yes. You can export both PDF and DOCX formats from the exact same editor." },
     ],
     relatedLinks: [
@@ -579,121 +579,568 @@ export const USE_CASES_RAW: UseCaseData[] = [
   },
 ];
 
-// Helper generator to build 48 full use cases using structural template if not raw
+function inferUseCaseCategory(slug: string): UseCaseData["category"] {
+  const s = slug.toLowerCase();
+  if (s.includes("quotation") || s.includes("estimate")) return "Quotations";
+  if (s.includes("invoice") || s.includes("gst") || s.includes("receipt") || s.includes("billing") || s.includes("purchase-order")) return "Invoices";
+  if (s.includes("resume") || s.includes("cv") || s.includes("ats")) return "Resumes";
+  if (s.includes("proposal")) return "Proposals";
+  if (s.includes("contract") || s.includes("nda") || s.includes("agreement")) return "Contracts";
+  if (
+    s.includes("cover-letter") ||
+    s.includes("letter") ||
+    s.includes("offer") ||
+    s.includes("experience") ||
+    s.includes("appointment") ||
+    s.includes("certificate") ||
+    s.includes("salary-slip") ||
+    s.includes("hr-")
+  ) {
+    return "Letters";
+  }
+  if (s.includes("pdf") || s.includes("ai-") || s.includes("document")) return "AI Tools";
+  return "Reports";
+}
+
+function categoryToTemplateRoute(cat: UseCaseData["category"], slug: string): { path: string; label: string } {
+  const s = slug.toLowerCase();
+  if (s.includes("merge-pdf")) return { path: "/en/tools/merge-pdf", label: "Merge PDF Tool" };
+  if (s.includes("split-pdf")) return { path: "/en/tools/split-pdf", label: "Split PDF Tool" };
+  if (s.includes("compress-pdf")) return { path: "/en/products/compress-pdf", label: "Compress PDF Tool" };
+  if (s.includes("pdf-converter") || s.includes("pdf-editor")) return { path: "/en/tools/pdf-to-word", label: "PDF Converter Tools" };
+  switch (cat) {
+    case "Invoices":
+      return { path: "/en/templates/invoices", label: "Invoice Templates" };
+    case "Quotations":
+      return { path: "/en/templates/quotations", label: "Quotation Templates" };
+    case "Resumes":
+      return { path: "/en/templates/resumes", label: "Resume Templates" };
+    case "Proposals":
+      return { path: "/en/templates/proposals", label: "Proposal Templates" };
+    case "Contracts":
+      return { path: "/en/templates/contracts", label: "Contract Templates" };
+    case "Letters":
+      return { path: "/en/templates/letters", label: "Letter & HR Templates" };
+    case "AI Tools":
+      return { path: "/en/tools", label: "Free AI & PDF Tools" };
+    default:
+      return { path: "/en/templates/reports", label: "Report Templates" };
+  }
+}
+
+// Helper generator to build structured use cases using category-accurate guidance & valid links
 export function getUseCaseBySlug(slug: string): UseCaseData | undefined {
   const found = USE_CASES_RAW.find((u) => u.slug === slug);
   if (found) return found;
 
-  // Fallback dynamic generator for role/use-case items
   const titleFormatted = slug
     .split("-")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(" ");
+  const category = inferUseCaseCategory(slug);
+  const roleLabel = titleFormatted.replace(/\b(Online|Free|Generator|Builder|Maker|Ai|Template|Templates)\b/gi, "").replace(/\s+/g, " ").trim() || titleFormatted;
 
+  const catDetails: Record<
+    UseCaseData["category"],
+    {
+      who: string[];
+      challenges: string[];
+      features: { title: string; desc: string }[];
+      templates: string[];
+      sampleOutput: string;
+      comparisons: { title: string; href: string }[];
+      relatedUseCases: { title: string; href: string }[];
+    }
+  > = {
+    Invoices: {
+      who: [
+        `${roleLabel} teams billing clients accurately with clear tax and payment due terms.`,
+        "Independent contractors who want reconciled subtotals, discounts, and deposit balances.",
+        "Businesses standardizing sequential numbering and PDF/Word billing packets.",
+      ],
+      challenges: [
+        "Manual spreadsheet math mistakes across hourly rates, quantities, and tax splits.",
+        "Delayed client payments caused by missing payment instructions or unclear Net terms.",
+        "Paid invoicing suites charging monthly subscriptions just to generate simple PDFs.",
+      ],
+      features: [
+        { title: "Reconciled Line-Item Math", desc: "Keeps hours, quantities, tax percentages, and balances consistent cleanly." },
+        { title: "Clear Tax & Payment Fields", desc: "Supports GSTIN/VAT numbers, Net 15/30 terms, and bank or card instructions." },
+        { title: "PDF & Word (.docx) Export", desc: "Preview online free, then sign in to edit table rows and download print-ready files." },
+      ],
+      templates: [`Standard ${roleLabel} Invoice`, "Freelancer Hourly Billing Invoice", "Simple Itemized Tax Invoice"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">${roleLabel.toUpperCase()} — INVOICE #INV-2026-108</p><p class="text-zinc-500 mb-2">Terms: Net 14 | Currency: USD</p><p>• Line items, tax rate calculation, and net balance formatted cleanly for PDF or Word export.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" },
+        { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+        { title: "Templix AI vs Microsoft Word", href: "/en/compare/templix-ai-vs-microsoft-word" },
+        { title: "Templix AI vs Smallpdf", href: "/en/compare/templix-ai-vs-smallpdf" },
+      ],
+      relatedUseCases: [
+        { title: "Invoice Generator for Freelancers", href: "/en/use-cases/invoice-generator-for-freelancers" },
+        { title: "Invoice Generator for Consultants", href: "/en/use-cases/invoice-generator-for-consultants" },
+        { title: "Invoice Generator for Small Business", href: "/en/use-cases/invoice-generator-for-small-business" },
+        { title: "GST Invoice Generator India", href: "/en/use-cases/gst-invoice-generator-india" },
+        { title: "Receipt Generator", href: "/en/use-cases/receipt-generator" },
+      ],
+    },
+    Quotations: {
+      who: [
+        `${roleLabel} providers locking fixed prices, deliverables, and validity windows upfront.`,
+        "Contractors and agencies preparing itemized unit costs before receiving a client PO.",
+        "Teams separating taxable subtotals cleanly ahead of project invoicing.",
+      ],
+      challenges: [
+        "Sending informal price messages in email without expiration dates or exclusions.",
+        "Clients misinterpreting rough estimates as fixed-scope quotes without terms.",
+        "Rebuilding pricing tables repeatedly across Word and spreadsheet tabs.",
+      ],
+      features: [
+        { title: "Itemized Quote & Validity Fields", desc: "Displays unit rates, validity dates, deposits, and exclusions side by side." },
+        { title: "Tax & Markup Clarity", desc: "Presents net quote totals, applicable GST/sales tax, and payable deposits clearly." },
+        { title: "Editable Word & Print PDF Export", desc: "Adjust line items inside the workspace editor and download clean PDF or .docx quotes." },
+      ],
+      templates: [`Formal ${roleLabel}`, "Price Quotation with Tax Split", "Project Cost Estimate Table"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">QUOTATION #QT-2026-044 — ${roleLabel.toUpperCase()}</p><p class="text-zinc-500 mb-2">Valid For: 15 Days | Deposit: 40% on acceptance</p><p>• Itemized scope units, validity window, and tax summary ready for client sign-off.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+        { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" },
+        { title: "Templix AI vs ChatGPT", href: "/en/compare/templix-ai-vs-chatgpt" },
+      ],
+      relatedUseCases: [
+        { title: "Quotation Generator", href: "/en/use-cases/quotation-generator" },
+        { title: "Estimate Generator", href: "/en/use-cases/estimate-generator" },
+        { title: "Purchase Order Generator", href: "/en/use-cases/purchase-order-generator" },
+        { title: "Business Proposal Generator", href: "/en/use-cases/business-proposal-generator" },
+        { title: "Invoice Generator for Freelancers", href: "/en/use-cases/invoice-generator-for-freelancers" },
+      ],
+    },
+    Resumes: {
+      who: [
+        `${roleLabel} candidates preparing crisp, reverse-chronological resumes for hiring teams.`,
+        "Applicants aiming to pass automated ATS text extraction without broken column formatting.",
+        "Professionals updating quantified impact bullets across target role applications.",
+      ],
+      challenges: [
+        "Graphic multi-column layouts scrambling reading order inside ATS screeners.",
+        "Generic responsibility bullets that fail to communicate measurable outcomes.",
+        "Subscriptions locking PDF or Word downloads after time spent formatting.",
+      ],
+      features: [
+        { title: "Clean Single-Column ATS Structure", desc: "Keeps headings, dates, skills, and metrics readable for both recruiters and parsers." },
+        { title: "AI Bullet Refinement", desc: "Tighten achievement bullets for clarity and role keyword alignment inside the editor." },
+        { title: "PDF & Native .docx Export", desc: "Preview layouts online and sign in to customize sections and download watermark-free files." },
+      ],
+      templates: [`${roleLabel} ATS Resume`, "Modern Single-Column CV", "Experienced Impact Resume Format"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold text-center">${roleLabel.toUpperCase()} RESUME SUMMARY</p><p class="text-center text-zinc-500 mb-2">Quantified Experience • Structured Skills • Clean Typography</p><p>• Reverse-chronological experience sections formatted cleanly for PDF and Word applications.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Resume.io", href: "/en/compare/templix-ai-vs-resume-io" },
+        { title: "Templix AI vs Zety", href: "/en/compare/templix-ai-vs-zety" },
+        { title: "Templix AI vs Enhancv", href: "/en/compare/templix-ai-vs-enhancv" },
+        { title: "Templix AI vs Novorésumé", href: "/en/compare/templix-ai-vs-novoresume" },
+        { title: "Templix AI vs Kickresume", href: "/en/compare/templix-ai-vs-kickresume" },
+      ],
+      relatedUseCases: [
+        { title: "Free Resume Builder for Freshers", href: "/en/use-cases/resume-builder-for-freshers" },
+        { title: "AI Resume Builder for Software Engineers", href: "/en/use-cases/resume-builder-for-software-engineers" },
+        { title: "ATS Resume Checker", href: "/en/use-cases/ats-resume-checker" },
+        { title: "Cover Letter Generator", href: "/en/use-cases/cover-letter-generator" },
+        { title: "Word Resume Template", href: "/en/use-cases/word-resume-template" },
+      ],
+    },
+    Proposals: {
+      who: [
+        `${roleLabel} teams pitching structured scopes, project schedules, and tiered budgets.`,
+        "Agencies and independent consultants turning discovery calls into signed kickoff approvals.",
+        "Vendors presenting clear assumptions and client responsibilities before execution.",
+      ],
+      challenges: [
+        "Proposals focused only on price without tying deliverables to business objectives.",
+        "Missing exclusions and revision limits allowing scope creep after approval.",
+        "Clunky layout formatting across multi-page PDF pitch documents.",
+      ],
+      features: [
+        { title: "Objective, Scope & Milestone Blocks", desc: "Covers project goals, schedule phases, pricing tables, and client sign-off cleanly." },
+        { title: "Clear Assumptions & Terms", desc: "Reduces post-sale friction with explicit feedback deadlines and change-order cues." },
+        { title: "PDF & Editable Word Output", desc: "Customize tables in the workspace editor and export client-ready PDFs or DOCX files." },
+      ],
+      templates: [`${roleLabel} Pitch Blueprint`, "Project Scope & Budget Proposal", "Event & Consulting Proposal"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">PROPOSAL: ${roleLabel.toUpperCase()}</p><p class="text-zinc-500 mb-2">Objectives • Phase Timeline • Investment Options • Next Steps</p><p>• Client-ready scope table, milestones, and deposit terms structured for rapid approval.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Notion", href: "/en/compare/templix-ai-vs-notion" },
+        { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" },
+        { title: "Templix AI vs ChatGPT", href: "/en/compare/templix-ai-vs-chatgpt" },
+      ],
+      relatedUseCases: [
+        { title: "Business Proposal Generator", href: "/en/use-cases/business-proposal-generator" },
+        { title: "Proposal Generator for Consultants", href: "/en/use-cases/proposal-generator-for-consultants" },
+        { title: "Proposal Generator for Freelancers", href: "/en/use-cases/proposal-generator-for-freelancers" },
+        { title: "Quotation Generator", href: "/en/use-cases/quotation-generator" },
+        { title: "Service Agreement Generator", href: "/en/use-cases/service-agreement-generator" },
+      ],
+    },
+    Contracts: {
+      who: [
+        `Businesses and independents drafting structured ${roleLabel.toLowerCase()} terms.`,
+        "Teams needing consistent clauses for scope, confidentiality, payment triggers, and termination.",
+        "Clients and vendors creating clean signable agreements for local legal review.",
+      ],
+      challenges: [
+        "Unclear ownership, IP rights, and revision limits leaving both parties exposed.",
+        "Using outdated patchwork clauses copied inconsistently across old PDFs.",
+        "Leaving verbal expectations undocumented around late fees or notice periods.",
+      ],
+      features: [
+        { title: "Structured Clause Architecture", desc: "Organizes recitals, obligations, payment triggers, IP/confidentiality, and termination cleanly." },
+        { title: "Customizable Variables & Editor", desc: "Update entity names, dates, fees, and notice days consistently before export." },
+        { title: "Print PDF & Editable Word Output", desc: "Download editable .docx files for counsel review alongside signature-ready PDFs." },
+      ],
+      templates: [`Standard ${roleLabel}`, "Freelance Service Agreement", "Mutual Non-Disclosure Agreement"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">${roleLabel.toUpperCase()} — AGREEMENT SUMMARY</p><p class="text-zinc-500 mb-2">Parties • Scope • Payment Schedule • IP &amp; Confidentiality • Governing Law</p><p>• Editable contract sections structured for clean review and e-signature workflows.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+        { title: "Templix AI vs Microsoft Word", href: "/en/compare/templix-ai-vs-microsoft-word" },
+        { title: "Templix AI vs Adobe Acrobat", href: "/en/compare/templix-ai-vs-adobe-acrobat" },
+      ],
+      relatedUseCases: [
+        { title: "Contract Generator", href: "/en/use-cases/contract-generator" },
+        { title: "Service Agreement Generator", href: "/en/use-cases/service-agreement-generator" },
+        { title: "NDA Generator", href: "/en/use-cases/nda-generator" },
+        { title: "Employment Contract Generator", href: "/en/use-cases/employment-contract-generator" },
+        { title: "Rental Agreement Generator", href: "/en/use-cases/rental-agreement-generator" },
+      ],
+    },
+    Letters: {
+      who: [
+        `HR managers, applicants, and professionals issuing crisp ${roleLabel.toLowerCase()} correspondence.`,
+        "Teams needing uniform formatting for official employment, offer, experience, and salary documentation.",
+        "Job seekers pairing clean application letters with matching resume styling.",
+      ],
+      challenges: [
+        "Inconsistent margins, missing reference dates, or mismatched compensation figures.",
+        "Drafting official HR or recommendation letters from scratch under tight deadlines.",
+        "Word formatting breaking when exported across different systems.",
+      ],
+      features: [
+        { title: "Complete Header & Signatory Blocks", desc: "Includes company letterhead, dates, employee/recipient fields, and official sign-off." },
+        { title: "Role-Specific Drafting Guides", desc: "Guided variable inputs keep compensation, dates, and policy references consistent." },
+        { title: "Clean PDF & Word (.docx) Export", desc: "Preview letters free online and sign in to customize wording and export clean files." },
+      ],
+      templates: [`Formal ${roleLabel} Format`, "Standard HR Letterhead Template", "Official Business Correspondence"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">${roleLabel.toUpperCase()}</p><p class="text-zinc-500 mb-2">Date • Reference ID • Recipient Details • Body &amp; Authorized Signatory</p><p>• Clean business typography formatted cleanly for PDF distribution or editable Word.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+        { title: "Templix AI vs Microsoft Word", href: "/en/compare/templix-ai-vs-microsoft-word" },
+        { title: "Templix AI vs ChatGPT", href: "/en/compare/templix-ai-vs-chatgpt" },
+      ],
+      relatedUseCases: [
+        { title: "Offer Letter Generator", href: "/en/use-cases/offer-letter-generator" },
+        { title: "Experience Letter Generator", href: "/en/use-cases/experience-letter-generator" },
+        { title: "Salary Slip Generator", href: "/en/use-cases/salary-slip-generator" },
+        { title: "Cover Letter Generator", href: "/en/use-cases/cover-letter-generator" },
+        { title: "HR Document Generator", href: "/en/use-cases/hr-document-generator" },
+      ],
+    },
+    "AI Tools": {
+      who: [
+        `Professionals streamlining ${roleLabel.toLowerCase()} workflows directly in the browser.`,
+        "Teams converting, compressing, merging, or drafting structured business documents quickly.",
+        "Users seeking transparent, privacy-conscious document tools without desktop software bloat.",
+      ],
+      challenges: [
+        "Heavy desktop suites or paywalled utilities slowing down simple PDF/text tasks.",
+        "Privacy concerns when uploading confidential agreements to unknown websites.",
+        "Manual reformatting needed after extracting or generating plain text.",
+      ],
+      features: [
+        { title: "Fast Browser Workflows", desc: "Handle PDF tasks locally in-browser and refine drafted documents smoothly." },
+        { title: "Consistent Schema Templates", desc: "Turn rough notes into well-structured business documents with fewer formatting tweaks." },
+        { title: "Clean Export Pipeline", desc: "Save workspace documents and download crisp PDF or editable DOCX files." },
+      ],
+      templates: [`${roleLabel} Workflow Template`, "Executive Business Summary", "Standard Workspace Document"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">${roleLabel.toUpperCase()} — WORKSPACE OUTPUT</p><p class="text-zinc-500 mb-2">Structured Draft • Browser Processing • Clean Export Ready</p><p>• Prepared cleanly for review, refinement, and PDF/DOCX delivery.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs ChatGPT", href: "/en/compare/templix-ai-vs-chatgpt" },
+        { title: "Templix AI vs Smallpdf", href: "/en/compare/templix-ai-vs-smallpdf" },
+        { title: "Templix AI vs Adobe Acrobat", href: "/en/compare/templix-ai-vs-adobe-acrobat" },
+      ],
+      relatedUseCases: [
+        { title: "PDF Editor & Converter", href: "/en/use-cases/pdf-editor-converter" },
+        { title: "AI Document Generator", href: "/en/use-cases/ai-document-generator" },
+        { title: "AI Writer", href: "/en/use-cases/ai-writer" },
+        { title: "Merge PDF", href: "/en/use-cases/merge-pdf" },
+        { title: "Compress PDF", href: "/en/use-cases/compress-pdf" },
+      ],
+    },
+    Reports: {
+      who: [
+        `Teams compiling structured ${roleLabel.toLowerCase()} packets, meeting summaries, and briefs.`,
+        "Managers presenting clear KPI tables, milestones, and action items.",
+        "Consultants sharing polished client-ready PDF or Word status updates.",
+      ],
+      challenges: [
+        "Inconsistent executive summaries burying decisions inside walls of text.",
+        "Tables breaking across printed PDF pages without clear spacing.",
+        "Wasting hours formatting headers and action item checklists manually.",
+      ],
+      features: [
+        { title: "Executive Summary Structure", desc: "Leads with decisions, key metrics, owners, and due dates cleanly." },
+        { title: "Readable Table Formatting", desc: "Exports multi-column summary tables cleanly across PDF and DOCX." },
+        { title: "Workspace Draft Persistence", desc: "Save recurring reports in your workspace dashboard and duplicate for the next cycle." },
+      ],
+      templates: [`${roleLabel} Standard Layout`, "Weekly Status & KPI Brief", "Executive Meeting Notes Format"],
+      sampleOutput: `<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200"><p class="font-bold">${roleLabel.toUpperCase()}</p><p class="text-zinc-500 mb-2">Summary • Metrics • Decisions • Owner Action Items</p><p>• Ready for stakeholder distribution in print PDF or editable Word.</p></div>`,
+      comparisons: [
+        { title: "Templix AI vs Notion", href: "/en/compare/templix-ai-vs-notion" },
+        { title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" },
+        { title: "Templix AI vs Microsoft Word", href: "/en/compare/templix-ai-vs-microsoft-word" },
+      ],
+      relatedUseCases: [
+        { title: "Meeting Notes Generator", href: "/en/use-cases/meeting-notes-generator" },
+        { title: "Business Document Generator", href: "/en/use-cases/business-document-generator" },
+        { title: "AI Document Generator", href: "/en/use-cases/ai-document-generator" },
+        { title: "Business Proposal Generator", href: "/en/use-cases/business-proposal-generator" },
+        { title: "Free Invoice Generator Online", href: "/en/use-cases/free-invoice-generator-online" },
+      ],
+    },
+  };
+
+  const detail = catDetails[category];
   return {
     slug,
-    title: `${titleFormatted} (Free Generator)`,
-    metaTitle: `${titleFormatted} - Free Generator & Templates`,
-    description: `Create professional, ATS-compliant ${titleFormatted.toLowerCase()} documents with free templates and instant PDF exports.`,
-    metaDescription: `Free ${titleFormatted.toLowerCase()} generator. Create professional templates, auto-calculate tax/formatting, and download watermark-free PDFs.`,
-    category: slug.includes("invoice")
-      ? "Invoices"
-      : slug.includes("resume")
-      ? "Resumes"
-      : slug.includes("proposal")
-      ? "Proposals"
-      : slug.includes("contract") || slug.includes("nda") || slug.includes("agreement")
-      ? "Contracts"
-      : slug.includes("cover-letter")
-      ? "Letters"
-      : "Reports",
+    title: `${titleFormatted} — Guide & Templates`,
+    metaTitle: `${titleFormatted} — Free Templates & Guide`.slice(0, 60),
+    description: `Create structured ${titleFormatted.toLowerCase()} documents online. Preview matching templates, apply domain best practices, and export clean PDF or Word files.`,
+    metaDescription: `Create clean ${titleFormatted.toLowerCase()} outputs on Templix AI. Preview live templates, follow formatting best practices, and export PDF or Word files.`.slice(0, 160),
+    category,
     primaryKeyword: slug.replace(/-/g, " "),
     secondaryKeywords: [
       `${slug.replace(/-/g, " ")} template`,
       `free ${slug.replace(/-/g, " ")}`,
-      `AI ${slug.replace(/-/g, " ")}`,
-      `online ${slug.replace(/-/g, " ")}`
+      `${category.toLowerCase()} templates`,
+      `export ${slug.replace(/-/g, " ")} pdf`,
     ],
-    readTime: 10,
-    image: "/blog/blog-google-docs-vs-word-vs-templix.jpg",
-    whoFor: [
-      `Professionals needing high-quality ${titleFormatted.toLowerCase()} documents.`,
-      "Freelancers and businesses looking for free, instant PDF creation.",
-      "Job seekers and organizations seeking compliant, standardized layouts."
-    ],
-    challenges: [
-      "Formatting complex layouts manually in traditional word processors.",
-      "Paying recurring monthly subscriptions for document tools.",
-      "Ensuring compliance with corporate and industry standards."
-    ],
-    solution: `Templix AI simplifies ${titleFormatted.toLowerCase()} creation with guided field inputs, AI text assistance, and automated PDF serialization.`,
-    features: [
-      { title: "Standard Blueprint Schemas", desc: "Pre-configured layouts meeting corporate and industry standards." },
-      { title: "AI Text Refinement", desc: "Rephrase, expand, and polish content with integrated AI writing tools." },
-      { title: "Instant PDF & DOCX Exports", desc: "Download clean, watermark-free files directly in your browser." }
-    ],
+    readTime: 8,
+    image: "/og-default.jpg",
+    whoFor: detail.who,
+    challenges: detail.challenges,
+    solution: `Templix AI pairs ${titleFormatted.toLowerCase()} formatting structure with live variable previews, optional AI text polishing, and clean PDF/Word document export.`,
+    features: detail.features,
     steps: [
-      `Select the ${titleFormatted} template blueprint.`,
-      "Fill in the required parameter fields.",
-      "Use AI writing assistance to refine descriptions.",
-      "Download your print-ready PDF or Word document."
+      `Browse the matching ${category} template gallery or tool workflow on Templix AI.`,
+      "Preview and adjust your key parameters inside the interactive form.",
+      "Sign in or open an instant workspace to customize full sections and tables.",
+      "Export a watermark-free PDF or editable Microsoft Word (.docx) file.",
     ],
-    templates: [
-      `Standard ${titleFormatted} Blueprint`,
-      `Executive ${titleFormatted} Layout`,
-      `Minimalist ${titleFormatted} Format`
-    ],
-    sampleOutput: `
-<div class="border rounded-xl p-4 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs text-zinc-800 dark:text-zinc-200">
-  <p class="font-bold text-center">${titleFormatted.toUpperCase()}</p>
-  <p class="text-center text-zinc-500 mb-2">Sample Output Preview — Templix AI Generator</p>
-  <p class="border-t pt-2 mt-2">• Itemized field parameters automatically formatted and compiled into print-ready layout.</p>
-</div>
-    `,
+    templates: detail.templates,
+    sampleOutput: detail.sampleOutput,
     faqs: [
-      { q: `Is Templix AI free for generating ${titleFormatted.toLowerCase()}?`, a: "Yes. Templix AI provides 100% free creation and export without hidden fees." },
-      { q: "Does Templix AI require an account or credit card?", a: "No. You can create and download documents directly in your browser without logging in." },
-      { q: "Can I export to Microsoft Word (.docx)?", a: "Yes. Templix AI supports both PDF and DOCX file downloads." },
-      { q: "Does Templix AI add watermarks?", a: "No. All downloaded documents are 100% watermark-free." },
-      { q: "Is my data stored on server databases?", a: "No. Templix AI operates with client-side browser processing for maximum privacy." }
+      { q: `Can I preview ${titleFormatted.toLowerCase()} templates before signing in?`, a: "Yes. Every template preview loads directly on the page so you can verify structure and sample inputs first." },
+      { q: "What do I need to export PDF or Word (.docx)?", a: "Sign in to a free account or start an instant local browser workspace to edit full sections and download clean PDF or Word files." },
+      { q: "Are downloaded files watermark-free?", a: "Yes. Exported PDF and DOCX documents contain zero Templix AI watermarks." },
+      { q: "Can I edit exported files in Microsoft Word later?", a: "Yes. Choose Word (.docx) export whenever you want a natively editable desktop file." },
+      { q: "Can I save and duplicate drafts for recurring clients?", a: "Yes. Saved documents appear inside your workspace dashboard for quick duplication or updates." },
     ],
-    relatedLinks: [
-      { title: "Free Resume Builder for Freshers", href: "/en/use-cases/resume-builder-for-freshers" },
-      { title: "Free Invoice Generator for Freelancers", href: "/en/use-cases/invoice-generator-for-freelancers" },
-      { title: "Business Proposal Generator for Startups", href: "/en/use-cases/business-proposal-generator-for-startups" },
-      { title: "Contract Generator for Freelancers", href: "/en/use-cases/contract-generator-for-freelancers" },
-      { title: "HR Document Generator", href: "/en/use-cases/hr-document-generator" },
-      { title: "Templix AI vs ChatGPT", href: "/en/blog/templix-ai-vs-chatgpt" },
-      { title: "Templix AI vs Canva Docs", href: "/en/blog/templix-ai-vs-canva-docs" },
-      { title: "Templix AI vs Google Docs", href: "/en/blog/templix-ai-vs-google-docs" },
-      { title: "Templix AI vs Microsoft Word", href: "/en/blog/templix-ai-vs-microsoft-word" },
-      { title: "Templix AI vs Resume.io", href: "/en/blog/templix-ai-vs-resume-io" }
-    ]
+    relatedLinks: [...detail.relatedUseCases, ...detail.comparisons],
   };
 }
 
 export function build14SectionHtml(uc: UseCaseData): string {
-  const isResume = uc.slug.includes("resume") || uc.category === "Resumes";
-  const isInvoice = uc.slug.includes("invoice") || uc.category === "Invoices";
+  const targetRoute = categoryToTemplateRoute(uc.category, uc.slug);
+
+  const section5Map: Record<
+    UseCaseData["category"],
+    { heading: string; cards: { title: string; colorClass: string; desc: string }[] }
+  > = {
+    Resumes: {
+      heading: "5. Best Resume Format (Chronological vs Hybrid vs ATS-Safe)",
+      cards: [
+        { title: "Reverse-Chronological", colorClass: "text-blue-600 dark:text-blue-400", desc: "Best for demonstrating steady career growth and clear role progression for ATS parsers." },
+        { title: "Hybrid / Combination", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Opens with core technical skills followed by dated project and work achievements." },
+        { title: "Project-First (Freshers)", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Places capstone repositories, internships, and coursework above part-time roles." },
+      ],
+    },
+    Invoices: {
+      heading: "5. Core Invoice Components for Faster Payment",
+      cards: [
+        { title: "Line-Item Precision", colorClass: "text-blue-600 dark:text-blue-400", desc: "Break deliverables into clear quantities, hourly or unit rates, and subtotals so approvers sign off fast." },
+        { title: "Tax & Deposit Splits", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "List GSTIN/VAT IDs, tax rates, credits, and prior deposits so balances reconcile automatically." },
+        { title: "Clear Settlement Terms", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Show Net 14/30 due dates alongside direct ACH, wire, or card payment instructions." },
+      ],
+    },
+    Quotations: {
+      heading: "5. Quotation & Estimate Structure Essentials",
+      cards: [
+        { title: "Fixed Validity Window", colorClass: "text-blue-600 dark:text-blue-400", desc: "Always state a 15–30 day quote expiry date to guard against material or rate changes." },
+        { title: "Unit Cost & Tax Transparency", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Display net line totals separately from GST/sales tax so buyers know total project cost." },
+        { title: "Deposit & Exclusions", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Clarify acceptance deposit requirements and list out-of-scope tasks explicitly." },
+      ],
+    },
+    Proposals: {
+      heading: "5. Anatomy of a High-Converting Client Proposal",
+      cards: [
+        { title: "Client Problem & Goal First", colorClass: "text-blue-600 dark:text-blue-400", desc: "Lead with the client's desired business outcome and measurable success metrics." },
+        { title: "Deliverables & Schedule", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Break execution into dated milestones alongside explicit client input responsibilities." },
+        { title: "Clear Pricing Tiers", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Offer straightforward option tiers or fixed investment milestones with payment terms." },
+      ],
+    },
+    Contracts: {
+      heading: "5. Essential Agreement Clauses to Review",
+      cards: [
+        { title: "Scope & Acceptance Criteria", colorClass: "text-blue-600 dark:text-blue-400", desc: "Define specific deliverables, revision caps, and written approval windows cleanly." },
+        { title: "IP & Confidentiality", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Specify when deliverables transfer ownership and how confidential data is protected." },
+        { title: "Termination & Jurisdiction", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Set written notice days, pro-rata settlement on early exit, and governing law." },
+      ],
+    },
+    Letters: {
+      heading: "5. Formal Correspondence & HR Letter Checklist",
+      cards: [
+        { title: "Letterhead & Dates", colorClass: "text-blue-600 dark:text-blue-400", desc: "Verify organization name, recipient address, date, and reference numbers at the top." },
+        { title: "Direct Clear Opening", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "State exact purpose, title, compensation, or employment dates cleanly upfront." },
+        { title: "Authorized Sign-Off", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Close with clear signatory name, designation, and contact channel for verification." },
+      ],
+    },
+    "AI Tools": {
+      heading: "5. Clean Digital Workflow & Document Privacy",
+      cards: [
+        { title: "Browser-First Utilities", colorClass: "text-blue-600 dark:text-blue-400", desc: "Process PDF merges, splits, and conversions right on your device quickly." },
+        { title: "Structured Blueprints", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Combine quick prompts with verified headings, tables, and fields rather than raw text blobs." },
+        { title: "Universal Exports", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "Save drafts in your workspace and download cleanly formatted PDF or DOCX files." },
+      ],
+    },
+    Reports: {
+      heading: "5. Executive Report Layout Best Practices",
+      cards: [
+        { title: "Summary & Takeaways First", colorClass: "text-blue-600 dark:text-blue-400", desc: "Open with key decisions, risks, and headline KPIs so readers grasp status in 30 seconds." },
+        { title: "Structured Data Tables", colorClass: "text-emerald-600 dark:text-emerald-400", desc: "Group period comparisons, budgets, and owners in clear rows for cross-page legibility." },
+        { title: "Assigned Next Actions", colorClass: "text-indigo-600 dark:text-indigo-400", desc: "End with owner names and target dates so stakeholder review leads directly to execution." },
+      ],
+    },
+  };
+
+  const tipsMap: Record<UseCaseData["category"], { tips: string[]; mistakes: string[] }> = {
+    Resumes: {
+      tips: [
+        "<strong>Keep Focused Length:</strong> Aim for 1 crisp page for early-career roles or 2 focused pages for 7+ years experience.",
+        "<strong>Quantify Outcomes:</strong> Include metrics, percentages, or scale (for example, 'Cut API p95 latency by 38%').",
+        "<strong>Use Readable Typography:</strong> Stick to clean sans-serif fonts such as Inter, Arial, or Calibri.",
+        "<strong>Match Posting Terminology:</strong> Mirror verified tools and domain skills from the target job description.",
+      ],
+      mistakes: [
+        "<strong>Dense Unbroken Text Blocks:</strong> Use crisp 1–2 line bullet statements instead of long paragraphs.",
+        "<strong>Graphics Replacing Text:</strong> Avoid skill progress bars or image-embedded headings that ATS systems skip.",
+        "<strong>Sending Editable Working Drafts:</strong> Export final PDF unless Word (.docx) is explicitly requested.",
+      ],
+    },
+    Invoices: {
+      tips: [
+        "<strong>Never Reuse Invoice Numbers:</strong> Keep sequential numbering per fiscal year for clean bookkeeping.",
+        "<strong>Show Exact Calendar Due Dates:</strong> Pair 'Net 14' with a specific due date so accounting teams schedule payout accurately.",
+        "<strong>Verify Math Totals Twice:</strong> Confirm subtotal, discount, tax split, and prior deposits reconcile to balance due.",
+      ],
+      mistakes: [
+        "<strong>Missing Payment Methods:</strong> Omitting bank/ACH/UPI details forces avoidable email back-and-forth.",
+        "<strong>Vague Lump-Sum Descriptions:</strong> Unitemized line items trigger client finance approval holds.",
+        "<strong>Skipping Tax Registration Info:</strong> Include GSTIN/VAT numbers whenever charging indirect tax.",
+      ],
+    },
+    Quotations: {
+      tips: [
+        "<strong>Set Clear Expiry Dates:</strong> Protect pricing margins with an explicit 'Valid Until' date on every quote.",
+        "<strong>Itemize Optional Upgrades:</strong> Separate required core work from optional add-on lines.",
+        "<strong>Connect Quote to PO/Deposit:</strong> Clarify how clients approve (signature or deposit invoice) to lock project dates.",
+      ],
+      mistakes: [
+        "<strong>Conflating Rough Estimates with Fixed Quotes:</strong> Label non-binding ballpark ranges clearly as estimates.",
+        "<strong>Omitting Out-of-Scope Exclusions:</strong> List third-party permits, shipping, or extra revisions separately.",
+        "<strong>Leaving Tax Ambiguous:</strong> State explicitly whether taxes are excluded or already built into totals.",
+      ],
+    },
+    Proposals: {
+      tips: [
+        "<strong>Lead With Client Outcomes:</strong> Frame deliverables around solved business problems rather than generic tasks.",
+        "<strong>Break Pricing Into Phases:</strong> Milestone scheduling reduces upfront hesitation for larger engagements.",
+        "<strong>Follow Up Promptly:</strong> Check in 2–3 business days after sending to walk through questions.",
+      ],
+      mistakes: [
+        "<strong>Shipping Generic Boilerplate:</strong> Reference the client's specific goals, constraints, and timelines.",
+        "<strong>Unbounded Revisions:</strong> Always include a clear revision count per deliverable phase.",
+        "<strong>No Clear Sign-Off Step:</strong> Include acceptance criteria or kickoff deposit link at the end.",
+      ],
+    },
+    Contracts: {
+      tips: [
+        "<strong>Match Legal Entity Names Exactly:</strong> Confirm registered company names and signatory titles before sending.",
+        "<strong>Tie Payments to Objective Dates:</strong> Avoid subjective approval hurdles without review deadlines.",
+        "<strong>Have Counsel Review Major Deals:</strong> Use templates as structured starting drafts aligned with local law.",
+      ],
+      mistakes: [
+        "<strong>Missing IP Transfer Timing:</strong> Clarify that deliverables assign only after final payment clears.",
+        "<strong>Ambiguous Cancellation Terms:</strong> Specify written notice days and payment for completed milestones.",
+        "<strong>Leaving Oral Side Promises Undocumented:</strong> Put agreed deliverables directly inside the written schedule.",
+      ],
+    },
+    Letters: {
+      tips: [
+        "<strong>Match Role, Salary & Dates Consistently:</strong> Keep records identical across offers, payslips, and experience letters.",
+        "<strong>Write Concisely on One Page:</strong> Respect the recipient's time with clear structured paragraphs.",
+        "<strong>Include Authorized Contact Info:</strong> Provide direct HR or manager email for downstream verifications.",
+      ],
+      mistakes: [
+        "<strong>Typographical Name Errors:</strong> Double-check spelling of recipient names, titles, and salary figures.",
+        "<strong>Missing Issue Date or Ref ID:</strong> Formal HR and legal letters require verifiable dates.",
+        "<strong>Generic Filler Introductions:</strong> Open immediately with the exact action or confirmation.",
+      ],
+    },
+    "AI Tools": {
+      tips: [
+        "<strong>Review Generated Drafts Factually:</strong> Always verify names, numbers, dates, and statutory identifiers.",
+        "<strong>Combine Tools With Structured Schemas:</strong> Use templates so formatting and sections stay uniform.",
+        "<strong>Archive Clean Backups:</strong> Keep editable DOCX versions alongside final distribution PDFs.",
+      ],
+      mistakes: [
+        "<strong>Sending Unedited AI Output:</strong> Tailor tone and specifics before sharing externally.",
+        "<strong>Uploading Sensitive Docs Blindly:</strong> Prefer privacy-safe browser utilities for PDF manipulation.",
+        "<strong>Skipping Proofreads on Print Exports:</strong> Inspect page breaks before sending packets.",
+      ],
+    },
+    Reports: {
+      tips: [
+        "<strong>Put Conclusions at the Top:</strong> Decision-makers read executive summaries before appendix tables.",
+        "<strong>Use Consistent Time Periods:</strong> Compare equal reporting windows (for example 28-day vs 28-day).",
+        "<strong>End With Concrete Action Owners:</strong> List who owns next steps and exact target dates.",
+      ],
+      mistakes: [
+        "<strong>Reporting Metrics Without Context:</strong> Pair numbers with period comparisons and drivers.",
+        "<strong>Dense Prose Without Tables:</strong> Convert multi-variable comparisons into clean scannable tables.",
+        "<strong>Unclear Next Steps:</strong> Never end a status update without documented follow-up actions.",
+      ],
+    },
+  };
+
+  const s5 = section5Map[uc.category];
+  const domainAdvice = tipsMap[uc.category];
+  const useCaseLinks = uc.relatedLinks.filter((l) => !l.href.includes("/compare/"));
+  const compareLinks = uc.relatedLinks.filter((l) => l.href.includes("/compare/"));
 
   return `
 <h2>1. Introduction</h2>
 <p>${uc.description} ${uc.solution}</p>
 
-<h2>2. Who Is This Page For?</h2>
-<p>This specialized tool and guide is built specifically for:</p>
+<h2>2. Who Is This Guide Built For?</h2>
+<p>This workflow and template collection serves:</p>
 <ul>
   ${uc.whoFor.map((w) => `<li>${w}</li>`).join("\n")}
 </ul>
 
-<h2>3. Common Problems &amp; Pain Points</h2>
-<p>Users in this field frequently encounter the following obstacles when creating documents manually:</p>
+<h2>3. Common Challenges &amp; Friction Points</h2>
+<p>Teams creating ${uc.category.toLowerCase()} documents manually often run into these bottlenecks:</p>
 <ul>
   ${uc.challenges.map((c) => `<li>${c}</li>`).join("\n")}
 </ul>
 
 <h2>4. How Templix AI Solves These Problems</h2>
-<p>Templix AI eliminates these friction points through automated smart layouts and AI writing support:</p>
+<p>Templix AI streamlines document preparation with structured schemas and clean PDF/Word export:</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-6">
   ${uc.features
     .map(
@@ -709,50 +1156,42 @@ export function build14SectionHtml(uc: UseCaseData): string {
     .join("\n")}
 </div>
 
-<h2>5. Best ${isResume ? "Resume Format (Chronological vs Functional vs Combination)" : isInvoice ? "Invoice Structure & Tax Rules" : "Document Formatting Guidelines"}</h2>
+<h2>${s5.heading}</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 not-prose my-6">
+  ${s5.cards
+    .map(
+      (card) => `
   <div class="border rounded-xl p-4 bg-white dark:bg-zinc-900">
-    <p class="font-bold text-sm text-blue-600 dark:text-blue-400">Reverse-Chronological</p>
-    <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">Best for demonstrating steady career growth and recruiter scannability. Preferred by 98% of ATS parsers.</p>
-  </div>
-  <div class="border rounded-xl p-4 bg-white dark:bg-zinc-900">
-    <p class="font-bold text-sm text-emerald-600 dark:text-emerald-400">Functional / Skills-Based</p>
-    <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">Focuses on technical competencies, capstone repos, and certifications rather than strict employment timelines.</p>
-  </div>
-  <div class="border rounded-xl p-4 bg-white dark:bg-zinc-900">
-    <p class="font-bold text-sm text-indigo-600 dark:text-indigo-400">Hybrid / Combination</p>
-    <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">Combines prominent skill matrix blocks at the top with chronological project and role experience below.</p>
-  </div>
+    <p class="font-bold text-sm ${card.colorClass}">${card.title}</p>
+    <p class="text-xs text-zinc-600 dark:text-zinc-400 mt-1">${card.desc}</p>
+  </div>`
+    )
+    .join("\n")}
 </div>
 
 <h2>6. Sample Document Output Preview</h2>
-<p>Below is a pre-formatted example of what your final generated document looks like in Templix AI:</p>
+<p>Here is how a finished document structure comes together in Templix AI:</p>
 ${uc.sampleOutput}
 
 <h2>7. Pre-Formatted Templates Included</h2>
-<p>Start customizing immediately with these pre-configured blueprints:</p>
+<p>Explore ready-to-customize layouts in our catalog:</p>
 <ul>
-  ${uc.templates.map((t) => `<li><strong>${t}</strong> — Clean, recruiter-tested layout.</li>`).join("\n")}
+  ${uc.templates.map((t) => `<li><strong>${t}</strong> — Structured cleanly for live browser preview and PDF/Word export.</li>`).join("\n")}
 </ul>
 
-<h2>8. How to Create Your Document in 4 Easy Steps</h2>
+<h2>8. How to Create Your Document Step by Step</h2>
 <ol>
   ${uc.steps.map((s, idx) => `<li><strong>Step ${idx + 1}:</strong> ${s}</li>`).join("\n")}
 </ol>
 
-<h2>9. Pro Tips for Maximum Success</h2>
+<h2>9. Best Practices &amp; Pro Tips</h2>
 <ul>
-  <li><strong>Keep It Concise:</strong> Limit entry-level and student resumes to exactly 1 page.</li>
-  <li><strong>Quantify Achievements:</strong> Use metrics and percentages (e.g. "Improved page speed by 35%").</li>
-  <li><strong>Use ATS Fonts:</strong> Stick to standard web typography like Inter, Arial, Calibri, or Roboto.</li>
-  <li><strong>Include Keywords:</strong> Match exact skill terms listed in the job description or client contract.</li>
+  ${domainAdvice.tips.map((tip) => `<li>${tip}</li>`).join("\n")}
 </ul>
 
 <h2>10. Common Mistakes to Avoid</h2>
 <ul>
-  <li><strong>Grammar &amp; Spelling Errors:</strong> Always proofread your text or use AI automated polish.</li>
-  <li><strong>Unprofessional Photos:</strong> Avoid headshots unless explicitly required in specific European regions.</li>
-  <li><strong>Wrong File Format:</strong> Always send clean PDF files to preserve exact font rendering and layout margins.</li>
+  ${domainAdvice.mistakes.map((m) => `<li>${m}</li>`).join("\n")}
 </ul>
 
 <h2>11. Frequently Asked Questions</h2>
@@ -769,29 +1208,27 @@ ${uc.sampleOutput}
     .join("\n")}
 </div>
 
-<h2>12. Related Articles &amp; Helpful Guides</h2>
+<h2>12. Related Workflows &amp; Guides</h2>
 <ul class="space-y-1 text-sm">
-  ${uc.relatedLinks
-    .slice(0, 5)
+  ${useCaseLinks
     .map((l) => `<li><a href="${l.href}" class="text-blue-600 dark:text-blue-400 hover:underline">${l.title}</a></li>`)
     .join("\n")}
 </ul>
 
-<h2>13. Software Comparisons</h2>
+<h2>13. Platform Comparisons</h2>
 <ul class="space-y-1 text-sm">
-  ${uc.relatedLinks
-    .slice(5)
+  ${(compareLinks.length > 0 ? compareLinks : [{ title: "Templix AI vs Google Docs", href: "/en/compare/templix-ai-vs-google-docs" }, { title: "Templix AI vs Canva Docs", href: "/en/compare/templix-ai-vs-canva-docs" }])
     .map((l) => `<li><a href="${l.href}" class="text-indigo-600 dark:text-indigo-400 hover:underline">${l.title}</a></li>`)
     .join("\n")}
 </ul>
 
-<h2>14. Get Started with Templix AI Today</h2>
+<h2>14. Start Building With Templix AI</h2>
 <div class="text-center py-8 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl not-prose my-8 shadow-lg space-y-3">
-  <p class="font-extrabold text-xl sm:text-2xl">Create Your Free ${uc.title} Now</p>
-  <p class="text-xs sm:text-sm text-blue-100 max-w-lg mx-auto">No account registration required. 100% free instant PDF &amp; Word exports with zero watermarks.</p>
+  <p class="font-extrabold text-xl sm:text-2xl">Explore ${uc.category} Templates &amp; Tools</p>
+  <p class="text-xs sm:text-sm text-blue-100 max-w-lg mx-auto">Preview templates live online, then sign in or launch an instant workspace for full editing and watermark-free PDF &amp; Word exports.</p>
   <div class="pt-2">
-    <a href="/en/editor/new" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-blue-600 hover:bg-blue-50 font-bold text-sm shadow-md transition-all">
-      Start Building Now →
+    <a href="${targetRoute.path}" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-blue-600 hover:bg-blue-50 font-bold text-sm shadow-md transition-all">
+      Browse ${targetRoute.label} →
     </a>
   </div>
 </div>

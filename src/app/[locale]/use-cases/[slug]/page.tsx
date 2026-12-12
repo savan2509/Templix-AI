@@ -8,6 +8,7 @@ import SocialShare from "@/components/SocialShare";
 import { siteConfig } from "@/config/site";
 import { buildCanonical } from "@/lib/canonical";
 import { getUseCaseBySlug, build14SectionHtml, ALL_USE_CASE_SLUGS, type UseCaseData } from "@/lib/use-case-data";
+import { allFallbackTemplates } from "@/data/templates-fallback";
 import { ArrowLeft, Clock, Sparkles, CheckCircle2, Home, ArrowRight, Layers } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -26,6 +27,9 @@ function getHubLandingPage(useCase: UseCaseData) {
 
   if (s.includes("resume") || c === "Resumes") {
     return { title: "AI Resume Builder", href: "/ai-resume-builder", desc: "Create ATS-friendly resumes in minutes with AI" };
+  }
+  if (s.includes("quotation") || s.includes("estimate")) {
+    return { title: "Quotation & Estimate Templates", href: "/templates/quotations", desc: "Prepare fixed quotes and itemized project estimates cleanly" };
   }
   if (s.includes("invoice") || c === "Invoices") {
     return { title: "AI Invoice Generator", href: "/ai-invoice-generator", desc: "Generate professional tax-calculated invoices instantly" };
@@ -55,6 +59,7 @@ export async function generateMetadata({
   }
 
   const url = buildCanonical(locale, `use-cases/${slug}`);
+  const enUrl = buildCanonical("en", `use-cases/${slug}`);
 
   return {
     title: useCase.metaTitle,
@@ -62,6 +67,21 @@ export async function generateMetadata({
     keywords: [useCase.primaryKeyword, ...useCase.secondaryKeywords],
     alternates: {
       canonical: url,
+      languages: {
+        [locale]: url,
+        "x-default": enUrl,
+      },
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
     },
     openGraph: {
       title: useCase.metaTitle,
@@ -95,6 +115,26 @@ export default async function UseCasePage({
   const htmlContent = build14SectionHtml(useCase);
   const canonicalUrl = `${siteConfig.url}/${locale}/use-cases/${slug}`;
   const parentHub = getHubLandingPage(useCase);
+
+  const catSlugMap: Record<UseCaseData["category"], string> = {
+    Invoices: "invoices",
+    Quotations: "quotations",
+    Resumes: "resumes",
+    Proposals: "proposals",
+    Contracts: "contracts",
+    Letters: "letters",
+    Reports: "reports",
+    "AI Tools": "invoices",
+  };
+  const catSlug = catSlugMap[useCase.category] || "invoices";
+  const slugTerms = slug.split("-").filter((w) => w.length > 3 && !["generator", "builder", "online", "free", "template", "templates"].includes(w));
+  const categoryPool = allFallbackTemplates.filter((t) => t.categorySlug === catSlug);
+  const matchingTemplates = [
+    ...categoryPool.filter((t) => slugTerms.some((term) => t.slug.includes(term) || t.title.toLowerCase().includes(term))),
+    ...categoryPool,
+  ]
+    .filter((t, i, arr) => arr.findIndex((x) => x.slug === t.slug) === i)
+    .slice(0, 4);
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -211,6 +251,39 @@ export default async function UseCasePage({
               prose-td:p-3 prose-td:border-b prose-td:border-zinc-200 dark:prose-td:border-zinc-800"
             dangerouslySetInnerHTML={{ __html: htmlContent }}
           />
+
+          {/* Matching Ready-to-Use Templates (Links Use-Case Spokes straight into Template Pages) */}
+          {matchingTemplates.length > 0 && (
+            <section className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/50 p-6 space-y-4">
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="text-lg font-bold text-zinc-900 dark:text-white">
+                  Matching {useCase.category} Templates
+                </h2>
+                <Link
+                  href={`/${locale}/templates/${catSlug}`}
+                  className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+                >
+                  View all &rarr;
+                </Link>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-3">
+                {matchingTemplates.map((tpl) => (
+                  <Link
+                    key={tpl.slug}
+                    href={`/${locale}/templates/${tpl.categorySlug}/${tpl.slug}`}
+                    className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 hover:border-blue-500 transition-colors"
+                  >
+                    <p className="font-bold text-sm text-zinc-900 dark:text-white truncate">
+                      {tpl.title}
+                    </p>
+                    <p className="text-xs text-zinc-500 dark:text-zinc-400 line-clamp-1 mt-1">
+                      {tpl.description}
+                    </p>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Social Share */}
           <div className="pt-6 border-t border-zinc-200 dark:border-zinc-800">

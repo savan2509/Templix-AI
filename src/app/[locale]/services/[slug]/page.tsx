@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getService, SERVICES_DATA } from "@/data/services";
 import { SEOEngine } from "@/services/seo";
+import { normalizeLocaleHref } from "@/lib/seo/href";
 import Schema from "@/components/seo/Schema";
 import { siteConfig } from "@/config/site";
 import Navbar from "@/components/Navbar";
@@ -333,7 +334,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {service.relatedServices.map((rs, i) => (
                 <Link
                   key={i}
-                  href={rs.href}
+                  href={normalizeLocaleHref(rs.href, locale)}
                   className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline block"
                 >
                   &rarr; {rs.name}
@@ -350,7 +351,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {service.relatedTemplates.map((rt, i) => (
                 <Link
                   key={i}
-                  href={rt.href}
+                  href={normalizeLocaleHref(rt.href, locale)}
                   className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400 block truncate"
                 >
                   &rarr; {rt.name}
@@ -367,7 +368,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               {service.relatedTools.map((tool, i) => (
                 <Link
                   key={i}
-                  href={tool.href}
+                  href={normalizeLocaleHref(tool.href, locale)}
                   className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400 block truncate"
                 >
                   &rarr; {tool.name}
@@ -383,7 +384,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             Ready to Start Generating Professional Documents?
           </h2>
           <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto leading-relaxed">
-            Choose a template or use our free AI writing assistant. Instant PDF &amp; Word exports with zero account required.
+            Preview structured templates online or open the workspace editor for full PDF &amp; Word (.docx) downloads with zero watermarks.
           </p>
           <div className="pt-2">
             <Link

@@ -59,7 +59,7 @@ export const contractsExtra3Templates: any[] = [
   ),
   mkFullContract(
     "social-media-management-contract",
-    "Social Media Management Contract Template",
+    "Social Media Agency Retainer Contract Template",
     "Free social media management contract for agencies and freelancers covering monthly deliverables, content approval, reporting, and termination.",
     "#7c3aed",
     ["partyA", "partyB", "date", "channels", "monthlyDeliverables", "contentApproval", "monthlyFee", "reportingSchedule", "termNotice"],

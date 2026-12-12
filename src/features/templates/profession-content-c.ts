@@ -4,7 +4,7 @@ export const professionContentC: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Cleaning Invoice Template",
     subtitle:
-      "A free, customizable cleaning invoice template for maids, house cleaners, and janitorial crews. Bill recurring clients, one-off deep cleans, and move-outs, then export to PDF or Word with no sign-up.",
+      "A free, customizable cleaning invoice template for maids, house cleaners, and janitorial crews. Bill recurring clients, one-off deep cleans, and move-outs, and export to PDF or Word.",
     sections: [
       {
         heading: "Invoicing for recurring and one-off cleans",
@@ -19,7 +19,7 @@ export const professionContentC: Record<string, any> = {
       {
         heading: "Payment terms, deposits, and tax",
         body:
-          "For residential maintenance cleaning, payment is usually due on the day of service or within a few days, and many cleaners keep a card on file for auto-charge. Commercial and janitorial contracts often run on net-15 or net-30 terms billed monthly, so set the due date to match the agreement. For large one-off jobs like post-construction cleans, it is normal to take a deposit up front and invoice the balance on completion; show the deposit as a credit so the remaining balance is clear. Whether cleaning services are taxable depends on your state or country, so add a tax line only where it applies and label the rate. Include your preferred payment methods, a late-fee note, and a cancellation policy for missed appointments. This template is free to customize with no account required.",
+          "For residential maintenance cleaning, payment is usually due on the day of service or within a few days, and many cleaners keep a card on file for auto-charge. Commercial and janitorial contracts often run on net-15 or net-30 terms billed monthly, so set the due date to match the agreement. For large one-off jobs like post-construction cleans, it is normal to take a deposit up front and invoice the balance on completion; show the deposit as a credit so the remaining balance is clear. Whether cleaning services are taxable depends on your state or country, so add a tax line only where it applies and label the rate. Include your preferred payment methods, a late-fee note, and a cancellation policy for missed appointments. This template is free to preview online and customize inside your workspace.",
       },
     ],
     faqs: [
@@ -46,7 +46,7 @@ export const professionContentC: Record<string, any> = {
       {
         question: "Can I download the cleaning invoice as PDF or Word for free?",
         answer:
-          "Yes. The cleaning invoice template is free with no sign-up, fully customizable, and exports to both PDF and Word so you can email a professional invoice or edit it further in your own software.",
+          "Yes. Preview the cleaning invoice template online, then sign in or open an instant workspace to customize fields and export clean PDF and Word files.",
       },
     ],
   },
@@ -56,12 +56,12 @@ export const professionContentC: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Landscaping Invoice Template",
     subtitle:
-      "A free landscaping invoice template for lawn care, gardening, and hardscape crews. Bill per-visit maintenance, seasonal contracts, and one-off installs, then export to PDF or Word with no sign-up.",
+      "A free landscaping invoice template for lawn care, gardening, and hardscape crews. Bill per-visit maintenance, seasonal contracts, and one-off installs, and export to PDF or Word.",
     sections: [
       {
         heading: "Per-visit maintenance and seasonal contracts",
         body:
-          "Landscaping income usually comes from two streams, and your invoice should handle both. Routine maintenance (mowing, edging, blowing, trimming) is billed per visit at a flat rate, so list each service date and what was done. Many crews roll the mowing season into a seasonal contract with a fixed monthly payment that averages the busy and slow months, which keeps client cash flow steady; on those invoices, reference the contract and the month being billed rather than re-listing every task. Note the property size or the number of cuts covered so the client can see the value. If a visit ran long because of overgrowth after a rainy stretch, add an extra line for the additional time rather than absorbing it. This free template supports flat, monthly, and hourly lines together with no sign-up.",
+          "Landscaping income usually comes from two streams, and your invoice should handle both. Routine maintenance (mowing, edging, blowing, trimming) is billed per visit at a flat rate, so list each service date and what was done. Many crews roll the mowing season into a seasonal contract with a fixed monthly payment that averages the busy and slow months, which keeps client cash flow steady; on those invoices, reference the contract and the month being billed rather than re-listing every task. Note the property size or the number of cuts covered so the client can see the value. If a visit ran long because of overgrowth after a rainy stretch, add an extra line for the additional time rather than absorbing it. This free template supports flat, monthly, and hourly lines together cleanly.",
       },
       {
         heading: "Materials, equipment, and one-off installs",
@@ -71,7 +71,7 @@ export const professionContentC: Record<string, any> = {
       {
         heading: "Deposits, seasonal work, and payment terms",
         body:
-          "For large installs it is normal to collect a deposit before the work starts, often to cover materials, then invoice the balance on completion; show the deposit as a credit against the total. Seasonal services like spring and fall cleanups, aeration, overseeding, leaf removal, and snow removal are billed as their own jobs, so date them clearly and describe the scope. Maintenance clients are usually billed at the end of the month on net-15 or net-30 terms, while one-off residential jobs are often due on completion. Whether landscaping labor and materials are taxable varies by location, so add a tax line only where required and label the rate. Include your accepted payment methods, a late-fee note, and any weather-delay policy. The template is free and customizable with no account needed.",
+          "For large installs it is normal to collect a deposit before the work starts, often to cover materials, then invoice the balance on completion; show the deposit as a credit against the total. Seasonal services like spring and fall cleanups, aeration, overseeding, leaf removal, and snow removal are billed as their own jobs, so date them clearly and describe the scope. Maintenance clients are usually billed at the end of the month on net-15 or net-30 terms, while one-off residential jobs are often due on completion. Whether landscaping labor and materials are taxable varies by location, so add a tax line only where required and label the rate. Include your accepted payment methods, a late-fee note, and any weather-delay policy. The template is free to preview online and customize in your workspace.",
       },
     ],
     faqs: [
@@ -98,7 +98,7 @@ export const professionContentC: Record<string, any> = {
       {
         question: "Can I export the landscaping invoice to PDF or Word?",
         answer:
-          "Yes. The landscaping invoice template is free with no sign-up, fully customizable, and downloads as PDF or Word so you can send a polished invoice or keep editing it in your own software.",
+          "Yes. Preview the landscaping invoice template online, then sign in or start an instant workspace to customize and download clean PDF or Word files.",
       },
     ],
   },
@@ -108,12 +108,12 @@ export const professionContentC: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Interior Design Invoice Template",
     subtitle:
-      "A free interior design invoice template for designers and decorators. Bill design fees, hourly work, and procurement with markup on a single clear invoice, then export to PDF or Word with no sign-up.",
+      "A free interior design invoice template for designers and decorators. Bill design fees, hourly work, and procurement with markup on a single clear invoice, and export to PDF or Word.",
     sections: [
       {
         heading: "Design fees: flat, hourly, or by square foot",
         body:
-          "Interior designers structure fees in a few recognizable ways, and your invoice should state which model this project uses. A flat design fee is quoted for the whole scope and often billed in phases (concept, development, and installation), so show the phase this invoice covers and the amount. Hourly billing lists your rate and the hours worked, ideally broken out by activity like site visits, sourcing, drawings, and client meetings so the time reads clearly. Some designers price the design fee per square foot of the space being designed. Whichever model you use, keep the design fee on its own set of lines, separate from any product costs, so the client can tell professional services apart from furnishings. This free template lets you mix flat, hourly, and per-square-foot lines with no sign-up.",
+          "Interior designers structure fees in a few recognizable ways, and your invoice should state which model this project uses. A flat design fee is quoted for the whole scope and often billed in phases (concept, development, and installation), so show the phase this invoice covers and the amount. Hourly billing lists your rate and the hours worked, ideally broken out by activity like site visits, sourcing, drawings, and client meetings so the time reads clearly. Some designers price the design fee per square foot of the space being designed. Whichever model you use, keep the design fee on its own set of lines, separate from any product costs, so the client can tell professional services apart from furnishings. This free template lets you mix flat, hourly, and per-square-foot lines seamlessly.",
       },
       {
         heading: "Procurement, markup, and trade pricing",
@@ -123,7 +123,7 @@ export const professionContentC: Record<string, any> = {
       {
         heading: "Deposits, retainers, and payment terms",
         body:
-          "Interior design projects almost always start with money up front. Many designers collect a retainer or an initial design-fee deposit before work begins and draw against it, while product orders require a deposit of the full item cost since vendors need payment to place the order; show these as credits against the relevant balance. Reimbursable expenses like samples, delivery, and travel are passed through and itemized. Bill in phases so the client pays as the project moves rather than one large sum at the end. Sales tax on furnishings is common and often applies to the product side but not the design service, so apply the tax line only to taxable goods and label the rate. Include your accepted payment methods, deposit terms, and a note on when final installation is due. The template is free, customizable, and needs no account.",
+          "Interior design projects almost always start with money up front. Many designers collect a retainer or an initial design-fee deposit before work begins and draw against it, while product orders require a deposit of the full item cost since vendors need payment to place the order; show these as credits against the relevant balance. Reimbursable expenses like samples, delivery, and travel are passed through and itemized. Bill in phases so the client pays as the project moves rather than one large sum at the end. Sales tax on furnishings is common and often applies to the product side but not the design service, so apply the tax line only to taxable goods and label the rate. Include your accepted payment methods, deposit terms, and a note on when final installation is due. The template is free to preview online and easy to customize inside your workspace.",
       },
     ],
     faqs: [
@@ -150,7 +150,7 @@ export const professionContentC: Record<string, any> = {
       {
         question: "Can I download the interior design invoice free as PDF or Word?",
         answer:
-          "Yes. The interior design invoice template is free with no sign-up, fully customizable, and exports to PDF and Word so you can send a professional invoice or continue editing it in your own software.",
+          "Yes. Preview the interior design invoice template free online, then sign in or start a workspace to customize and export clean PDF and Word files.",
       },
     ],
   },
@@ -160,12 +160,12 @@ export const professionContentC: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Catering Invoice Template",
     subtitle:
-      "A free catering invoice template for caterers and private chefs. Bill per-head and per-event pricing, deposits, rentals, staffing, and service charges, then export to PDF or Word with no sign-up.",
+      "A free catering invoice template for caterers and private chefs. Bill per-head and per-event pricing, deposits, rentals, staffing, and service charges, and export to PDF or Word.",
     sections: [
       {
         heading: "Per-head and per-event pricing",
         body:
-          "Catering invoices are built around headcount, so put the guaranteed guest count front and center. Most caterers price a per-person rate for the menu and multiply by the final guaranteed count, which the client confirms a set number of days before the event; if actual attendance runs higher, you bill the extra covers. Some packages are quoted as a flat per-event price for a fixed menu and guest range instead. List each menu component clearly (appetizers, entrees, sides, dessert, bar or beverages) so the client sees what the per-head figure includes, and show any menu tastings as their own line. Note the event date, venue, and service style (plated, buffet, or family style) because staffing and rentals depend on it. This free template handles per-head and flat-rate event lines together with no sign-up required.",
+          "Catering invoices are built around headcount, so put the guaranteed guest count front and center. Most caterers price a per-person rate for the menu and multiply by the final guaranteed count, which the client confirms a set number of days before the event; if actual attendance runs higher, you bill the extra covers. Some packages are quoted as a flat per-event price for a fixed menu and guest range instead. List each menu component clearly (appetizers, entrees, sides, dessert, bar or beverages) so the client sees what the per-head figure includes, and show any menu tastings as their own line. Note the event date, venue, and service style (plated, buffet, or family style) because staffing and rentals depend on it. This free template handles per-head and flat-rate event lines together seamlessly.",
       },
       {
         heading: "Staffing, rentals, and service charges",
@@ -175,7 +175,7 @@ export const professionContentC: Record<string, any> = {
       {
         heading: "Deposits, final counts, and payment terms",
         body:
-          "Catering runs on deposits because you commit to food and staff well ahead of the event. It is standard to take a non-refundable deposit to book the date (often a fixed amount or a percentage of the estimate), then collect the balance based on the final guaranteed headcount shortly before or on the event day; show the deposit as a credit so the remaining balance is obvious. State the date by which the client must confirm the final count and any cancellation terms, since your costs are locked in by then. Sales tax on catered food and rentals applies in many places, so add a tax line at the correct rate and apply it to taxable items; note that the service charge may or may not be taxable depending on your location. Include accepted payment methods and gratuity handling. This template is free, customizable, and needs no account.",
+          "Catering runs on deposits because you commit to food and staff well ahead of the event. It is standard to take a non-refundable deposit to book the date (often a fixed amount or a percentage of the estimate), then collect the balance based on the final guaranteed headcount shortly before or on the event day; show the deposit as a credit so the remaining balance is obvious. State the date by which the client must confirm the final count and any cancellation terms, since your costs are locked in by then. Sales tax on catered food and rentals applies in many places, so add a tax line at the correct rate and apply it to taxable items; note that the service charge may or may not be taxable depending on your location. Include accepted payment methods and gratuity handling. This template is free to preview online and customize inside your workspace.",
       },
     ],
     faqs: [
@@ -202,7 +202,7 @@ export const professionContentC: Record<string, any> = {
       {
         question: "Can I download the catering invoice free as PDF or Word?",
         answer:
-          "Yes. The catering invoice template is free with no sign-up, fully customizable, and exports to PDF and Word so you can send a professional invoice to clients or edit it further in your own software.",
+          "Yes. Preview the catering invoice template free online, then sign in or use quick workspace to customize and export clean PDF and Word files.",
       },
     ],
   },

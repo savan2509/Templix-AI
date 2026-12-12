@@ -33,7 +33,7 @@ export const SERVICES_DATA: ServiceData[] = [
     h1: "AI Document Generation Service",
     heroSubtitle: "Create legally formatted, professionally structured business documents in seconds using client-side AI automation.",
     ctaText: "Generate Documents Now",
-    introText: "Templix AI's Document Generation Service combines structured HRXML/e-invoice standards with real-time browser rendering. Whether you need financial invoices, commercial agreements, client proposals, or ATS resumes, our platform generates publication-ready PDF and Word files with zero sign-up required.",
+    introText: "Templix AI's Document Generation Service combines structured HRXML/e-invoice standards with real-time browser rendering. Whether you need financial invoices, commercial agreements, client proposals, or ATS resumes, our platform generates publication-ready PDF and Word files from customizable browser workspaces.",
     whyChooseUs: [
       { title: "Browser-Local Privacy", desc: "All text rendering and PDF generation happens directly in your browser. Drafts are never saved on external servers.", icon: "ShieldCheck" },
       { title: "Smart AI Rewriting", desc: "Built-in LLM assistance lets you polish tone, check grammar, and translate content in real time.", icon: "Sparkles" },
@@ -64,7 +64,7 @@ export const SERVICES_DATA: ServiceData[] = [
       { title: "Pass HR Scanners", desc: "Format resumes according to HRXML guidelines so ATS screeners score your application high." },
     ],
     faqs: [
-      { question: "Is this document generation service completely free?", answer: "Yes! Templix AI provides free document generation, online editing, and PDF/DOCX downloads with no sign-up or credit card required." },
+      { question: "Is this document generation service free to use?", answer: "Yes! Preview templates and run AI drafting tools online for free, then sign in to your workspace to save drafts and export PDF/DOCX files with no subscription or credit card required." },
       { question: "Are my document drafts private and secure?", answer: "Yes. Templix AI runs client-side document processing directly in your browser. Confidential figures and personal data are never stored on external databases." },
       { question: "Can I export documents to Microsoft Word?", answer: "Yes, every generated document can be exported as a fully formatted Microsoft Word (.docx) or vector PDF file." },
     ],
@@ -134,7 +134,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     relatedTemplates: [
       { name: "Software Engineer Resume", href: "/templates/resumes/resume-software-engineer", category: "resumes" },
-      { name: "Fresher & Student Resume", href: "/templates/resumes/resume-fresher-student", category: "resumes" },
+      { name: "Fresher & Graduate Resume", href: "/templates/resumes/resume-fresher-graduate", category: "resumes" },
     ],
     relatedTools: [
       { name: "Resume ATS Checker", href: "/tools/resume-ats-checker", desc: "Score your resume for ATS compatibility" },
@@ -193,7 +193,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     relatedTemplates: [
       { name: "Freelancer Invoice Template", href: "/templates/invoices/invoice-freelancer", category: "invoices" },
-      { name: "GST Tax Invoice Template", href: "/templates/invoices/gst-invoice-format", category: "invoices" },
+      { name: "GST Tax Invoice Template", href: "/templates/invoices/invoice-gst", category: "invoices" },
     ],
     relatedTools: [
       { name: "GST Calculator", href: "/tools/gst-calculator", desc: "Calculate GST taxes online" },
@@ -251,8 +251,8 @@ export const SERVICES_DATA: ServiceData[] = [
       { name: "Invoice Creation Service", href: "/services/invoice-creation-service" },
     ],
     relatedTemplates: [
-      { name: "Web Design Proposal Template", href: "/templates/proposals/proposal-web-design", category: "proposals" },
-      { name: "Freelance Business Proposal", href: "/templates/proposals/proposal-freelance", category: "proposals" },
+      { name: "Web Design Proposal Template", href: "/templates/proposals/web-design-proposal", category: "proposals" },
+      { name: "Project Business Proposal", href: "/templates/proposals/project-proposal", category: "proposals" },
     ],
     relatedTools: [
       { name: "AI Proposal Generator", href: "/tools/ai-proposal-generator", desc: "Generate proposal copy with AI" },
@@ -303,7 +303,7 @@ export const SERVICES_DATA: ServiceData[] = [
     faqs: [
       { question: "Are generated contracts legally binding?", answer: "Yes, provided the contract contains essential legal pillars (offer, acceptance, consideration) and is signed by both authorized parties." },
       { question: "Can I add custom jurisdiction and governing law clauses?", answer: "Yes! You can specify your state, country, or arbitration forum in the governing law section." },
-      { question: "Is PDF download free for contracts?", answer: "Yes, 100% free with no sign-up or watermark." },
+      { question: "Is PDF download free for contracts?", answer: "Yes — preview contract clauses online and export clean PDF or Word files without watermarks from your workspace." },
     ],
     relatedServices: [
       { name: "Business Proposal Service", href: "/services/business-proposal-service" },
@@ -311,7 +311,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     relatedTemplates: [
       { name: "Freelance Service Agreement", href: "/templates/contracts/service-agreement", category: "contracts" },
-      { name: "Mutual NDA Agreement", href: "/templates/contracts/nda-confidentiality", category: "contracts" },
+      { name: "Mutual NDA Agreement", href: "/templates/contracts/nda-template", category: "contracts" },
     ],
     relatedTools: [
       { name: "Contract Generator", href: "/tools/contract-generator", desc: "Generate legal contracts online" },
@@ -362,14 +362,14 @@ export const SERVICES_DATA: ServiceData[] = [
     faqs: [
       { question: "How does the cover letter writing service match job descriptions?", answer: "Input the job title and top required skills — the AI assistant weaves matching terms naturally into your introduction and achievement paragraphs." },
       { question: "Can I download my cover letter in PDF format?", answer: "Yes, you can download a clean PDF or editable Microsoft Word file instantly." },
-      { question: "Is the service free to use?", answer: "Yes, 100% free with no account or subscription required." },
+      { question: "Is the service free to use?", answer: "Yes, draft cover letters online with no subscription required and export clean PDF or Word files from your workspace." },
     ],
     relatedServices: [
       { name: "Resume Writing Service", href: "/services/resume-writing-service" },
       { name: "AI Content Writing Service", href: "/services/ai-content-writing-service" },
     ],
     relatedTemplates: [
-      { name: "Student Cover Letter", href: "/templates/letters/cover-letter-internship", category: "letters" },
+      { name: "Internship Cover Letter", href: "/templates/letters/internship-cover-letter", category: "letters" },
       { name: "Software Engineer Cover Letter", href: "/templates/letters/cover-letter-software-engineer", category: "letters" },
     ],
     relatedTools: [
@@ -440,7 +440,7 @@ export const SERVICES_DATA: ServiceData[] = [
     slug: "pdf-editing-service",
     title: "PDF Editing Service",
     metaTitle: "Client-Side PDF Document Service | Format & Export | Templix AI",
-    description: "Edit, compile, and format business documents online with Templix AI's PDF service. Fast client-side rendering with zero sign-up.",
+    description: "Edit, compile, and format business documents online with Templix AI's PDF service. Fast client-side rendering and clean vector exports.",
     metaDescription: "Format and export documents to PDF with Templix AI's PDF editing service. High-resolution rendering, zero watermark, and full browser privacy.",
     primaryKeyword: "PDF editing service",
     secondaryKeywords: ["PDF document generator", "online PDF editor service", "convert document to PDF", "vector PDF exporter"],
@@ -487,7 +487,7 @@ export const SERVICES_DATA: ServiceData[] = [
       { name: "Invoice Creation Service", href: "/services/invoice-creation-service" },
     ],
     relatedTemplates: [
-      { name: "Simple ATS Resume PDF", href: "/templates/resumes/resume-simple-ats", category: "resumes" },
+      { name: "ATS-Optimized Resume PDF", href: "/templates/resumes/resume-ats-optimized", category: "resumes" },
       { name: "Professional Invoice PDF", href: "/templates/invoices/invoice-freelancer", category: "invoices" },
     ],
     relatedTools: [
@@ -539,7 +539,7 @@ export const SERVICES_DATA: ServiceData[] = [
     faqs: [
       { question: "What types of business documents can I create?", answer: "Price Quotations, Sales Reports, Project Status Reports, Business Plans, Statements of Work (SOW), and Financial Summaries." },
       { question: "Can I export business reports to Microsoft Word?", answer: "Yes, all business documents can be exported as editable Microsoft Word (.docx) files or vector PDFs." },
-      { question: "Is sign-up required to download documents?", answer: "No! All documents can be created and downloaded instantly with zero account creation." },
+      { question: "Can I preview business documents before exporting?", answer: "Yes! Preview document layouts online, then sign in to your free workspace to save and download PDF or Word files." },
     ],
     relatedServices: [
       { name: "Business Proposal Service", href: "/services/business-proposal-service" },
@@ -547,7 +547,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     relatedTemplates: [
       { name: "Project Status Report Template", href: "/templates/reports/seo-report", category: "reports" },
-      { name: "Price Quotation Template", href: "/templates/quotations/quote-standard", category: "quotations" },
+      { name: "Price Quotation Template", href: "/templates/quotations/price-quotation", category: "quotations" },
     ],
     relatedTools: [
       { name: "AI Business Plan Generator", href: "/tools/ai-business-plan-generator", desc: "Generate business plans with AI" },
@@ -605,7 +605,7 @@ export const SERVICES_DATA: ServiceData[] = [
       { name: "Resume Writing Service", href: "/services/resume-writing-service" },
     ],
     relatedTemplates: [
-      { name: "Business Proposal Template", href: "/templates/proposals/proposal-web-design", category: "proposals" },
+      { name: "Business Proposal Template", href: "/templates/proposals/web-design-proposal", category: "proposals" },
       { name: "Formal Cover Letter Template", href: "/templates/letters/cover-letter-software-engineer", category: "letters" },
     ],
     relatedTools: [
@@ -666,7 +666,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     relatedTemplates: [
       { name: "Freelance Service Agreement", href: "/templates/contracts/freelance-agreement", category: "contracts" },
-      { name: "Business Proposal", href: "/templates/proposals/proposal-web-design", category: "proposals" },
+      { name: "Business Proposal", href: "/templates/proposals/business-proposal", category: "proposals" },
     ],
     relatedTools: [
       { name: "AI Rewrite Tool", href: "/tools/ai-rewrite-tool", desc: "Paraphrase and polish text" },
@@ -677,16 +677,16 @@ export const SERVICES_DATA: ServiceData[] = [
     slug: "free-invoice-generator",
     title: "Free Online Invoice Generator Service",
     metaTitle: "Free Online Invoice Generator: Create PDF Invoices Instantly | Templix AI",
-    description: "Create, calculate, and download professional PDF invoices online in seconds. Auto-calculate tax, discounts, and item totals with zero sign-up.",
+    description: "Create, calculate, and download professional PDF invoices online in seconds. Auto-calculate tax, discounts, and item totals cleanly.",
     metaDescription: "Generate itemized PDF invoices online for free with Templix AI. Add company logos, calculate GST/VAT, customize payment terms, and download instantly.",
     primaryKeyword: "free invoice generator",
-    secondaryKeywords: ["online invoice maker free", "invoice generator no sign up", "PDF invoice generator", "freelance invoice maker"],
+    secondaryKeywords: ["online invoice maker free", "free PDF invoice maker", "PDF invoice generator", "freelance invoice maker"],
     h1: "Free Online Invoice Generator",
     heroSubtitle: "Build, calculate, and download itemized business invoices in seconds with automated tax math and zero watermark.",
     ctaText: "Generate Invoice Now",
     introText: "Templix AI's Free Invoice Generator gives freelancers, contractors, and small business owners an instant way to bill clients. Add line items, apply local tax rates, specify payment terms, and download clean vector PDFs ready for immediate remittance.",
     whyChooseUs: [
-      { title: "No Sign-Up or Paywall", desc: "Create unlimited professional invoices without creating an account or paying fees.", icon: "Zap" },
+      { title: "No Subscription Fees", desc: "Create and customize itemized invoices without recurring SaaS subscriptions or paywall watermarks.", icon: "Zap" },
       { title: "Automated Calculations", desc: "Line totals, taxes, discounts, and balances compute in real time as you type.", icon: "Calculator" },
       { title: "Global Currency Support", desc: "Bill clients in USD ($), EUR (€), GBP (£), INR (₹), CAD, AUD, or any international currency.", icon: "Globe" },
       { title: "Instant Vector PDF", desc: "Download high-resolution PDFs formatted to strict international accounting standards.", icon: "Download" },
@@ -715,7 +715,7 @@ export const SERVICES_DATA: ServiceData[] = [
       { title: "Zero Data Stored", desc: "All invoice generation is client-side for complete financial privacy." },
     ],
     faqs: [
-      { question: "Is this invoice generator really free?", answer: "Yes, it is 100% free with no monthly subscription, no watermark, and no account required." },
+      { question: "Is this invoice generator really free?", answer: "Yes, preview invoice calculations online for free and export clean PDF or Word files from your free workspace with no monthly subscription or watermark." },
       { question: "Can I download my invoice as a PDF?", answer: "Yes, you can download a print-ready vector PDF or editable Microsoft Word document immediately." },
       { question: "Can I calculate sales tax and GST?", answer: "Yes, enter your tax percentage and the generator automatically adds tax to subtotals." },
     ],
@@ -739,9 +739,9 @@ export const SERVICES_DATA: ServiceData[] = [
     description: "Build ATS-friendly, HRXML-compliant resumes online for free. AI bullet point assistance, single-column formatting, and instant PDF/Word download.",
     metaDescription: "Create ATS-compliant resumes online with Templix AI's free resume builder. Single-column layouts, pre-written bullet points, and free PDF downloads.",
     primaryKeyword: "free resume builder",
-    secondaryKeywords: ["AI resume builder free", "resume builder no sign up", "ATS resume builder", "free CV maker online"],
+    secondaryKeywords: ["AI resume builder free", "online CV maker", "ATS resume builder", "free CV maker online"],
     h1: "Free Interactive Resume Builder",
-    heroSubtitle: "Build HRXML-compliant, recruiter-approved ATS resumes online in under 10 minutes with zero sign-up fees.",
+    heroSubtitle: "Build HRXML-compliant, recruiter-approved ATS resumes online in under 10 minutes with free PDF exports.",
     ctaText: "Build My Resume Free",
     introText: "Templix AI's Free Resume Builder helps job seekers, students, and executives create resumes that pass Applicant Tracking Systems (ATS) and impress hiring managers. Choose proven single-column layouts, enhance bullets with AI, and download PDF or Word files with no hidden paywalls.",
     whyChooseUs: [

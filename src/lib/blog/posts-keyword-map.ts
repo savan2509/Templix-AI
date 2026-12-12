@@ -1,4 +1,4 @@
-﻿// ─────────────────────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────────────────────
 // Templix AI – Blog Posts: Keyword-map batch (blog-63 … blog-69)
 // General informational guides — not legal advice.
 // ─────────────────────────────────────────────────────────────────────────────
@@ -239,7 +239,7 @@ export const keywordMapPosts: BlogPost[] = [
 </ol>
 
 <h2>Generating a Clean Payslip</h2>
-<p>Whether you are an employer issuing payslips or an employee who needs a formatted copy, you do not have to build one from scratch. Start from our <a href="/en/templates/letters/salary-slip-format">salary slip format</a> for a ready structure, or use the <a href="/en/tools/salary-slip-generator">free salary slip generator</a> to enter the figures and download a professional payslip as a PDF — no sign-up required.</p>
+<p>Whether you are an employer issuing payslips or an employee who needs a formatted copy, you do not have to build one from scratch. Start from our <a href="/en/templates/letters/salary-slip-format">salary slip format</a> for a ready structure, or use our <a href="/en/salary-slip-generator">salary slip generator</a> and <a href="/en/tools/salary-breakup-calculator">salary breakup calculator</a> to check the figures and export a clean PDF once signed in.</p>
 
 <h2>The Bottom Line</h2>
 <p>A salary slip is not trying to confuse you; it is simply showing the full picture that a single "salary" number hides. Once you can read basic, HRA, and PF for what they are — anchor pay, a rent-linked allowance, and deferred savings — the gap between gross and net stops being a mystery. Understanding the breakdown helps you compare offers honestly, plan your taxes, and know exactly what your work is worth.</p>

@@ -16,6 +16,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronDown, ArrowLeft, HelpCircle, ExternalLink } from "lucide-react";
 import { SEOEngine } from "@/services/seo";
+import { normalizeLocaleHref } from "@/lib/seo/href";
+import { allFallbackTemplates } from "@/data/templates-fallback";
 import Schema from "@/components/seo/Schema";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -84,6 +86,24 @@ export default async function FaqTopicPage({ params }: PageProps) {
   const relatedTopics = faqTopic.relatedFaqs
     ?.map((slug) => getAllFaqTopics().find((t) => t.slug === slug))
     .filter(Boolean) ?? [];
+
+  // Surface 3 matching templates from catalog based on internal link category/slug
+  const inferredCat =
+    faqTopic.category ||
+    (faqTopic.slug.includes("invoice") || faqTopic.slug.includes("credit-note") || faqTopic.slug.includes("receipt")
+      ? "invoices"
+      : faqTopic.slug.includes("resume")
+        ? "resumes"
+        : faqTopic.slug.includes("contract") || faqTopic.slug.includes("nda") || faqTopic.slug.includes("mou") || faqTopic.slug.includes("retainer") || faqTopic.slug.includes("partnership") || faqTopic.slug.includes("rent") || faqTopic.slug.includes("scope") || faqTopic.slug.includes("statement")
+          ? "contracts"
+          : faqTopic.slug.includes("proposal")
+            ? "proposals"
+            : faqTopic.slug.includes("quotation")
+              ? "quotations"
+              : "letters");
+  const recommendedTemplates = allFallbackTemplates
+    .filter((t) => t.categorySlug === inferredCat)
+    .slice(0, 3);
 
   return (
     <>
@@ -159,16 +179,16 @@ export default async function FaqTopicPage({ params }: PageProps) {
           )}
 
           {/* ── Internal links ── */}
-          {faqTopic.internalLinks.length > 0 && (
-            <section className="rounded-2xl border border-blue-100 dark:border-blue-900/40 bg-blue-50 dark:bg-blue-950/20 p-6 space-y-3">
+          {(faqTopic.internalLinks.length > 0 || recommendedTemplates.length > 0) && (
+            <section className="rounded-2xl border border-blue-100 dark:border-blue-900/40 bg-blue-50 dark:bg-blue-950/20 p-6 space-y-4">
               <h2 className="text-sm font-bold text-blue-700 dark:text-blue-300 uppercase tracking-wider">
-                Free Templates & Tools
+                Free Templates &amp; Tools
               </h2>
               <ul className="flex flex-wrap gap-3">
                 {faqTopic.internalLinks.map((link) => (
                   <li key={link.href}>
                     <Link
-                      href={`/${locale}${link.href}`}
+                      href={normalizeLocaleHref(link.href, locale)}
                       className="inline-flex items-center gap-1.5 rounded-full border border-blue-200 dark:border-blue-800 bg-white dark:bg-zinc-900 px-4 py-1.5 text-sm font-medium text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors"
                     >
                       {link.text}
@@ -177,6 +197,24 @@ export default async function FaqTopicPage({ params }: PageProps) {
                   </li>
                 ))}
               </ul>
+              {recommendedTemplates.length > 0 && (
+                <div className="pt-3 border-t border-blue-100 dark:border-blue-900/40 grid sm:grid-cols-3 gap-2.5">
+                  {recommendedTemplates.map((tpl) => (
+                    <Link
+                      key={tpl.slug}
+                      href={`/${locale}/templates/${tpl.categorySlug}/${tpl.slug}`}
+                      className="rounded-xl border border-blue-200/80 dark:border-blue-800/60 bg-white dark:bg-zinc-900 p-3 text-xs hover:border-blue-500 transition-colors"
+                    >
+                      <span className="font-bold text-zinc-900 dark:text-white block truncate">
+                        {tpl.title}
+                      </span>
+                      <span className="text-zinc-500 dark:text-zinc-400 line-clamp-1 mt-0.5 block">
+                        Preview online &rarr;
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              )}
             </section>
           )}
 

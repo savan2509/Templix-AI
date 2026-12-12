@@ -41,16 +41,16 @@ const COMMON_COMPARISONS = [
 ];
 
 const COMMON_BLOGS = [
-  { title: "How to Write an ATS-Friendly Resume", href: "/blog/how-to-write-ats-friendly-resume" },
+  { title: "How to Write an ATS-Friendly Resume in 2026", href: "/blog/how-to-write-an-ats-friendly-resume-2026" },
   { title: "Invoice vs Receipt: Key Differences", href: "/blog/invoice-vs-receipt" },
   { title: "Service Agreement vs Contract Guide", href: "/blog/service-agreement-vs-contract" },
-  { title: "How to Write a Winning Business Proposal", href: "/blog/how-to-write-business-proposal" },
-  { title: "Freelance Hourly Rate Calculation Guide", href: "/blog/freelance-hourly-rate-guide" },
-  { title: "Understanding Non-Disclosure Agreements", href: "/blog/nda-guide" },
-  { title: "W-9 vs W-8BEN: Freelance Tax Forms", href: "/blog/w9-vs-w8ben" },
-  { title: "How to Format Professional Letters", href: "/blog/business-letter-formatting-guide" },
-  { title: "GST Invoice Rules and Tax Breakdown", href: "/blog/gst-invoice-rules-india" },
-  { title: "Top 10 Resume Mistakes to Avoid", href: "/blog/top-resume-mistakes-to-avoid" },
+  { title: "How to Write a Business Proposal", href: "/blog/how-to-write-a-business-proposal" },
+  { title: "How to Write a Freelance Invoice", href: "/blog/how-to-write-freelance-invoice" },
+  { title: "Understanding Non-Disclosure Agreements", href: "/blog/nda-guide-protect-your-business" },
+  { title: "Freelancer Tax Forms: W-9 vs W-8BEN", href: "/blog/freelancer-tax-forms-w9-w8ben" },
+  { title: "Business Letter Format Guide", href: "/blog/business-letter-format" },
+  { title: "GST Rates in India Explained", href: "/blog/gst-rates-in-india-explained" },
+  { title: "How to Write an ATS Resume for Interviews", href: "/blog/how-to-write-ats-friendly-resume-interviews" },
 ];
 
 const COMMON_USE_CASES = [
@@ -63,7 +63,7 @@ const COMMON_USE_CASES = [
   { title: "Business Proposal Generator for Agencies", href: "/use-cases/business-proposal-generator" },
   { title: "Service Contract Generator for Consultants", href: "/use-cases/contract-generator" },
   { title: "GST Invoice Generator India", href: "/use-cases/gst-invoice-generator-india" },
-  { title: "Resignation & Formal Letter Builder", href: "/use-cases/resignation-letter-generator" },
+  { title: "Offer Letter Generator for Hiring", href: "/use-cases/offer-letter-generator" },
 ];
 
 const COMMON_TOOLS = [
@@ -76,48 +76,48 @@ const COMMON_TOOLS = [
 
 const COMMON_RESUME_TEMPLATES = [
   { name: "Modern Software Engineer Resume", href: "/templates/resumes/resume-software-engineer", category: "resumes" },
-  { name: "Clean Executive CV Template", href: "/templates/resumes/resume-executive-clean", category: "resumes" },
+  { name: "Executive Resume Template", href: "/templates/resumes/resume-executive", category: "resumes" },
   { name: "Creative Graphic Designer Resume", href: "/templates/resumes/resume-graphic-designer", category: "resumes" },
-  { name: "ATS Simple Resume Template", href: "/templates/resumes/resume-simple-ats", category: "resumes" },
-  { name: "Fresher & Student CV Layout", href: "/templates/resumes/resume-fresher-student", category: "resumes" },
-  { name: "Minimalist Nursing Resume", href: "/templates/resumes/resume-nursing-minimal", category: "resumes" },
-  { name: "Academic & Research CV", href: "/templates/resumes/resume-academic-cv", category: "resumes" },
-  { name: "Sales & Marketing Resume", href: "/templates/resumes/resume-sales-marketing", category: "resumes" },
-  { name: "Finance & Accountant Resume", href: "/templates/resumes/resume-finance-accountant", category: "resumes" },
+  { name: "ATS-Optimized Resume Template", href: "/templates/resumes/resume-ats-optimized", category: "resumes" },
+  { name: "Fresher & Graduate Resume", href: "/templates/resumes/resume-fresher-graduate", category: "resumes" },
+  { name: "Registered Nurse Resume", href: "/templates/resumes/resume-registered-nurse", category: "resumes" },
+  { name: "Teacher & Educator Resume", href: "/templates/resumes/resume-teacher", category: "resumes" },
+  { name: "Marketing Manager Resume", href: "/templates/resumes/resume-marketing-manager", category: "resumes" },
+  { name: "Accountant Resume Template", href: "/templates/resumes/resume-accountant", category: "resumes" },
   { name: "Project Manager Resume Template", href: "/templates/resumes/resume-project-manager", category: "resumes" },
-  { name: "Architect & Engineer Resume", href: "/templates/resumes/resume-architect-engineer", category: "resumes" },
-  { name: "Customer Success Manager Resume", href: "/templates/resumes/resume-customer-success", category: "resumes" },
-  { name: "Data Scientist Resume Template", href: "/templates/resumes/resume-data-scientist", category: "resumes" },
-  { name: "Legal Assistant & Attorney Resume", href: "/templates/resumes/resume-legal-attorney", category: "resumes" },
-  { name: "Human Resources Resume Template", href: "/templates/resumes/resume-human-resources", category: "resumes" },
-  { name: "Teacher & Educator Resume", href: "/templates/resumes/resume-teacher-educator", category: "resumes" },
-  { name: "Consultant Professional Resume", href: "/templates/resumes/resume-consultant-prof", category: "resumes" },
+  { name: "DevOps Engineer Resume", href: "/templates/resumes/resume-devops-engineer", category: "resumes" },
+  { name: "Customer Service Resume", href: "/templates/resumes/resume-customer-service", category: "resumes" },
+  { name: "Data Analyst Resume Template", href: "/templates/resumes/resume-data-analyst", category: "resumes" },
+  { name: "Paralegal & Legal Resume", href: "/templates/resumes/resume-paralegal", category: "resumes" },
+  { name: "Recruiter & HR Resume", href: "/templates/resumes/resume-recruiter", category: "resumes" },
+  { name: "UX Designer Resume", href: "/templates/resumes/resume-ux-designer", category: "resumes" },
+  { name: "Financial Analyst Resume", href: "/templates/resumes/resume-financial-analyst", category: "resumes" },
   { name: "Product Manager Resume", href: "/templates/resumes/resume-product-manager", category: "resumes" },
-  { name: "Retail & Operations Resume", href: "/templates/resumes/resume-retail-ops", category: "resumes" },
-  { name: "Entry-Level Administrative Resume", href: "/templates/resumes/resume-admin-entry", category: "resumes" },
+  { name: "Sales Representative Resume", href: "/templates/resumes/resume-sales-representative", category: "resumes" },
+  { name: "College Student Resume", href: "/templates/resumes/resume-student", category: "resumes" },
 ];
 
 const COMMON_INVOICE_TEMPLATES = [
-  { name: "Standard Freelance Invoice", href: "/templates/invoices/invoice-freelance", category: "invoices" },
+  { name: "Standard Freelance Invoice", href: "/templates/invoices/invoice-freelancer", category: "invoices" },
   { name: "Contractor Hourly Invoice", href: "/templates/invoices/invoice-contractor", category: "invoices" },
   { name: "GST Tax Invoice (India)", href: "/templates/invoices/invoice-gst", category: "invoices" },
   { name: "Small Business Sales Invoice", href: "/templates/invoices/invoice-small-business", category: "invoices" },
   { name: "Web Developer Project Invoice", href: "/templates/invoices/invoice-web-developer", category: "invoices" },
   { name: "Consulting Services Invoice", href: "/templates/invoices/invoice-consulting", category: "invoices" },
-  { name: "Cleaning Service Invoice", href: "/templates/invoices/invoice-cleaning", category: "invoices" },
+  { name: "Cleaning Service Invoice", href: "/templates/invoices/invoice-cleaning-service", category: "invoices" },
   { name: "Photography & Studio Invoice", href: "/templates/invoices/invoice-photography", category: "invoices" },
-  { name: "HVAC & Plumbing Invoice", href: "/templates/invoices/invoice-hvac", category: "invoices" },
+  { name: "HVAC Service Invoice", href: "/templates/invoices/invoice-hvac-service", category: "invoices" },
   { name: "Milestone Payment Invoice", href: "/templates/invoices/invoice-milestone", category: "invoices" },
   { name: "Commercial Retainer Invoice", href: "/templates/invoices/invoice-retainer", category: "invoices" },
   { name: "Pro Forma Invoice Template", href: "/templates/invoices/invoice-proforma", category: "invoices" },
   { name: "Medical & Dental Practice Invoice", href: "/templates/invoices/invoice-medical", category: "invoices" },
-  { name: "Auto Repair Shop Invoice", href: "/templates/invoices/invoice-autorepair", category: "invoices" },
-  { name: "Legal Fees & Disbursements Invoice", href: "/templates/invoices/invoice-legal-fees", category: "invoices" },
-  { name: "Rental & Lease Property Invoice", href: "/templates/invoices/invoice-rental-prop", category: "invoices" },
-  { name: "Logistics & Freight Invoice", href: "/templates/invoices/invoice-logistics", category: "invoices" },
+  { name: "Auto Repair Shop Invoice", href: "/templates/invoices/invoice-auto-repair", category: "invoices" },
+  { name: "Legal Services Invoice", href: "/templates/invoices/invoice-legal-services", category: "invoices" },
+  { name: "Rental Property Invoice", href: "/templates/invoices/invoice-rental", category: "invoices" },
+  { name: "Transport & Logistics Invoice", href: "/templates/invoices/invoice-transport-logistics", category: "invoices" },
   { name: "Event Planning Services Invoice", href: "/templates/invoices/invoice-event-planning", category: "invoices" },
   { name: "Landscaping & Lawn Care Invoice", href: "/templates/invoices/invoice-landscaping", category: "invoices" },
-  { name: "Digital Marketing Agency Invoice", href: "/templates/invoices/invoice-digital-marketing", category: "invoices" },
+  { name: "Marketing Agency Invoice", href: "/templates/invoices/invoice-marketing-agency", category: "invoices" },
 ];
 
 // Helper to create a comprehensive 15-section Landing Page entry
@@ -140,6 +140,7 @@ function createLandingEntry(
     ? COMMON_INVOICE_TEMPLATES
     : COMMON_RESUME_TEMPLATES;
 
+  const isResume = type === "resume" || type === "letter";
   return {
     slug,
     h1,
@@ -147,12 +148,12 @@ function createLandingEntry(
     secondaryKeywords,
     metaTitle,
     metaDescription,
-    heroSubtitle: `Generate professional, recruiter-approved ${primaryKeyword} outputs instantly. No credit card required, zero watermarks, 100% ATS compliant.`,
+    heroSubtitle: `Generate structured, client- and recruiter-ready ${primaryKeyword} documents online — zero watermarks and clean PDF or Word export.`,
     toolSlug,
     categorySlug,
-    whatIsThis: `The ${h1} by Templix AI is an advanced, automated generation engine engineered to create structured, industry-compliant documents in seconds. Whether you need a polished resume, a legal contract, or an error-free commercial invoice, our AI tailors content, styling, and formatting directly for your domain.`,
+    whatIsThis: `The ${h1} by Templix AI is a structured document creation workflow designed to build clean, business-ready files in minutes. Whether you are preparing a resume, agreement, proposal, or invoice, Templix AI pairs ready layouts with optional AI writing assistance.`,
     keyBenefits: [
-      { title: "ATS & Format Optimized", desc: `Built to pass Applicant Tracking Systems and automated document parsers with 100% precision.`, icon: "Sparkles" },
+      { title: isResume ? "ATS-Friendly Hierarchy" : "Structured Document Formatting", desc: isResume ? "Uses single-column headings and readable text designed for smooth ATS parsing." : "Keeps tables, totals, headings, and clauses cleanly organized for PDF and Word." , icon: "Sparkles" },
       { title: "Instant AI Generation", desc: "Turn simple text notes or bullet points into complete, polished professional documents.", icon: "Zap" },
       { title: "Zero Data Logging", desc: "Your data stays private. We do not store or sell your confidential input to train public models.", icon: "Lock" },
       { title: "Export to PDF & Word", desc: "Download print-ready PDF files or editable DOCX formats with a single click.", icon: "Download" },
@@ -182,9 +183,9 @@ function createLandingEntry(
     faqs: [
       { q: `What is the ${h1}?`, a: `The ${h1} is a free AI-powered online generator by Templix AI that automates professional document creation in under two minutes.` },
       { q: `Is the ${h1} completely free?`, a: `Yes. Templix AI provides free access to generate, edit, and export documents with zero hidden fees or required credit cards.` },
-      { q: `Will my document be ATS-friendly?`, a: `Absolutely. All generated structures strictly follow ATS parsing standards, using clean headings, standard fonts, and machine-readable text.` },
-      { q: `Can I download my file in Word or PDF format?`, a: `Yes! You can download your finalized output as a print-ready PDF or an editable DOCX file.` },
-      { q: `Is my personal data stored on Templix AI servers?`, a: `No. Templix AI prioritizes user privacy. Your document data is processed securely in your browser and is not sold or retained.` },
+      { q: isResume ? "Will my resume be ATS-friendly?" : "Can I customize table rows and fields?", a: isResume ? "Yes. Templix AI resume structures use clean headings, standard fonts, and readable text designed for ATS compatibility." : "Yes. You can add or remove table rows, edit section text, and update totals inside the editor before exporting." },
+      { q: `Can I download my file in Word or PDF format?`, a: `Yes! Preview free online, then sign in or launch an instant workspace to download a print-ready PDF or an editable DOCX file.` },
+      { q: `Is my document data kept private?`, a: `Yes. Templix AI does not sell your confidential inputs to third parties or use private uploads to train public AI models.` },
       { q: `How does the AI generator work?`, a: `Our AI analyzes your prompt or inputs, selects optimal industry terminology, and builds a formatted document automatically.` },
       { q: `Can I edit the generated document manually?`, a: `Yes. You can edit text, adjust table columns, change colors, and reorder sections anytime in our live editor.` },
       { q: `Does this generator support multiple currencies and tax rates?`, a: `Yes. It supports multi-currency inputs ($, €, £, ₹, etc.) and custom GST/VAT tax percentage calculations.` },

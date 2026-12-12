@@ -290,9 +290,9 @@ export const professionContentD: Record<string, any> = {
           "Yes. It adheres to standard academic hiring guidelines used by school districts and university hiring boards.",
       },
       {
-        question: "Can I edit and download this resume without creating an account?",
+        question: "Can I preview and download this resume for free?",
         answer:
-          "Yes. 100% free with zero sign-up required, exporting instantly to PDF and Word.",
+          "Yes. Preview the resume live online, then sign in or start an instant workspace to customize and export clean PDF and Word files.",
       },
     ],
   },

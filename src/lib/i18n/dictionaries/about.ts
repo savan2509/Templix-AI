@@ -15,7 +15,7 @@ const en = {
   value2Title: "AI-Assisted",
   value2Text: "Rewrite, adjust tone, and polish your text in one click.",
   value3Title: "Free Exports",
-  value3Text: "Download to PDF, DOCX, or print — no signup, no watermark.",
+  value3Text: "Download to PDF, DOCX, or print — free exports, no watermark.",
   value4Title: "Privacy-First",
   value4Text: "Your documents are yours. We never sell your data.",
 
@@ -50,7 +50,7 @@ const es: Shape = {
   value2Title: "Asistido por IA",
   value2Text: "Reescribe, ajusta el tono y pule tu texto con un clic.",
   value3Title: "Exportaciones gratis",
-  value3Text: "Descarga en PDF, DOCX o imprime — sin registro, sin marca de agua.",
+  value3Text: "Descarga en PDF, DOCX o imprime — exportación gratis, sin marca de agua.",
   value4Title: "Privacidad primero",
   value4Text: "Tus documentos son tuyos. Nunca vendemos tus datos.",
 
@@ -83,7 +83,7 @@ const de: Shape = {
   value2Title: "KI-unterstützt",
   value2Text: "Umschreiben, Ton anpassen und Text mit einem Klick verfeinern.",
   value3Title: "Kostenlose Exporte",
-  value3Text: "Als PDF, DOCX herunterladen oder drucken — keine Anmeldung, kein Wasserzeichen.",
+  value3Text: "Als PDF, DOCX herunterladen oder drucken — kostenlose Exporte, kein Wasserzeichen.",
   value4Title: "Datenschutz zuerst",
   value4Text: "Deine Dokumente gehören dir. Wir verkaufen deine Daten niemals.",
 
@@ -116,7 +116,7 @@ const fr: Shape = {
   value2Title: "Assisté par IA",
   value2Text: "Réécrivez, ajustez le ton et peaufinez votre texte en un clic.",
   value3Title: "Exports gratuits",
-  value3Text: "Téléchargez en PDF, DOCX ou imprimez — sans inscription, sans filigrane.",
+  value3Text: "Téléchargez en PDF, DOCX ou imprimez — exports gratuits, sans filigrane.",
   value4Title: "Confidentialité d'abord",
   value4Text: "Vos documents vous appartiennent. Nous ne vendons jamais vos données.",
 
@@ -149,7 +149,7 @@ const ar: Shape = {
   value2Title: "مدعوم بالذكاء الاصطناعي",
   value2Text: "أعد الصياغة واضبط النبرة وصقل نصك بنقرة واحدة.",
   value3Title: "تصدير مجاني",
-  value3Text: "نزّل بصيغة PDF أو DOCX أو اطبع — بدون تسجيل، بدون علامة مائية.",
+  value3Text: "نزّل بصيغة PDF أو DOCX أو اطبع — تصدير مجاني، بدون علامة مائية.",
   value4Title: "الخصوصية أولاً",
   value4Text: "مستنداتك ملك لك. لا نبيع بياناتك أبدًا.",
 

@@ -189,7 +189,7 @@ export const expansionBlogPosts: BlogPost[] = [
       </ul>
 
       <h2>3. Automatic Tax Computation</h2>
-      <p>Avoid manual calculation errors by using our free <a href="/en/tools/gst-calculator">GST & Tax Calculator</a> or creating invoices with our automated <a href="/en/templates/invoices/gst-invoice-format">tax-compliant invoice templates</a>.</p>
+      <p>Avoid manual calculation errors by using our free <a href="/en/tools/gst-calculator">GST & Tax Calculator</a> or creating invoices with our automated <a href="/en/templates/invoices/invoice-gst">tax-compliant invoice templates</a>.</p>
     `,
   },
 

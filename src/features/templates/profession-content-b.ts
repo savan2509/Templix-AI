@@ -66,7 +66,7 @@ export const professionContentB: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Electrician Invoice Template",
     subtitle:
-      "A free electrician invoice template built for parts-and-labour billing, diagnostic fees, permit and inspection lines, and certification notes. Customizable, no sign-up, exports to PDF or Word.",
+      "A free electrician invoice template built for parts-and-labour billing, diagnostic fees, permit and inspection lines, and certification notes. Preview online, then export to PDF or Word.",
     sections: [
       {
         heading: "Itemising labour, materials and the diagnostic call",
@@ -108,7 +108,7 @@ export const professionContentB: Record<string, any> = {
       {
         question: "Is this electrician invoice template free to use?",
         answer:
-          "Yes — free, no sign-up and no watermark. Set your hourly and flat rates, diagnostic fee, permit lines and certification wording, then export to PDF or Word. Save it as your standard invoice and reuse it for every callout.",
+          "Yes — preview free online with no watermarks, then sign in or open your browser workspace to customize rates, diagnostic fees, permit lines and export to PDF or Word.",
       },
     ],
   },
@@ -118,7 +118,7 @@ export const professionContentB: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free HVAC Invoice Template",
     subtitle:
-      "A free HVAC invoice template for parts-and-labour jobs, diagnostic and refrigerant charges, maintenance-agreement billing and warranty lines. Customizable, no sign-up, exports to PDF or Word.",
+      "A free HVAC invoice template for parts-and-labour jobs, diagnostic and refrigerant charges, maintenance-agreement billing and warranty lines. Preview online, then export to PDF or Word.",
     sections: [
       {
         heading: "Diagnostic fees, labour and equipment lines",
@@ -160,7 +160,7 @@ export const professionContentB: Record<string, any> = {
       {
         question: "Is this HVAC invoice template free?",
         answer:
-          "Yes, free with no sign-up and no watermark. Customise your diagnostic fee, labour and equipment rates, refrigerant and permit lines, maintenance-plan pricing and warranty terms, then export to PDF or Word. Save it as your standard and reuse it for every service call and install.",
+          "Yes — preview free with no watermarks, then sign in to customise your diagnostic fee, labour and equipment rates, refrigerant and permit lines, maintenance-plan pricing and export to PDF or Word.",
       },
     ],
   },
@@ -170,7 +170,7 @@ export const professionContentB: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Auto Repair Invoice Template",
     subtitle:
-      "A free auto repair invoice template with parts-and-labour lines, flat-rate labour hours, diagnostic and shop fees, and warranty terms. Customizable, no sign-up, exports to PDF or Word.",
+      "A free auto repair invoice template with parts-and-labour lines, flat-rate labour hours, diagnostic and shop fees, and warranty terms. Preview online, then export to PDF or Word.",
     sections: [
       {
         heading: "Flat-rate labour, parts and the diagnostic charge",
@@ -212,7 +212,7 @@ export const professionContentB: Record<string, any> = {
       {
         question: "Is this auto repair invoice template free?",
         answer:
-          "Yes, free with no sign-up and no watermark. Add your vehicle fields, flat-rate labour, parts, shop and diagnostic fees and warranty terms, then export to PDF or Word. Save it as your standard repair order and reuse it for every job that rolls into the bay.",
+          "Yes — preview free with no watermarks, then sign in or use quick workspace to customise vehicle fields, flat-rate labour, parts, shop and diagnostic fees, and export to PDF or Word.",
       },
     ],
   },

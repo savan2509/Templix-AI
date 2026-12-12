@@ -62,7 +62,7 @@ export const CATEGORY_HUBS: CategoryHubData[] = [
     ],
     faqs: [
       { question: "Can I calculate GST and VAT automatically?", answer: "Yes! Simply enter line items and select your tax rate — subtotals and grand totals calculate instantly." },
-      { question: "Is sign-up required to create invoices?", answer: "No! Templix AI provides free invoice generation and instant PDF downloads with zero sign-up." },
+      { question: "Can I preview invoice templates before signing in?", answer: "Yes. You can browse invoice formats and inspect sample line-item layouts online before opening the workspace to customize and export PDF or Word files." },
     ],
     relatedProducts: [
       { name: "AI Invoice Generator", href: "/products/ai-invoice-generator" },
@@ -115,7 +115,7 @@ export const CATEGORY_HUBS: CategoryHubData[] = [
     ],
     faqs: [
       { question: "Are generated contracts legally binding?", answer: "Yes, provided the contract contains essential legal elements and is signed by authorized representatives." },
-      { question: "Is PDF export free for contracts?", answer: "Yes, 100% free with no sign-up or watermark." },
+      { question: "Are PDF contract exports watermark-free?", answer: "Yes. Contract templates export cleanly to PDF or Word (.docx) without watermarks when you save and download from your workspace." },
     ],
     relatedProducts: [
       { name: "Contract Generator", href: "/products/contract-generator" },
@@ -245,7 +245,7 @@ export const CATEGORY_HUBS: CategoryHubData[] = [
     ],
     faqs: [
       { question: "What HR letters are available?", answer: "Offer Letters, Experience Certificates, Appointment Letters, Relieving Letters, and Warning Letters." },
-      { question: "Is sign-up required?", answer: "No, 100% free with no sign-up or subscription needed." },
+      { question: "Can I preview HR templates before customizing?", answer: "Yes. Browse offer letters and workplace forms online, then open the editor workspace to customize and export clean PDF or Word files." },
     ],
     relatedProducts: [
       { name: "AI Letter Generator", href: "/products/ai-letter-generator" },

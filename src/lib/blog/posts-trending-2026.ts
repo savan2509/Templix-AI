@@ -118,7 +118,7 @@ export const trending2026Posts: BlogPost[] = [
       </ul>
 
       <h2>Generate Compliant Invoices Instantly</h2>
-      <p>Rather than manually formatting spreadsheet cells, utilize Templix AI's structured <a href="/en/templates/invoices/tax-invoice">tax invoice templates</a> with automated math validation to guarantee 100% compliance across every client engagement.</p>
+      <p>Rather than manually formatting spreadsheet cells, utilize Templix AI's structured <a href="/en/templates/invoices/invoice-tax-standard">tax invoice templates</a> with pre-reconciled sample math across client engagements.</p>
     `,
   },
 
@@ -684,7 +684,7 @@ export const trending2026Posts: BlogPost[] = [
         <p><em>Sincerely,<br>[Your Name]</em></p>
       </blockquote>
 
-      <p>Download our ready-to-use <a href="/en/templates/letters/two-weeks-notice-letter">two weeks notice resignation template</a> to complete your paperwork cleanly.</p>
+      <p>Download our ready-to-use <a href="/en/templates/letters/resignation-letter">two weeks notice resignation template</a> to complete your paperwork cleanly.</p>
     `,
   },
 
