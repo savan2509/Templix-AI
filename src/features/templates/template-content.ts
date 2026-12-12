@@ -807,8 +807,8 @@ export function getHubIntro(
     : "";
   return (
     `Browse free ${noun} designed to ${meta.desc}. ` +
-    `Customize any of them online, then download as PDF or Word in minutes — ` +
-    `sign in to edit and export with no watermark.${loc}`
+    `Customize any layout online, preview live changes, and export clean PDF or Word (.docx) files from your workspace — ` +
+    `with zero watermarks.${loc}`
   );
 }
 
@@ -853,7 +853,7 @@ export function getCategorySeoKit(categorySlug: string, count: number): Category
     case "proposals":
       return {
         titleTag: `Free Business Proposal Templates (${count}+) | Templix AI`,
-        metaDescription: `Explore ${count} free business proposal templates for scope, pricing and timelines. Sign in to edit your proposal and export PDF or Word.`,
+        metaDescription: `Explore ${count} free business proposal templates for scope, pricing & timelines. Customize live fields and export clean PDF or Word (.docx) files.`,
         h1: "Free Business Proposal Templates",
         onPageIntro: `Win more clients with a proposal that's easy to say yes to. Pick from ${count} templates covering scope, timeline, and pricing — built to look professional and read clearly.`,
         primaryKeyword: "business proposal template free",

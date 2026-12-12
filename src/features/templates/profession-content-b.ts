@@ -14,7 +14,7 @@ export const professionContentB: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Plumber Invoice Template (PDF & Word)",
     subtitle:
-      "A free plumber invoice template that splits parts from labour, itemises call-out and emergency fees, and previews online. Sign in to edit and export PDF or Word.",
+      "A free plumber invoice template that splits parts from labour, itemises call-out and emergency fees, and previews online for clean PDF or Word export.",
     sections: [
       {
         heading: "Splitting labour, parts and the call-out fee",

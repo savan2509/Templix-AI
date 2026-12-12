@@ -1,6 +1,8 @@
 // Shared realistic sample values used to render live document previews and the
 // matching template thumbnails, so both show identical content across modules.
 import { collectTemplateTokens, deriveFallbackValue, CONTEXT_SENSITIVE_FIELDS } from "./field-fallbacks";
+import { AI_CONSULTING_SOW_DEFAULTS } from "@/data/templates/ai-consulting-sow";
+import { HIGH_DEMAND_DEFAULTS } from "@/data/templates/high-demand-2026";
 
 export const FIELD_DEFAULTS: Record<string, string> = {
   // — Universal / Shared —
@@ -610,6 +612,8 @@ export const FIELD_DEFAULTS: Record<string, string> = {
 
 // Slug-specific overrides for shared keys to prevent collisions (e.g. unitPrice, total)
 export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
+  "ai-consulting-statement-of-work": AI_CONSULTING_SOW_DEFAULTS,
+  ...HIGH_DEMAND_DEFAULTS,
   "quotation-solar-panel-installation": {
     quoteNumber: "QT-SOLAR-2026-084",
     quoteDate: "July 12, 2026",
@@ -1836,6 +1840,7 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
 // Distinct letterhead brand (company / person) per template, so every cover and
 // preview reads as its own document instead of all showing "Acme Global Inc.".
 export const SLUG_BRAND: Record<string, string> = {
+  "ai-consulting-statement-of-work": "Northstar Automation Studio",
   "invoice-photographers": "Lumina Commercial Photography",
   "invoice-virtual-assistant": "Avery Morgan Executive Admin",
   "invoice-bookkeeper": "Precision Ledger Bookkeeping",

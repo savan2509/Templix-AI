@@ -13,9 +13,38 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
   relatedHeading?: string;
   related: { label: string; path: string }[];
 }> = {
+  "ai-consulting-statement-of-work": {
+    metaTitle: "AI Consulting SOW Template (PDF & Word)",
+    description: "Free AI consulting statement of work template with a GenAI pilot example, evaluation criteria, data rules and milestones. Edit and export PDF or Word.",
+    intro: "Use this AI consulting statement of work template to turn a GenAI pilot into a reviewable delivery plan. The worked example scopes a read-only support assistant, names the test evidence and distinguishes a successful pilot from permission to launch. Replace the sample assumptions before using it with a client.",
+    audience: ["AI consultants scoping a limited enterprise pilot", "Delivery teams agreeing evidence for project acceptance", "Client project owners reviewing scope, cost and handover"],
+    steps: [
+      "Define one workflow, its current baseline and who owns the approval decision.",
+      "List the deliverables, exclusions, approved data sources and client dependencies.",
+      "Agree an evaluation dataset, reviewer rubric and thresholds before implementation. Replace the illustrative targets with project-specific ones.",
+      "Set milestones, fees, usage limits and the process for changes or failed evaluations.",
+      "Open the editor, confirm the scope with both parties, and export PDF or Word. Review commercial and legal terms in the governing agreement before signing.",
+    ],
+    tips: [
+      "The sample fee is $3,000 + $6,000 + $3,000 = $12,000, excluding tax and provider usage. These figures illustrate the structure; they are not a quote.",
+      "190 supported answers out of 200 test questions means 95% on that test set, not 95% accuracy on every future question.",
+      "A pilot can produce useful evidence without meeting release criteria. Document who decides whether to stop, revise or launch.",
+    ],
+    faqs: [
+      { question: "What should an AI consulting statement of work include?", answer: "Define the workflow, deliverables, exclusions, evaluation evidence, data permissions, human review, milestones, fees and client responsibilities. Include change approval, handover and the decision process if the pilot misses its targets." },
+      { question: "How should an enterprise GenAI project define acceptance?", answer: "Name the test set, reviewer rubric, workload, thresholds and release owner. Separate answer quality, access-control checks and response time. Agree how failures are recorded and retested rather than requiring an undefined promise of perfect accuracy." },
+      { question: "Are the sample budget and test targets guaranteed?", answer: "No. The $12,000 fee and evaluation targets are illustrative planning values. Replace them with agreed costs and evidence-based thresholds for the actual project." },
+      { question: "Can I edit and export this SOW?", answer: "Yes. The preview contains editable fields, and the editor supports full-document editing and PDF or Word export. Use the available account or local-workspace option to open the editor." },
+    ],
+    relatedHeading: "Prepare the project scope",
+    related: [
+      { label: "how to write a statement of work", path: "/blog/how-to-write-statement-of-work" },
+      { label: "consulting proposal writing guide", path: "/blog/consulting-proposal-template-guide" },
+    ],
+  },
   "invoice-catering": {
     metaTitle: "Free Catering Invoice Template (PDF & Word)",
-    description: "Free catering invoice template with guest counts, menu prices, deposits and balance due. Preview the example; sign in to edit and export PDF or Word.",
+    description: "Free catering invoice template with guest counts, menu & bar rows, gratuity, deposit deducted & $6,834.24 balance example. Edit live & export PDF or Word.",
     intro: "Use this catering invoice template for weddings, corporate meals and private events. The completed example separates food, bar staff, rentals, gratuity and tax, then deducts the deposit already paid. Preview and customize the fields here; sign in to edit the document and export PDF or Word.",
     audience: ["Caterers billing a menu per guest or per tray", "Private chefs and event food businesses collecting a booking deposit", "Event coordinators reconciling the final headcount and balance"],
     steps: [
@@ -39,12 +68,13 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
     ],
     related: [
       { label: "event proposal template", path: "/templates/proposals/event-proposal" },
+      { label: "catering quotation template", path: "/templates/quotations/catering-quotation" },
       { label: "catering contract template", path: "/templates/contracts/catering-contract" },
     ],
   },
   "event-proposal": {
-    metaTitle: "Free Event Proposal Template & Maker (PDF & Word)",
-    description: "Create an event proposal with objectives, guest count, venue, budget and planning timeline. Preview the sample, then sign in to edit and export PDF or Word.",
+    metaTitle: "Free Event Proposal Template & Maker (PDF)",
+    description: "Create an event proposal with objectives, guest count, venue, $10,000 budget table & planning timeline. Customize live and export clean PDF or Word.",
     intro: "Build an event proposal that connects the client's objective to a practical plan and budget. This event proposal maker starts with an editable example covering the venue, guests, catering, production and timeline. Customize the preview, then sign in to edit the full proposal and export PDF or Word.",
     audience: ["Event planners pitching corporate meetings and conferences", "Agencies preparing a client event budget and scope", "Organizers seeking approval for a community event or launch"],
     steps: [
@@ -73,7 +103,7 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
   },
   "invoice-freelancer": {
     metaTitle: "Free Freelancer Invoice Template (PDF & Word)",
-    description: "Free freelancer invoice template for flat-rate projects, milestones and deliverables. Preview the $4,250.00 sample; sign in to edit and export PDF or Word.",
+    description: "Download & customize this free freelancer invoice template for PDF or Word. Worked $4,250.00 project sample, Net 30 terms & payment links included.",
     intro: "Use this freelancer invoice template to bill flat-rate projects, design deliverables and development milestones clearly. The worked sample breaks down four deliverables totaling $4,250.00 before tax ($4,590.00 with 8% sample tax) and lists your payment method and due date. Customize the preview fields here, then sign in to edit the document and export PDF or Word.",
     audience: [
       "Independent freelancers, designers and web developers billing flat-rate projects",
@@ -115,12 +145,13 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
     related: [
       { label: "freelancer invoice role guide & templates", path: "/templates/invoices/freelancer" },
       { label: "hourly rate invoice template", path: "/templates/invoices/invoice-hourly-rate" },
+      { label: "timesheet invoice template", path: "/templates/invoices/invoice-timesheet" },
       { label: "best invoice templates for freelancers guide", path: "/blog/best-invoice-templates-for-freelancers" },
     ],
   },
   "invoice-plumbing": {
-    metaTitle: "Free Plumbing Invoice Template (Parts & Labor)",
-    description: "Free plumbing invoice template with itemized parts, labor and service-call fees. Preview the completed example; sign in to edit and export PDF or Word.",
+    metaTitle: "Free Plumbing Invoice Template | For Plumbers",
+    description: "Free plumbing invoice template for plumbers with parts, hourly labor, call-out fees & worked $1,323 example. Edit live online and export clean PDF or Word.",
     intro: "Use this plumbing invoice template for residential service calls, pipe repairs, hydro-jetting and commercial plumbing jobs. The worked example separates inspection, clearing, parts ($285.00) and repair labor (4 hours at $135/hr = $540.00) into a $1,225.00 subtotal ($1,323.00 with 8% sample tax) plus warranty terms. Preview the example here; sign in to edit and export PDF or Word.",
     audience: [
       "Plumbers and drain technicians invoicing residential or commercial repairs",
@@ -160,14 +191,16 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
     ],
     relatedHeading: "Related plumbing invoicing resources",
     related: [
+      { label: "plumbing work order template (pre-job sign-off)", path: "/templates/invoices/plumbing-work-order" },
       { label: "plumber invoice templates & trade guide", path: "/templates/invoices/plumber" },
+      { label: "plumbing quotation template", path: "/templates/quotations/plumbing-quotation" },
       { label: "contractor invoice template", path: "/templates/invoices/invoice-contractor" },
       { label: "contractor invoicing guide & worked plumbing example", path: "/blog/invoice-generator-for-contractors" },
     ],
   },
   "invoice-timesheet": {
-    metaTitle: "Free Timesheet Invoice Template for Hourly Work (PDF & Word)",
-    description: "Free timesheet invoice template with a 40-hour worked example, hourly rates and billing period. Preview online; sign in to edit and export PDF or Word.",
+    metaTitle: "Free Timesheet Invoice Template (40h Sample)",
+    description: "Free timesheet invoice template for hourly work with a worked 40-hour ($1,800) sample, billing period & rates. Edit online and export PDF or Word.",
     intro: "Use this timesheet invoice template to turn logged weekly or biweekly hours into a clear client bill. The worked example tracks 40 hours across two work blocks (24 hours + 16 hours) at $45.00/hour for a $1,800.00 subtotal ($1,944.00 with 8% sample tax). Customize the billing period and rate in the preview, then sign in to edit and export PDF or Word.",
     audience: [
       "Contractors, virtual assistants and consultants billing by logged hours",
@@ -210,6 +243,368 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "hourly rate invoice template", path: "/templates/invoices/invoice-hourly-rate" },
       { label: "virtual assistant invoicing guide", path: "/blog/invoice-template-for-virtual-assistants" },
       { label: "types of invoices guide", path: "/blog/types-of-invoices" },
+    ],
+  },
+  "plumbing-work-order": {
+    metaTitle: "Free Plumbing Work Order Template (PDF)",
+    description: "Free plumbing work order template for job dispatch, parts allocation, hourly labor estimates, warranty terms & customer sign-off. Export PDF or Word.",
+    intro: "Use this plumbing work order template to assign field technicians, list replacement valves and diagnostic tests, and capture homeowner or property manager approval before work begins. The sample totals $600.00 subtotal ($648.00 with 8% tax) across parts, diagnostics, and 2.5 hours of licensed labor.",
+    audience: [
+      "Master plumbers and drain technicians dispatching residential or commercial service calls",
+      "Plumbing contractors documenting approved parts and hourly labor before repairs start",
+      "Property maintenance teams recording license numbers, job addresses, and workmanship warranties",
+    ],
+    steps: [
+      "Assign the work order number, scheduled service date, lead technician, and plumbing license ID.",
+      "Summarize the reported leak or pipe issue and confirm the exact property address.",
+      "Review parts kits, diagnostic fees, hourly labor estimates, and applicable tax prior to repair.",
+      "Capture the customer's signature before installing non-returnable fixtures or shutting off water.",
+      "Export PDF for the customer packet or convert completed charges directly using our plumbing invoice template.",
+    ],
+    tips: [
+      "Always capture customer sign-off before opening walls or replacing main shut-off valves.",
+      "Match line-item descriptions between your plumbing work order and final plumbing invoice so landlords approve quickly.",
+      "Include pressure test targets and workmanship warranty coverage clearly near the signature line.",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a plumbing work order and a plumbing invoice?",
+        answer: "A plumbing work order authorizes the scope, technician assignment, and estimated parts/labor before or during service; a plumbing invoice is issued after completion to request payment.",
+      },
+      {
+        question: "What should a plumbing work order include?",
+        answer: "Include work order number, plumber license number, customer and job-site address, technician name, issue diagnosis, parts and labor breakdown, tax total, warranty statement, and customer authorization signature.",
+      },
+    ],
+    relatedHeading: "Continue your plumbing paperwork",
+    related: [
+      { label: "plumbing invoice template", path: "/templates/invoices/invoice-plumbing" },
+      { label: "plumber invoicing & trade guide", path: "/templates/invoices/plumber" },
+      { label: "plumbing quotation template", path: "/templates/quotations/plumbing-quotation" },
+    ],
+  },
+  "hvac-work-order": {
+    metaTitle: "Free HVAC Work Order Template (PDF & Word)",
+    description: "Free HVAC work order template for repair dispatch, condenser model tracking, refrigerant checks, parts & EPA tech labor. Edit & export PDF or Word.",
+    intro: "Standardize HVAC service dispatch and preventive maintenance calls with this structured work order template. Tracks equipment serial numbers, EPA technician details, coil cleaning, capacitor kits, and customer sign-off totaling $864.00 with 8% tax.",
+    audience: [
+      "Heating and cooling contractors scheduling seasonal tune-ups and emergency AC repairs",
+      "EPA-certified HVAC technicians logging equipment model and serial numbers on site",
+      "Commercial facility teams approving compressor, coil, and electrical component replacements",
+    ],
+    steps: [
+      "Record work order #, scheduled date, equipment make/model/serial, and lead technician.",
+      "Enter inspection diagnostics, refrigerant checks, and required OEM replacement components.",
+      "Verify parts subtotal, technician labor rate, tax calculation, and total authorization amount.",
+      "Obtain customer authorization signature and export a print-ready PDF or editable Word file.",
+    ],
+    tips: [
+      "Recording model and serial numbers on the work order saves parts-counter delays if warranty claims arise.",
+      "Convert approved HVAC work orders straight into your final HVAC invoice once pressure tests pass.",
+    ],
+    faqs: [
+      {
+        question: "Why track HVAC unit serial numbers on a work order?",
+        answer: "Model and serial numbers confirm OEM warranty status, pinpoint compatible capacitors or coils, and build an accurate service history for commercial accounts.",
+      },
+      {
+        question: "Can I use this for both residential and commercial HVAC calls?",
+        answer: "Yes. Replace the unit serial, EPA license fields, and labor hours to fit rooftop commercial units or residential split systems.",
+      },
+    ],
+    relatedHeading: "Related HVAC billing & quote tools",
+    related: [
+      { label: "HVAC invoice template", path: "/templates/invoices/invoice-hvac-service" },
+      { label: "HVAC trade invoicing guide", path: "/templates/invoices/hvac" },
+      { label: "HVAC quotation template", path: "/templates/quotations/hvac-quotation" },
+    ],
+  },
+  "maintenance-work-order": {
+    metaTitle: "Free Maintenance Work Order Template (PDF)",
+    description: "Free maintenance & repair work order template with priority level, technician assignment, material costs, labor hours & completion sign-off.",
+    intro: "Track facility repairs, property maintenance tickets, and preventive servicing cleanly with this work order format. Separates priority levels, hardware costs, and technician labor ($550.00 subtotal / $594.00 total) with completion sign-off.",
+    audience: [
+      "Property managers and building engineers assigning internal or external repair crews",
+      "Handyman businesses and maintenance contractors documenting multi-unit repairs",
+      "Corporate facilities teams logging completion sign-off for audit trails",
+    ],
+    steps: [
+      "Assign work order #, priority level, target close date, and responsible technician.",
+      "Describe the requested facility repair and confirm suite or unit access details.",
+      "List materials, hardware, and labor hours cleanly, then verify subtotal and tax.",
+      "Have the building contact sign off on completion before archiving PDF or Word records.",
+    ],
+    tips: [
+      "Pair high-priority urgent repairs with target completion timestamps to meet SLA obligations.",
+      "Keep materials itemized separately from hourly technician labor for transparent property owner billing.",
+    ],
+    faqs: [
+      {
+        question: "What belongs on a property maintenance work order?",
+        answer: "Include ticket/work order number, priority level, property/unit location, assigned technician, issue description, parts and labor breakdown, and completion signature.",
+      },
+      {
+        question: "Can I turn this work order into a handyman invoice?",
+        answer: "Yes — copy the completed materials and labor hours directly into our handyman or contractor invoice template for billing.",
+      },
+    ],
+    relatedHeading: "Related maintenance templates",
+    related: [
+      { label: "handyman invoice template", path: "/templates/invoices/invoice-handyman" },
+      { label: "contractor invoice template", path: "/templates/invoices/invoice-contractor" },
+      { label: "plumbing work order template", path: "/templates/invoices/plumbing-work-order" },
+    ],
+  },
+  "packing-slip-template": {
+    metaTitle: "Free Packing Slip Template (No Prices, PDF)",
+    description: "Free price-free packing slip template with SKUs, qty ordered vs shipped, backorder status, parcel count, weight & tracking. Edit & export PDF or Word.",
+    intro: "Generate clean, price-free packing slips for e-commerce orders, wholesale fulfillment, and warehouse shipments. Lists SKUs, ordered quantities, shipped quantities, backorder status, carrier tracking, and total package weight without exposing pricing to recipients.",
+    audience: [
+      "E-commerce brands and Shopify/WooCommerce stores shipping customer parcels",
+      "Wholesale distributors separating gift or third-party fulfillment boxes from priced invoices",
+      "Warehouse managers verifying multi-carton picks and partial backorders",
+    ],
+    steps: [
+      "Enter the order number, ship date, carrier name, and parcel tracking ID.",
+      "Verify Ship From warehouse info and recipient Ship To receiving dock details.",
+      "List SKU, item description, ordered count, shipped count, and fulfillment status (without pricing).",
+      "Confirm total box count and gross parcel weight, then print or export PDF inside the carton.",
+    ],
+    tips: [
+      "Flag partial shipments or backordered SKUs explicitly so buyers know remaining units are already queued.",
+      "Never place wholesale unit pricing on a drop-shipped packing slip unless required for customs clearance.",
+    ],
+    faqs: [
+      {
+        question: "Why doesn't a packing slip show prices?",
+        answer: "Packing slips accompany physical packages so receivers and warehouse clerks can verify item SKUs and quantities — keeping pricing private from gift recipients, drop-ship customers, or receiving dock staff.",
+      },
+      {
+        question: "What is the difference between a packing slip and an invoice?",
+        answer: "A packing slip lists physical items shipped inside the box without prices; a commercial or sales invoice states monetary charges and requests payment.",
+      },
+    ],
+    relatedHeading: "Related fulfillment & billing documents",
+    related: [
+      { label: "commercial shipping invoice template", path: "/templates/invoices/invoice-commercial-shipping" },
+      { label: "delivery challan template", path: "/templates/invoices/delivery-challan" },
+      { label: "purchase order template", path: "/templates/invoices/invoice-purchase-order" },
+    ],
+  },
+  "cash-payment-receipt": {
+    metaTitle: "Free Payment & Cash Receipt Template (PDF)",
+    description: "Free official cash & payment receipt template confirming amount received, method, invoice reference, $0 balance & signature. Export PDF or Word.",
+    intro: "Issue clean proof-of-payment receipts for cash transactions, client deposits, service settlements, and walk-in sales. Shows receipt number, payer/payee details, transaction reference, amount paid ($750.00), remaining balance, and authorized receiver signature.",
+    audience: [
+      "Contractors, tradespeople, and retail sellers accepting cash or direct deposits",
+      "Freelancers confirming paid milestone settlements or retainer deposits",
+      "Landlords and property managers issuing official paid transaction records",
+    ],
+    steps: [
+      "Enter a sequential receipt number, payment date, and matching invoice or job reference.",
+      "Fill payee business details, payer details, payment method (Cash, ACH, Check, UPI, Card), and purpose.",
+      "Record the exact amount received and show whether remaining balance is $0.00 (Paid in Full).",
+      "Sign digitally or print cleanly to PDF/Word for the customer's financial records.",
+    ],
+    tips: [
+      "Always reference the original invoice number so bookkeeping teams can reconcile cash receipts cleanly.",
+      "State 'Paid in Full' or list the remaining unpaid deposit balance explicitly so no follow-up confusion arises.",
+    ],
+    faqs: [
+      {
+        question: "When do I issue a payment receipt instead of an invoice?",
+        answer: "An invoice requests payment before money changes hands; a payment or cash receipt proves money was already received and documents how much remains due.",
+      },
+      {
+        question: "Can I export this cash receipt to PDF or Word?",
+        answer: "Yes. Customize receipt details live, open the workspace editor, and download clean vector PDF or editable DOCX files with zero watermarks.",
+      },
+    ],
+    relatedHeading: "Related receipt & billing guides",
+    related: [
+      { label: "standard sales receipt template", path: "/templates/invoices/invoice-receipt" },
+      { label: "rent receipt template", path: "/templates/invoices/rent-receipt" },
+      { label: "invoice vs receipt difference guide", path: "/blog/invoice-vs-receipt" },
+    ],
+  },
+  "bill-of-sale-template": {
+    metaTitle: "Free Bill of Sale Template (PDF & Word)",
+    description: "Free printable bill of sale template for equipment, furniture & personal property transfers. Includes serial #, purchase price & buyer/seller signatures.",
+    intro: "Create a clear written bill of sale to document the legal transfer of tools, machinery, electronics, furniture, or personal property. Records buyer/seller addresses, item serial numbers, agreed purchase price, payment method, as-is warranty language, and dual signatures.",
+    audience: [
+      "Business owners selling used equipment, machinery, trailers, or commercial fixtures",
+      "Private individuals buying or selling high-value electronics, instruments, or furniture",
+      "Contractors documenting asset transfers free of undisclosed liens",
+    ],
+    steps: [
+      "Enter full legal names and addresses for both Seller and Buyer alongside the sale date.",
+      "Identify the item cleanly using brand, model, color, condition, and serial number.",
+      "State total purchase price paid, payment method, and any AS-IS warranty disclaimer.",
+      "Select governing state/province, have both parties sign and date, and retain a signed PDF.",
+    ],
+    tips: [
+      "Check government photo IDs against the legal names entered before exchanging certified funds or keys.",
+      "Always write out the full serial or model identifier so title transfer cannot be disputed later.",
+    ],
+    faqs: [
+      {
+        question: "What does an 'As-Is, Where-Is' clause mean on a bill of sale?",
+        answer: "It means the buyer has inspected the item and accepts it in its current physical condition without implied future repair warranties from the seller.",
+      },
+      {
+        question: "Do I need a different template for a car or truck?",
+        answer: "Yes — motor vehicles generally require a VIN, odometer mileage disclosure, and lien-free title confirmation, available in our Vehicle Bill of Sale template.",
+      },
+    ],
+    relatedHeading: "Related sale & asset transfer documents",
+    related: [
+      { label: "motor vehicle bill of sale template", path: "/templates/contracts/vehicle-bill-of-sale" },
+      { label: "sales contract template", path: "/templates/contracts/sales-contract" },
+      { label: "cash & payment receipt template", path: "/templates/invoices/cash-payment-receipt" },
+    ],
+  },
+  "vehicle-bill-of-sale": {
+    metaTitle: "Free Vehicle Bill of Sale Template (PDF)",
+    description: "Free auto & motor vehicle bill of sale template with VIN, odometer reading, year/make/model, lien-free title guarantee & DMV-ready signatures.",
+    intro: "Prepare a complete motor vehicle bill of sale for private car, truck, motorcycle, or trailer transfers. Includes dedicated fields for Vehicle Identification Number (VIN), odometer disclosure, lien-free title warranty, purchase price, and buyer/seller signatures.",
+    audience: [
+      "Private auto sellers and buyers completing DMV registration and title transfers",
+      "Commercial fleet operators selling used service vans, pickups, or work trucks",
+      "Parties recording exact odometer mileage and AS-IS sale condition at closing",
+    ],
+    steps: [
+      "Enter legal names and street addresses for both Seller and Buyer matching driver's licenses.",
+      "Verify Year, Make, Model, 17-character VIN, and exact current odometer mileage reading.",
+      "Confirm total purchase price paid and note that the title is free of liens or loan payoffs.",
+      "Have Seller and Buyer sign in ink or certified e-sign, and retain a clean PDF copy for DMV filing.",
+    ],
+    tips: [
+      "Always verify the 17-character VIN on the dashboard plate matches the paper title character for character.",
+      "Pair a signed vehicle bill of sale with a Cash Payment Receipt when closing private auto sales.",
+    ],
+    faqs: [
+      {
+        question: "Why is odometer disclosure required on a vehicle bill of sale?",
+        answer: "Federal and state DMV laws require accurate mileage reporting at ownership transfer to prevent odometer fraud and calculate title valuation.",
+      },
+      {
+        question: "Does a private car sale need both a title transfer and a bill of sale?",
+        answer: "In most jurisdictions, yes — the signed certificate of title transfers legal ownership while the bill of sale serves as your official receipt, tax value proof, and liability cutoff.",
+      },
+    ],
+    relatedHeading: "Related vehicle & payment templates",
+    related: [
+      { label: "general bill of sale template", path: "/templates/contracts/bill-of-sale-template" },
+      { label: "vehicle sale agreement template", path: "/templates/contracts/vehicle-sale-agreement" },
+      { label: "cash payment receipt template", path: "/templates/invoices/cash-payment-receipt" },
+    ],
+  },
+  "promissory-note-template": {
+    metaTitle: "Free Promissory Note Template (Loan IOU, PDF)",
+    description: "Free promissory note IOU template defining principal loan sum, interest rate APR, monthly repayment schedule, late fee terms & signatures.",
+    intro: "Document personal or small-business loans in writing with a formal promissory note template. Sets clear principal amount ($15,000), annual interest rate (6.5%), monthly installment schedule, maturity date, default remedies, and borrower/lender execution blocks.",
+    audience: [
+      "Founders and small businesses documenting short-term working capital or equipment loans",
+      "Private lenders, investors, and family members putting loan repayment terms in writing",
+      "Borrowers confirming clear installment dates and zero prepayment penalty terms",
+    ],
+    steps: [
+      "List full legal names and addresses of Lender (payee) and Borrower (maker).",
+      "Enter principal loan amount, annual interest rate (APR), and execution date.",
+      "Specify exact monthly installment amounts or lump-sum payoff date alongside late fee grace terms.",
+      "Select governing state law, review usury limits with counsel if needed, and execute signed PDFs.",
+    ],
+    tips: [
+      "Always attach an amortization schedule showing principal vs interest if installments run longer than 12 months.",
+      "Check state usury caps on interest rates before finalizing APR terms on private loans.",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a promissory note and a loan agreement?",
+        answer: "A promissory note is a streamlined, borrower-signed promise to repay a stated debt on set terms, whereas a full loan agreement adds extensive lender covenants, collateral schedules, and multi-party representations.",
+      },
+      {
+        question: "Is a signed promissory note legally enforceable?",
+        answer: "Yes, a clearly drafted promissory note stating principal, repayment schedule, signatures, and lawful consideration is generally enforceable under commercial contract law.",
+      },
+    ],
+    relatedHeading: "Related loan & commercial agreements",
+    related: [
+      { label: "formal loan agreement template", path: "/templates/contracts/loan-agreement" },
+      { label: "bill of sale template", path: "/templates/contracts/bill-of-sale-template" },
+      { label: "business contracts guide", path: "/blog/complete-guide-to-business-contracts-freelancers-agencies" },
+    ],
+  },
+  "construction-change-order": {
+    metaTitle: "Free Construction Change Order Template (PDF)",
+    description: "Free construction change order template documenting scope additions, original vs revised contract total, schedule impact days & owner approval.",
+    intro: "Protect contractor margins and keep homeowner/client expectations aligned whenever project plans change mid-build. Shows Change Order #, scope changes, net price delta (+$2,200.00), revised contract sum ($44,200.00), added calendar days, and written approval lines.",
+    audience: [
+      "General contractors and remodelers pricing mid-project owner upgrades or unforeseen site repairs",
+      "Plumbing, electrical, and HVAC subcontractors getting written price sign-off on extra work",
+      "Property owners approving schedule shifts and revised contract sums cleanly",
+    ],
+    steps: [
+      "Reference Change Order #, issue date, project name, site address, and original contract sum.",
+      "Describe the requested material upgrade or structural alteration clearly alongside exclusions.",
+      "Show exact price adjustment (+ or -) and compute the new revised total contract sum.",
+      "State added completion days and obtain written owner sign-off before ordering extra materials.",
+    ],
+    tips: [
+      "Never install upgraded fixtures or run extra wiring on verbal hallway approval — get a signed change order first.",
+      "Roll approved change order amounts cleanly onto your next progress draw or contractor invoice.",
+    ],
+    faqs: [
+      {
+        question: "Does a construction change order replace the original contract?",
+        answer: "No — a change order formally amends only the specific scope, contract price, and completion date described, leaving all other terms of the original construction contract unchanged.",
+      },
+      {
+        question: "Should a change order include impact on the project schedule?",
+        answer: "Yes. Even small material changes can shift inspection and finish dates, so always note exact added business days or '0 days impact'.",
+      },
+    ],
+    relatedHeading: "Related construction & contracting documents",
+    related: [
+      { label: "construction proposal template", path: "/templates/proposals/construction-proposal" },
+      { label: "subcontractor scope of work template", path: "/templates/proposals/subcontractor-scope-of-work" },
+      { label: "contractor invoice template", path: "/templates/invoices/invoice-contractor" },
+    ],
+  },
+  "subcontractor-scope-of-work": {
+    metaTitle: "Free Subcontractor Scope of Work (SOW) Template",
+    description: "Free subcontractor SOW template defining trade deliverables, explicit exclusions, inspection milestones, fixed sum, retainage & site sign-off.",
+    intro: "Prevent costly trade overlap and scope creep on commercial or residential job sites. This subcontractor statement of work (SOW) captures trade division, site address, exact deliverables, explicit exclusions, inspection milestones, subcontract price, and 10% retainage release rules.",
+    audience: [
+      "General contractors onboarding plumbing, electrical, framing, or HVAC trade subcontractors",
+      "Specialty trade contractors defining rough-in vs trim boundaries clearly before mobilization",
+      "Project managers preventing extra-work disputes between overlapping site trades",
+    ],
+    steps: [
+      "Name General Contractor, Subcontractor, SOW reference ID, job site address, and CSI trade division.",
+      "List exact installation deliverables and code inspections included under the fixed trade bid.",
+      "Spell out explicit exclusions (e.g., trenching, concrete core drilling, utility tap fees) clearly.",
+      "Confirm rough-in and trim dates, fixed subcontract sum, retainage percentage, and sign-off.",
+    ],
+    tips: [
+      "Listing who supplies permits, scaffolding, dumpsters, and concrete patching prevents mid-project finger-pointing.",
+      "Pair every signed Subcontractor SOW with an executed Subcontractor Agreement and W-9 on file.",
+    ],
+    faqs: [
+      {
+        question: "Why use a dedicated subcontractor scope of work separately from a general contract?",
+        answer: "A dedicated trade SOW spells out technical specifications, code inspections, and exclusions per trade division so multiple subcontractors can sign the same master agreement cleanly.",
+      },
+      {
+        question: "What payment and retainage details should be included?",
+        answer: "Include fixed subcontract price, Net billing schedule, and retainage percentage (commonly 5%–10%) plus exact inspection conditions required for final retainage release.",
+      },
+    ],
+    relatedHeading: "Related subcontractor templates",
+    related: [
+      { label: "subcontractor agreement template", path: "/templates/contracts/subcontractor-agreement" },
+      { label: "construction change order template", path: "/templates/proposals/construction-change-order" },
+      { label: "construction subcontractor invoice", path: "/templates/invoices/invoice-subcontractor-construction" },
     ],
   },
 };

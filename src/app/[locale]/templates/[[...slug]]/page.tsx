@@ -190,12 +190,12 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
 
     const seoOverride = SEARCH_TEMPLATE_CONTENT[template.slug];
     const cleanSummary = (template.description || "").replace(/\.+$/, "").trim();
-    const formatSuffix = " Sign in to edit and export free to PDF or Word.";
+    const formatSuffix = " Edit live online & export watermark-free PDF or Word.";
     const uniqueDescription =
       seoOverride?.description ??
       (cleanSummary && cleanSummary.length + 1 + formatSuffix.length <= 160
         ? `${cleanSummary}.${formatSuffix}`
-        : `Preview this free ${baseName.toLowerCase()} template. Sign in to customize the document and export PDF or Word with no watermark.`);
+        : `Customize this free ${baseName.toLowerCase()} template with live preview fields & sample values. Export clean PDF or Word (.docx) with zero watermarks.`);
 
     return SEOEngine.generateMetadata({
       title: `${baseName} Template | Customize & Download`,
@@ -275,7 +275,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
     canonical,
     description: categorySeoKit?.metaDescription
       ?? professionMeta?.subtitle
-      ?? `Browse free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Sign in to customize a layout and export PDF or Word with no watermark.`,
+      ?? `Browse free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Customize sample fields online and export watermark-free PDF or Word files.`,
     slug: slugPath,
     locale,
     categoryName: category || undefined,

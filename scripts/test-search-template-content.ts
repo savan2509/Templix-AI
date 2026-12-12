@@ -56,17 +56,46 @@ for (const [slug, copy] of Object.entries(SEARCH_TEMPLATE_CONTENT)) {
 }
 
 const event = getTemplateValues(find("event-proposal"));
+const aiSow = find("ai-consulting-statement-of-work");
+for (const resolve of [getTemplateValues, getTemplateDefaults]) {
+  const values = resolve(aiSow);
+  for (const token of collectTemplateTokens(aiSow)) {
+    assert.ok(values[token]?.trim(), `AI SOW: unresolved ${token}`);
+  }
+  const document = JSON.stringify(TemplateEngine.renderTemplate(aiSow.content.editorState, values));
+  assert.ok(!document.includes("{{"), "AI SOW has no unresolved placeholders");
+  assert.ok(document.includes("$12,000") && document.includes("190"), "Worked budget and evaluation example render");
+}
+assert.ok(STATIC_BLOG_POSTS.find((post) => post.slug === "how-to-write-statement-of-work")?.content.includes(`/templates/proposals/${aiSow.slug}`), "SOW guide links to the new template");
 for (const field of ["eventObjective", "successMeasures", "eventSchedule", "budgetNotes", "clientResponsibilities"]) {
   assert.ok(event[field].length > 40, `Event proposal needs useful ${field}`);
 }
 
-// Verify new market-gap templates reconcile cleanly and render distinct copy.
-for (const slug of ["invoice-blank", "invoice-self-employed", "invoice-simple", "invoice-handyman", "invoice-independent-contractor"]) {
+// Verify market-gap & high-demand templates reconcile cleanly and render distinct copy.
+for (const slug of [
+  "invoice-blank",
+  "invoice-self-employed",
+  "invoice-simple",
+  "invoice-handyman",
+  "invoice-independent-contractor",
+  "plumbing-work-order",
+  "hvac-work-order",
+  "maintenance-work-order",
+  "packing-slip-template",
+  "cash-payment-receipt",
+  "bill-of-sale-template",
+  "vehicle-bill-of-sale",
+  "promissory-note-template",
+  "construction-change-order",
+  "subcontractor-scope-of-work",
+]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
   for (const token of collectTemplateTokens(tpl)) {
     assert.ok(vals[token]?.trim(), `${slug}: unresolved ${token}`);
   }
+  const renderedTpl = JSON.stringify(TemplateEngine.renderTemplate(tpl.content.editorState, vals));
+  assert.ok(!renderedTpl.includes("{{"), `${slug}: rendered body contains raw token`);
   const copy = getTemplateCopy(tpl);
   assert.ok(copy.whoFor[0] !== getTemplateCopy(find("invoice-small-business")).whoFor[0], `${slug}: expected distinct copy`);
 }

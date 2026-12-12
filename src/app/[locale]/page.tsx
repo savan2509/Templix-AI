@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   
   // Kept strictly under 155 characters to avoid SERP truncation while keeping account requirements accurate.
   const descriptions = {
-    en: "Create free invoices, resumes, contracts and proposals in minutes. Preview online, then sign in to customize with AI and export PDF or Word.",
+    en: "Create free invoices, resumes, contracts & proposals in minutes. Edit live templates with AI and export watermark-free PDF or Word (.docx).",
     es: "Crea facturas, currículums y contratos gratis en minutos. Personaliza con IA y exporta a PDF o Word — 100% gratis y sin registro.",
     de: "Kostenlose Rechnungen, Lebensläufe und Verträge in Minuten erstellen. Mit KI anpassen und als PDF oder Word exportieren — ohne Registrierung.",
     fr: "Créez factures, CV et contrats gratuits en quelques minutes. Personnalisez avec l'IA et exportez en PDF ou Word — sans inscription.",
@@ -374,6 +374,54 @@ export default async function HomePage({ params }: PageProps) {
                   </div>
                 </div>
               ))}
+            </div>
+
+            {/* High-Intent Search Console & Newly Added Document Workflows */}
+            <div className="mt-10 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 shadow-xs space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-base font-bold text-zinc-900 dark:text-white">
+                    High-Demand Business &amp; Field-Service Templates
+                  </h3>
+                  <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                    Direct shortcuts to our highest-demand invoicing, work order, fulfillment, and contract layouts.
+                  </p>
+                </div>
+                <Link
+                  href={`/${locale}/sitemap`}
+                  className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline shrink-0"
+                >
+                  Browse Full Template Directory →
+                </Link>
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 text-xs">
+                {[
+                  { label: "Plumbing Invoice Template", href: `/${locale}/templates/invoices/invoice-plumbing` },
+                  { label: "Plumbing Work Order", href: `/${locale}/templates/invoices/plumbing-work-order` },
+                  { label: "Freelancer Invoice Template", href: `/${locale}/templates/invoices/invoice-freelancer` },
+                  { label: "Catering Invoice Template", href: `/${locale}/templates/invoices/invoice-catering` },
+                  { label: "Event Proposal Maker", href: `/${locale}/templates/proposals/event-proposal` },
+                  { label: "Timesheet Invoice (40h)", href: `/${locale}/templates/invoices/invoice-timesheet` },
+                  { label: "HVAC Work Order Template", href: `/${locale}/templates/invoices/hvac-work-order` },
+                  { label: "Maintenance Work Order", href: `/${locale}/templates/invoices/maintenance-work-order` },
+                  { label: "Packing Slip (No Prices)", href: `/${locale}/templates/invoices/packing-slip-template` },
+                  { label: "Cash & Payment Receipt", href: `/${locale}/templates/invoices/cash-payment-receipt` },
+                  { label: "Bill of Sale Template", href: `/${locale}/templates/contracts/bill-of-sale-template` },
+                  { label: "Vehicle Bill of Sale", href: `/${locale}/templates/contracts/vehicle-bill-of-sale` },
+                  { label: "Promissory Note Template", href: `/${locale}/templates/contracts/promissory-note-template` },
+                  { label: "Construction Change Order", href: `/${locale}/templates/proposals/construction-change-order` },
+                  { label: "Subcontractor Scope (SOW)", href: `/${locale}/templates/proposals/subcontractor-scope-of-work` },
+                  { label: "AI Consulting SOW", href: `/${locale}/templates/proposals/ai-consulting-statement-of-work` },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="rounded-lg border border-zinc-200/80 dark:border-zinc-800 px-3 py-2 font-medium text-zinc-700 dark:text-zinc-300 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors truncate"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         </section>

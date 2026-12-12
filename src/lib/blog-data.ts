@@ -1396,13 +1396,14 @@ Requirements:
     metaTitle: "How to Write a Statement of Work (SOW) Guide",
     description:
       "A statement of work prevents scope creep and disputes. Learn the essential SOW sections, how it differs from a proposal, and get a reusable structure and template.",
-    metaDescription: "Write a statement of work that prevents scope creep: deliverables, acceptance criteria, dependencies, milestones and change control, with a free template.",
+    metaDescription: "Write a statement of work with clear deliverables, acceptance criteria and milestones. Includes an enterprise GenAI example and free AI consulting SOW template.",
     canonicalUrl: "https://templix-ai.whitesparksoft.com/en/blog/how-to-write-statement-of-work",
     keywords: ["statement of work", "sow", "scope of work", "project management", "deliverables"],
     category: "Proposals",
     tags: ["statement of work", "sow", "proposal", "project", "scope"],
     readTime: 8,
     publishedAt: "2026-06-10",
+    updatedAt: "2026-12-12",
     image: "/blog/blog-how-to-write-statement-of-work.jpg",
     content: `
 <h2>What Is a Statement of Work?</h2>
@@ -1433,6 +1434,21 @@ Requirements:
 
 <h2>Build Yours From a Template</h2>
 <p>Start your SOW alongside a matching <a href="/%LOCALE%/templates/proposals" class="text-blue-600 dark:text-blue-400 hover:underline font-semibold">proposal template gallery</a>, then read our <a href="/%LOCALE%/blog/project-proposal-template-guide" class="text-blue-600 dark:text-blue-400 hover:underline font-semibold">project proposal guide</a> to package the whole pitch professionally.</p>
+
+<h2>What Should an AI Consulting SOW Include for an Enterprise GenAI Project?</h2>
+<p>Start with a bounded pilot and a named approval owner. Specify what the assistant may read, what it may do, what must go to human review, and what evidence is needed before release. Our <a href="/%LOCALE%/templates/proposals/ai-consulting-statement-of-work">AI consulting statement of work template</a> provides a complete, editable support-assistant example.</p>
+<table>
+  <thead><tr><th>Decision</th><th>Worked example to adapt</th></tr></thead>
+  <tbody>
+    <tr><td>Scope</td><td>One knowledge repository and 10 internal pilot users; no automatic customer replies or refunds.</td></tr>
+    <tr><td>Evaluation</td><td>200 approved answerable questions, a written source-support rubric, and a separate set of 40 refusal/access-control cases.</td></tr>
+    <tr><td>Acceptance</td><td>Illustrative target: 190 of 200 answers supported by their sources. Any confirmed access-control failure blocks release. Agree these thresholds before testing.</td></tr>
+    <tr><td>Budget</td><td>$3,000 discovery + $6,000 prototype + $3,000 evaluation/handover. Provider usage is separate, with a sample $300 cap.</td></tr>
+    <tr><td>Exit</td><td>A failed pilot leads to a documented stop or scope revision, not automatic production deployment.</td></tr>
+  </tbody>
+</table>
+<p>These numbers are illustrative, not market prices or promised performance. Specify the model configuration, data retention, test workload, review window and handover artifacts in the actual project. Confirm ownership and other legal terms in the parties' services agreement.</p>
+<p>For technical risk planning, the <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener noreferrer">NIST Generative AI Profile</a> discusses evaluation and risks including data privacy and information security. It is a voluntary reference, not certification of this template or a substitute for project-specific review.</p>
     `,
   },
 

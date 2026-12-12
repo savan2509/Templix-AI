@@ -293,6 +293,24 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
       </>
       )}
 
+      {/* Prominent fast-start workspace option when arriving from editor/template or when OAuth is off */}
+      {(!googleEnabled || Boolean(next)) && (
+        <div className="mb-5 rounded-xl border border-emerald-200 dark:border-emerald-900/50 bg-emerald-50/70 dark:bg-emerald-950/30 p-3.5 space-y-2 text-center">
+          <button
+            id="btn-instant-workspace"
+            type="button"
+            disabled={loading}
+            onClick={() => activateLocalSession("workspace@templix.local", "Guest Creator", false)}
+            className="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition-colors disabled:opacity-50"
+          >
+            Continue with Instant Local Workspace (No Email Wait)
+          </button>
+          <p className="text-[11px] text-emerald-800/80 dark:text-emerald-300/80">
+            Saves edits in this browser for immediate PDF &amp; Word export — or sign in with email below.
+          </p>
+        </div>
+      )}
+
       {/* Tab switcher */}
       <div className="flex rounded-2xl bg-zinc-100 dark:bg-zinc-800/60 p-1 mb-6 gap-1">
         {(["signin", "signup"] as Tab[]).map((t) => (
@@ -328,8 +346,6 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
         <form
           onSubmit={handleSignIn}
           name="user-signin"
-          action="/api/auth/signin"
-          method="POST"
           aria-label="Sign In to Templix AI"
           data-webmcp-tool="userSignIn"
           data-webmcp-description="Authenticate existing user account"
@@ -380,6 +396,7 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
                 />
                 <button
                   type="button"
+                  aria-label={showPassword ? "Hide password" : "Show password"}
                   onClick={() => setShowPassword((v) => !v)}
                   className="absolute right-3.5 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200 transition"
                 >
@@ -403,8 +420,6 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
         <form
           onSubmit={handleSignUp}
           name="user-signup"
-          action="/api/auth/signup"
-          method="POST"
           aria-label="Create Templix AI Account"
           data-webmcp-tool="userSignUp"
           data-webmcp-description="Create new user account for Templix AI editor"
@@ -466,6 +481,7 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
                 />
                 <button
                   type="button"
+                  aria-label={showPassword ? "Hide password" : "Show password"}
                   onClick={() => setShowPassword((v) => !v)}
                   className="absolute right-3.5 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200 transition"
                 >
@@ -511,21 +527,23 @@ export default function AuthForm({ locale, googleEnabled = false, next, initialT
         </form>
       )}
 
-      {/* Fast browser-workspace option so visitors can customize & export right away */}
-      <div className="mt-5 pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-2 text-center">
-        <button
-          id="btn-instant-workspace"
-          type="button"
-          disabled={loading}
-          onClick={() => activateLocalSession("workspace@templix.local", "Guest Creator", false)}
-          className="w-full py-2.5 px-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-zinc-50 hover:bg-zinc-100 dark:bg-zinc-800/60 dark:hover:bg-zinc-800 text-xs font-semibold text-zinc-700 dark:text-zinc-200 transition-colors disabled:opacity-50"
-        >
-          Continue with Instant Local Workspace (No Email Wait)
-        </button>
-        <p className="text-[11px] text-zinc-400 dark:text-zinc-500">
-          Saves edits in this browser for immediate PDF & Word export.
-        </p>
-      </div>
+      {/* Keep fallback footer option only when already offered via Google-enabled standard login */}
+      {googleEnabled && !next && (
+        <div className="mt-5 pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-2 text-center">
+          <button
+            id="btn-instant-workspace"
+            type="button"
+            disabled={loading}
+            onClick={() => activateLocalSession("workspace@templix.local", "Guest Creator", false)}
+            className="w-full py-2.5 px-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-zinc-50 hover:bg-zinc-100 dark:bg-zinc-800/60 dark:hover:bg-zinc-800 text-xs font-semibold text-zinc-700 dark:text-zinc-200 transition-colors disabled:opacity-50"
+          >
+            Continue with Instant Local Workspace (No Email Wait)
+          </button>
+          <p className="text-[11px] text-zinc-400 dark:text-zinc-500">
+            Saves edits in this browser for immediate PDF & Word export.
+          </p>
+        </div>
+      )}
     </div>
   );
 }

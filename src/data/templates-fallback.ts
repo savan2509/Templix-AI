@@ -2,6 +2,7 @@
 // rich, distinct document content (tables, sections, lists). Consumers keep using
 // the single `allFallbackTemplates` export, so no call sites change.
 import { invoicesTemplates } from "./templates/invoices";
+import { aiConsultingSowTemplates } from "./templates/ai-consulting-sow";
 import { resumesTemplates } from "./templates/resumes";
 import { contractsTemplates } from "./templates/contracts";
 import { proposalsTemplates } from "./templates/proposals";
@@ -50,8 +51,10 @@ import { reportsExtra3Templates } from "./templates/reports-extra3";
 import { businessPlansExtra3Templates } from "./templates/business-plans-extra3";
 import { expansionTemplates } from "./templates/expansion-templates";
 import { trending2026Templates } from "./templates/trending-2026-templates";
+import { highDemand2026Templates } from "./templates/high-demand-2026";
 
 const rawFallbackTemplates: any[] = [
+  ...aiConsultingSowTemplates,
   ...invoicesTemplates,
   ...invoicesExtraTemplates,
   ...resumesTemplates,
@@ -92,6 +95,7 @@ const rawFallbackTemplates: any[] = [
   ...businessPlansExtra3Templates,
   ...expansionTemplates,
   ...trending2026Templates,
+  ...highDemand2026Templates,
 ];
 
 const seenTemplates = new Set<string>();

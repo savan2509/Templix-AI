@@ -35,7 +35,16 @@ async function run() {
   assert.equal(sanitizePdfText("Total ₹1,500 ✓ → “Paid”"), 'Total Rs. 1,500 [ok] -> "Paid"');
 
   // 3. Real template rendering + PDF + DOCX generation
-  for (const slug of ["invoice-plumbing", "invoice-catering", "event-proposal"]) {
+  for (const slug of [
+    "invoice-plumbing",
+    "invoice-catering",
+    "event-proposal",
+    "ai-consulting-statement-of-work",
+    "plumbing-work-order",
+    "packing-slip-template",
+    "bill-of-sale-template",
+    "promissory-note-template",
+  ]) {
     const tpl = allFallbackTemplates.find((t) => t.slug === slug);
     assert.ok(tpl, `Template ${slug} exists`);
     const values = getTemplateValues(tpl);

@@ -8,7 +8,7 @@ export const professionContentD: Record<string, any> = {
     category: "invoices",
     metaTitle: "Free Freelancer Invoice Templates (PDF & Word)",
     subtitle:
-      "Free, customizable freelancer invoice templates for independent contractors and solo creators. Bill flat-rate projects, hourly work, or retainers — preview free and sign in to export PDF or Word.",
+      "Free, customizable freelancer invoice templates for independent contractors and solo creators. Bill flat-rate projects, hourly work, or retainers in PDF or Word.",
     sections: [
       {
         heading: "Itemizing billable hours, project milestones, and expenses",
