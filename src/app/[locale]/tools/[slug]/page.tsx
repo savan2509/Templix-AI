@@ -113,10 +113,10 @@ export default async function ToolPage({ params }: PageProps) {
   const faqs = buildToolFaqs(tool, !!aiTool, t.howToBody);
   const faqSchema = buildFaqSchema(faqs);
 
-  // Tool pages linked to zero articles, leaving 80 pages with no path into the
-  // blog. Pull topically-matching guides (tool.category maps to a blog category).
-  const guides = SEOEngine.generateInternalLinks(tool.category, tool.slug, locale)
-    .relatedBlogs.slice(0, 4);
+  // Link tools cleanly to both topically-matching guides and customizable templates.
+  const internalLinks = SEOEngine.generateInternalLinks(tool.category, tool.slug, locale);
+  const guides = internalLinks.relatedBlogs.slice(0, 4);
+  const recommendedTemplates = internalLinks.relatedTemplates.slice(0, 4);
 
   return (
     <InfoPageShell
@@ -188,6 +188,20 @@ export default async function ToolPage({ params }: PageProps) {
               <li key={g.href}>
                 <Link href={g.href} className="text-blue-600 dark:text-blue-400 hover:underline font-semibold">
                   {g.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {recommendedTemplates.length > 0 && (
+        <Section heading="Matching Templates">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            {recommendedTemplates.map((tpl) => (
+              <li key={tpl.href}>
+                <Link href={tpl.href} className="text-blue-600 dark:text-blue-400 hover:underline font-semibold">
+                  {tpl.title}
                 </Link>
               </li>
             ))}

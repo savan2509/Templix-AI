@@ -23,6 +23,7 @@ import { expansionBlogPosts } from "./blog/posts-expansion";
 import { readyToWrite20Posts } from "./blog/posts-ready-to-write-20";
 import { trending2026Posts } from "./blog/posts-trending-2026";
 import { batch2New20Posts } from "./blog/posts-batch2-new20";
+import { searchClusterPosts } from "./blog/posts-search-clusters";
 
 export interface BlogPost {
   id: string;
@@ -3368,6 +3369,8 @@ Milestone: 40,000 USD MRR and 85% 6-month retention by Q4 2027.</code></pre>
   ...trending2026Posts,
   // 20 High-Intent Trending Blog Posts (Batch 2)
   ...batch2New20Posts,
+  // Search Console Cluster & High-Demand Workflow Guides
+  ...searchClusterPosts,
 ];
 
 // Automatically filter out future-dated blog posts so unreleased articles don't surface prematurely

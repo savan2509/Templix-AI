@@ -73,10 +73,11 @@ export default async function CompareDetailPage({ params }: PageProps) {
     publisher: { "@type": "Organization", name: siteConfig.name, logo: { "@type": "ImageObject", url: `${siteConfig.url}/icon.png` } },
   };
 
-  // Other related comparisons
+  // Other related comparisons & matching free templates
   const otherComparisons = comparisonPosts
     .filter((p) => p.slug !== slug)
     .slice(0, 6);
+  const recommendedTemplates = SEOEngine.generateInternalLinks(post.category, slug, locale).relatedTemplates.slice(0, 4);
 
   return (
     <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col font-sans transition-colors duration-200">
@@ -175,6 +176,27 @@ export default async function CompareDetailPage({ params }: PageProps) {
           <div className="pt-4 border-t border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
             <SocialShare title={post.title} url={pageUrl} />
           </div>
+
+          {/* Matching Templates Grid */}
+          {recommendedTemplates.length > 0 && (
+            <section className="pt-6 space-y-4">
+              <h2 className="text-xl font-bold text-zinc-900 dark:text-white">
+                Try Matching Free Templates
+              </h2>
+              <div className="grid sm:grid-cols-2 gap-3">
+                {recommendedTemplates.map((tpl) => (
+                  <Link
+                    key={tpl.href}
+                    href={tpl.href}
+                    className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-4 hover:border-blue-500 transition-all flex items-center justify-between text-xs font-semibold text-zinc-800 dark:text-zinc-200 hover:text-blue-600 dark:hover:text-blue-400"
+                  >
+                    <span className="truncate pr-2">{tpl.title}</span>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Related Comparisons Grid */}
           <section className="pt-8 space-y-6">

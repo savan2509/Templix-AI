@@ -353,22 +353,54 @@ export class SEOEngine {
     // Build the related-templates list from the full fallback dataset (181+
     // templates) instead of a hardcoded 30-item list. This way every template
     // automatically gets internal links as the library grows — no edits here.
+    const CATEGORY_ALIAS: Record<string, string> = {
+      invoices: "invoices",
+      invoice: "invoices",
+      quotations: "quotations",
+      quotation: "quotations",
+      resumes: "resumes",
+      resume: "resumes",
+      contracts: "contracts",
+      contract: "contracts",
+      proposals: "proposals",
+      proposal: "proposals",
+      letters: "letters",
+      letter: "letters",
+      reports: "reports",
+      "business-plans": "business-plans",
+      ai: "proposals",
+      "ai tools": "proposals",
+      pdf: "contracts",
+      guides: "invoices",
+    };
+    const resolvedCategory = CATEGORY_ALIAS[categorySlug.toLowerCase()] || categorySlug;
+
     const categoryTemplates = allFallbackTemplates.filter(
-      (t) => t.categorySlug === categorySlug && t.slug !== currentSlug
+      (t) => t.categorySlug === resolvedCategory && t.slug !== currentSlug
     );
     const otherTemplates = allFallbackTemplates.filter(
-      (t) => t.categorySlug !== categorySlug && t.slug !== currentSlug
+      (t) => t.categorySlug !== resolvedCategory && t.slug !== currentSlug
     );
 
-    // Rotate within same-category templates so every template in the category
-    // receives internal links from sibling pages (not just the first 8).
-    const catOffset = slugOffset(currentSlug, categoryTemplates.length);
-    const rotatedCategoryTemplates = categoryTemplates.length
-      ? categoryTemplates.slice(catOffset).concat(categoryTemplates.slice(0, catOffset))
+    const priorityByCategory: Record<string, string[]> = {
+      invoices: ["invoice-plumbing", "plumbing-work-order", "invoice-freelancer", "invoice-catering", "invoice-timesheet", "packing-slip-template", "cash-payment-receipt"],
+      proposals: ["event-proposal", "construction-change-order", "subcontractor-scope-of-work", "ai-consulting-statement-of-work"],
+      contracts: ["bill-of-sale-template", "vehicle-bill-of-sale", "promissory-note-template", "catering-contract", "subcontractor-agreement"],
+    };
+    const prioritySet = new Set(priorityByCategory[resolvedCategory] || []);
+    const priorityTemplates = categoryTemplates.filter((t) => prioritySet.has(t.slug));
+    const regularCategoryTemplates = categoryTemplates.filter((t) => !prioritySet.has(t.slug));
+
+    // Rotate within regular category templates so every template in the category
+    // receives internal links while keeping core search-priority pages surfaced.
+    const catOffset = slugOffset(currentSlug, regularCategoryTemplates.length);
+    const rotatedCategoryTemplates = regularCategoryTemplates.length
+      ? regularCategoryTemplates.slice(catOffset).concat(regularCategoryTemplates.slice(0, catOffset))
       : [];
 
-    // Prioritize same-category templates, then cross-category to fill 8 slots.
+    // Prioritize same-category templates (core + rotated), then cross-category to fill 8 slots.
     const sortedTemplates = [
+      ...priorityTemplates,
       ...rotatedCategoryTemplates,
       ...otherTemplates,
     ].slice(0, 8);
@@ -545,7 +577,7 @@ export class SEOEngine {
         letterTemplatesReplaced = true;
       }
       if (!editorReplaced && text.toLowerCase().includes("document editor")) {
-        text = text.replace(/document editor/i, `<a href="/${locale}/editor" class="text-blue-600 dark:text-blue-400 hover:underline font-semibold">document editor</a>`);
+        text = text.replace(/document editor/i, `<a href="/${locale}/templates" class="text-blue-600 dark:text-blue-400 hover:underline font-semibold">document editor</a>`);
         editorReplaced = true;
       }
 

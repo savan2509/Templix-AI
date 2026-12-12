@@ -30,11 +30,13 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     metaDescription: "Free printable & editable construction invoices, contractor agreements, and project bid templates in PDF & Word. Instant download with Templix AI.",
     featuredCategories: ["invoices", "contracts", "proposals"],
     recommendedTemplates: [
-      { title: "Contractor Invoice Template", slug: "invoice-contractor", category: "invoices" },
-      { title: "Independent Contractor Agreement", slug: "independent-contractor-agreement", category: "contracts" },
-      { title: "Project Proposal Template", slug: "project-proposal", category: "proposals" },
-      { title: "HVAC Service Invoice", slug: "invoice-hvac-service", category: "invoices" },
       { title: "Plumbing Service Invoice", slug: "invoice-plumbing", category: "invoices" },
+      { title: "Plumbing Work Order Template", slug: "plumbing-work-order", category: "invoices" },
+      { title: "Contractor Invoice Template", slug: "invoice-contractor", category: "invoices" },
+      { title: "Construction Change Order", slug: "construction-change-order", category: "proposals" },
+      { title: "Subcontractor Scope of Work (SOW)", slug: "subcontractor-scope-of-work", category: "proposals" },
+      { title: "Independent Contractor Agreement", slug: "independent-contractor-agreement", category: "contracts" },
+      { title: "HVAC Service Invoice", slug: "invoice-hvac-service", category: "invoices" },
     ],
     faqs: [
       {
@@ -63,7 +65,8 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     recommendedTemplates: [
       { title: "Rental Agreement Template", slug: "rental-agreement", category: "contracts" },
       { title: "Rental Invoice Template", slug: "invoice-rental", category: "invoices" },
-      { title: "Sales Contract Agreement", slug: "sales-contract", category: "contracts" },
+      { title: "Cash & Payment Receipt Template", slug: "cash-payment-receipt", category: "invoices" },
+      { title: "Bill of Sale Template", slug: "bill-of-sale-template", category: "contracts" },
       { title: "Business Proposal", slug: "business-proposal", category: "proposals" },
     ],
     faqs: [
@@ -88,10 +91,10 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     featuredCategories: ["invoices", "contracts", "proposals", "resumes"],
     recommendedTemplates: [
       { title: "Freelancer Invoice Template", slug: "invoice-freelancer", category: "invoices" },
+      { title: "Timesheet Invoice Template", slug: "invoice-timesheet", category: "invoices" },
       { title: "Freelance Agreement Contract", slug: "freelance-agreement", category: "contracts" },
+      { title: "Cash & Payment Receipt Template", slug: "cash-payment-receipt", category: "invoices" },
       { title: "Web Design Proposal", slug: "web-design-proposal", category: "proposals" },
-      { title: "Graphic Designer Invoice", slug: "invoice-graphic-designer", category: "invoices" },
-      { title: "Software Engineer Resume", slug: "resume-software-engineer", category: "resumes" },
     ],
     faqs: [
       {
