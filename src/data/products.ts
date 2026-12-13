@@ -116,7 +116,7 @@ export const PRODUCTS_DATA: ProductData[] = [
   {
     slug: "ai-cover-letter-generator",
     title: "AI Cover Letter Generator",
-    metaTitle: "AI Cover Letter Generator | Free Job Application Writer | Templix AI",
+    metaTitle: "AI Cover Letter Generator | Job Application",
     description: "Write targeted job cover letters in seconds with Templix AI's free AI cover letter generator. PDF and Word downloads.",
     metaDescription: "Generate persuasive, tailored job cover letters online with Templix AI's AI cover letter generator. Align with job requirements and export PDF.",
     primaryKeyword: "AI cover letter generator",
@@ -159,7 +159,7 @@ export const PRODUCTS_DATA: ProductData[] = [
   {
     slug: "ai-invoice-generator",
     title: "AI Invoice Generator",
-    metaTitle: "AI Invoice Generator | Free Online Billing & GST Invoicing | Templix AI",
+    metaTitle: "AI Invoice Generator | Free GST Billing Maker",
     description: "Generate professional business and GST invoices online with Templix AI's free AI invoice generator. Automatic math and instant PDF export.",
     metaDescription: "Free AI invoice generator online. Issue itemized GST/VAT invoices with auto-calculated tax, custom logo branding, and instant PDF downloads.",
     primaryKeyword: "AI invoice generator",
@@ -187,7 +187,7 @@ export const PRODUCTS_DATA: ProductData[] = [
     ],
     faqs: [
       { question: "Is the invoice generator free?", answer: "Yes — preview invoice calculations free and export watermark-free PDFs from your free workspace." },
-      { question: "Is my financial data stored on your servers?", answer: "No, invoice generation runs client-side in browser memory for privacy." },
+      { question: "Is my financial data stored on your servers?", answer: "No subscription is needed — invoice generation previews locally in your browser, and signed-in drafts are saved only in your private workspace where you can delete them anytime." },
     ],
     relatedTemplates: [
       { name: "Freelancer Invoice Template", href: "/templates/invoices/invoice-freelancer", category: "invoices" },
@@ -387,7 +387,7 @@ REMAINING_SLUGS.forEach((slug) => {
     icon: "Sparkles",
     introText: `${formattedName} by Templix AI provides browser-native, automated text and document processing with instant export capabilities.`,
     features: [
-      { title: "Browser-Local Privacy", desc: "All data processing runs directly in your web browser." },
+      { title: "Browser-Local Privacy", desc: "Document rendering runs cleanly in your browser; workspace saves remain private to your account." },
       { title: "Instant PDF / Text Export", desc: "Download high-quality output files with zero watermark." },
     ],
     howItWorks: [

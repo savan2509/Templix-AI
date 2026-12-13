@@ -401,11 +401,40 @@ function getSpecificGuidanceNote(slug: string, question: string): string {
   return `Apply these category standards consistently when handling "${question.replace(/\?$/, "")}" so your document communicates clearly on first review.`;
 }
 
-function clampTitle(rawTitle: string): string {
-  if (rawTitle.length <= 58) return rawTitle;
-  const noSuffix = rawTitle.replace(/\s*[–-]\s*Complete Guide.*$/i, "").trim();
-  if (noSuffix.length <= 58) return noSuffix;
-  return noSuffix.slice(0, 55).trimEnd() + "...";
+function clampTitle(cleanQuestion: string): string {
+  // Root layout appends " | Templix AI" (13 chars); <= 52 keeps rendered SERP title <= 65 chars.
+  const candidates = [
+    `${cleanQuestion} | Guide`,
+    cleanQuestion,
+    cleanQuestion
+      .replace(/^What's the difference between /i, "Difference: ")
+      .replace(/^What is /i, "")
+      .replace(/^How do I /i, "How to "),
+  ];
+  const fit = candidates.find((c) => c.length <= 52);
+  if (fit) return fit;
+  const sliced = candidates[candidates.length - 1]
+    .slice(0, 52)
+    .replace(/\s+[^\s]*$/, "")
+    .trim();
+  return sliced || candidates[candidates.length - 1].slice(0, 52);
+}
+
+function buildFaqMetaDescription(question: string, focusLabel: string): string {
+  const label = focusLabel.toLowerCase();
+  const candidates = [
+    `Clear answer to "${question}" covering ${label}, practical checklists, common mistakes, and free Templix AI templates.`,
+    `Clear answer to "${question}" covering ${label}, key checklists, and free Templix AI templates.`,
+    `Guide to "${question}" covering ${label} and free Templix AI templates.`,
+    `${question} Learn ${label} best practices with free Templix AI templates.`,
+  ];
+  const fit = candidates.find((c) => c.length <= 156);
+  if (fit) return fit;
+  const sliced = candidates[candidates.length - 1]
+    .slice(0, 155)
+    .replace(/\s+[^\s]*$/, "")
+    .trim();
+  return sliced.endsWith(".") ? sliced : `${sliced}.`;
 }
 
 function buildFaqHtml(qItem: (typeof RAW_QUESTIONS)[number]): string {
@@ -454,15 +483,22 @@ function buildSummary(qItem: (typeof RAW_QUESTIONS)[number]): string {
 
 console.log("Generating enriched 150 individual FAQ dataset...");
 
-const allIndividualFaqs: IndividualFAQ[] = RAW_QUESTIONS.map((qItem) => {
+const allIndividualFaqs: IndividualFAQ[] = RAW_QUESTIONS.map((qItem, idx) => {
   const sameCategorySlugs = RAW_QUESTIONS.filter(
     (other) => other.cat === qItem.cat && other.slug !== qItem.slug
   ).map((other) => other.slug);
 
-  const relatedFaqSlugs = sameCategorySlugs.slice(0, 6);
+  const offset = sameCategorySlugs.length > 0 ? idx % sameCategorySlugs.length : 0;
+  const relatedFaqSlugs = [
+    ...sameCategorySlugs.slice(offset),
+    ...sameCategorySlugs.slice(0, offset),
+  ].slice(0, 6);
   const cleanQuestion = qItem.q.replace(/\?$/, "");
-  const metaTitle = clampTitle(`${cleanQuestion} | Guide`);
-  const metaDescription = `Practical guide to "${qItem.q}" covering ${CATEGORY_KNOWLEDGE[qItem.cat].focusLabel.toLowerCase()}, key checklists, common mistakes, and free Templix AI templates.`.slice(0, 158);
+  const metaTitle = clampTitle(cleanQuestion);
+  const metaDescription = buildFaqMetaDescription(
+    qItem.q,
+    CATEGORY_KNOWLEDGE[qItem.cat].focusLabel
+  );
 
   return {
     slug: qItem.slug,

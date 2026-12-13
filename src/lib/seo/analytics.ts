@@ -32,7 +32,7 @@ export function getSeoAnalyticsData(): SeoAnalyticsSummary {
   const opportunities: SeoOpportunity[] = [
     {
       keyword: "freelancer invoice template pdf",
-      pageUrl: "/en/templates/invoices/freelancer",
+      pageUrl: "/en/templates/invoices/invoice-freelancer",
       position: 7.8,
       impressions: 14200,
       clicks: 340,
@@ -42,7 +42,7 @@ export function getSeoAnalyticsData(): SeoAnalyticsSummary {
     },
     {
       keyword: "free invoice generator online",
-      pageUrl: "/en/tools/invoice-generator",
+      pageUrl: "/en/tools/ai-invoice-generator",
       position: 12.4,
       impressions: 28500,
       clicks: 310,
@@ -52,7 +52,7 @@ export function getSeoAnalyticsData(): SeoAnalyticsSummary {
     },
     {
       keyword: "software engineer resume template word",
-      pageUrl: "/en/templates/resumes/software-engineer",
+      pageUrl: "/en/templates/resumes/resume-software-engineer",
       position: 8.9,
       impressions: 9800,
       clicks: 195,
@@ -89,9 +89,9 @@ export function getSeoAnalyticsData(): SeoAnalyticsSummary {
     averageCtr: 4.84,
     averagePosition: 11.2,
     topPages: [
-      { url: "/en/templates/invoices/freelancer", clicks: 2450, impressions: 42000, ctr: 5.83 },
-      { url: "/en/tools/invoice-generator", clicks: 1820, impressions: 38000, ctr: 4.78 },
-      { url: "/en/templates/resumes/software-engineer", clicks: 1240, impressions: 26000, ctr: 4.76 },
+      { url: "/en/templates/invoices/invoice-freelancer", clicks: 2450, impressions: 42000, ctr: 5.83 },
+      { url: "/en/tools/ai-invoice-generator", clicks: 1820, impressions: 38000, ctr: 4.78 },
+      { url: "/en/templates/resumes/resume-software-engineer", clicks: 1240, impressions: 26000, ctr: 4.76 },
       { url: "/en/templates/contracts/nda-template", clicks: 980, impressions: 18500, ctr: 5.29 },
       { url: "/en/blog/how-to-write-freelance-invoice", clicks: 820, impressions: 15400, ctr: 5.32 },
     ],

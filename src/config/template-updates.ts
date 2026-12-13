@@ -57,4 +57,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "landscaping-work-order": "2026-12-13",
   "auto-repair-work-order": "2026-12-13",
   "lease-termination-notice": "2026-12-13",
+  "llc-operating-agreement": "2026-12-13",
+  "service-level-agreement": "2026-12-13",
+  "home-remodeling-contract": "2026-12-13",
+  "statement-of-work-template": "2026-12-13",
+  "contractor-estimate-template": "2026-12-13",
+  "progress-billing-invoice": "2026-12-13",
+  "time-and-materials-invoice": "2026-12-13",
+  "salary-increment-letter": "2026-12-13",
 };

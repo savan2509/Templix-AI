@@ -11,7 +11,14 @@ import { getCategoryFaqs } from "../src/data/faq-category";
 import { generateProductSchema } from "../src/data/schemas/product";
 import { SEOEngine } from "../src/services/seo";
 import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
-import { ALL_USE_CASE_SLUGS } from "../src/lib/use-case-data";
+import { ALL_USE_CASE_SLUGS, getUseCaseBySlug } from "../src/lib/use-case-data";
+import { INDUSTRIES_DATA } from "../src/data/industries";
+import { SERVICES_DATA } from "../src/data/services";
+import { PRODUCTS_DATA } from "../src/data/products";
+import { CATEGORY_HUBS } from "../src/data/categories";
+import { ALL_TOOLS } from "../src/data/tools";
+import { FAQ_TOPIC_SLUGS, getFaqTopic } from "../src/data/faq-topics";
+import { MASTER_LANDING_PAGES } from "../src/lib/landing-page-data";
 
 const find = (slug: string) => {
   const template = allFallbackTemplates.find((item) => item.slug === slug);
@@ -177,8 +184,41 @@ for (const insightSlug of [
   "resume-federal",
   "website-audit-report",
   "salon-business-plan",
+  "llc-operating-agreement",
+  "service-level-agreement",
+  "home-remodeling-contract",
+  "statement-of-work-template",
+  "contractor-estimate-template",
+  "progress-billing-invoice",
+  "time-and-materials-invoice",
+  "salary-increment-letter",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
+}
+
+// Guard against SERP title overflow (>65 rendered chars with " | Templix AI") on secondary hubs
+assert.ok(INDUSTRIES_DATA.length >= 12, `Expected >= 12 industry verticals, got ${INDUSTRIES_DATA.length}`);
+for (const [label, rows] of [
+  ["industries", INDUSTRIES_DATA.map((i) => ({ slug: i.slug, title: i.metaTitle }))],
+  ["services", SERVICES_DATA.map((s) => ({ slug: s.slug, title: s.metaTitle }))],
+  ["products", PRODUCTS_DATA.map((p) => ({ slug: p.slug, title: p.metaTitle }))],
+  ["categories", CATEGORY_HUBS.map((c) => ({ slug: c.slug, title: c.metaTitle }))],
+  ["tools", ALL_TOOLS.map((t) => ({ slug: t.slug, title: t.metaTitle || t.title }))],
+  ["faqs", FAQ_TOPIC_SLUGS.map((s) => ({ slug: s, title: getFaqTopic(s)!.metaTitle }))],
+  ["landing", Object.values(MASTER_LANDING_PAGES).map((l) => ({ slug: l.slug, title: l.metaTitle }))],
+  ["use-cases", ALL_USE_CASE_SLUGS.map((s) => ({ slug: s, title: getUseCaseBySlug(s)!.metaTitle }))],
+] as const) {
+  for (const row of rows) {
+    const cleanTitle = row.title.replace(/\s*\|\s*Templix AI$/i, "").trim();
+    assert.ok(
+      cleanTitle.length <= 52,
+      `${label}/${row.slug}: clean metaTitle exceeds 52 chars (${cleanTitle.length}): "${cleanTitle}"`
+    );
+  }
+}
+for (const ucSlug of ALL_USE_CASE_SLUGS) {
+  const uc = getUseCaseBySlug(ucSlug)!;
+  assert.ok(!/\b(Mba|It|Hr|Gst)\b/.test(uc.metaTitle), `use-cases/${ucSlug}: improper acronym casing in "${uc.metaTitle}"`);
 }
 
 // Guard against new templates landing without bespoke expert TemplateInsight coverage

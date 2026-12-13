@@ -4333,6 +4333,54 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/llc-operating-agreement</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/service-level-agreement</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/home-remodeling-contract</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/contracts/statement-of-work-template</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/quotations/contractor-estimate-template</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/progress-billing-invoice</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/invoices/time-and-materials-invoice</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/templates/letters/salary-increment-letter</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://templix-ai.whitesparksoft.com/en/industries/construction</loc>
     <lastmod>2026-08-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -4364,6 +4412,42 @@
   </url>
   <url>
     <loc>https://templix-ai.whitesparksoft.com/en/industries/healthcare</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/home-services-trades</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/hospitality-events</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/ecommerce-retail</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/legal-accounting</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/marketing-creative-agencies</loc>
+    <lastmod>2026-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://templix-ai.whitesparksoft.com/en/industries/education-coaching</loc>
     <lastmod>2026-08-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

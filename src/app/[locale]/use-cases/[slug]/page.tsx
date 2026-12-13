@@ -9,7 +9,9 @@ import { siteConfig } from "@/config/site";
 import { buildCanonical } from "@/lib/canonical";
 import { getUseCaseBySlug, build14SectionHtml, ALL_USE_CASE_SLUGS, type UseCaseData } from "@/lib/use-case-data";
 import { allFallbackTemplates } from "@/data/templates-fallback";
-import { ArrowLeft, Clock, Sparkles, CheckCircle2, Home, ArrowRight, Layers } from "lucide-react";
+import { getRelatedGuides, getRelatedTools } from "@/lib/seo/internal-linking";
+import { normalizeLocaleHref } from "@/lib/seo/href";
+import { ArrowLeft, Clock, Sparkles, CheckCircle2, Home, ArrowRight, Layers, BookOpen, Wrench } from "lucide-react";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -134,7 +136,38 @@ export default async function UseCasePage({
     ...categoryPool,
   ]
     .filter((t, i, arr) => arr.findIndex((x) => x.slug === t.slug) === i)
-    .slice(0, 4);
+    .slice(0, 6);
+
+  // Rotate sibling use cases sharing this category so all 95 spoke pages cross-link cleanly
+  const sameCategoryUseCases = ALL_USE_CASE_SLUGS
+    .filter((s) => s !== slug)
+    .map((s) => getUseCaseBySlug(s))
+    .filter((u): u is UseCaseData => Boolean(u && u.category === useCase.category));
+  let ucHash = 0;
+  for (let i = 0; i < slug.length; i++) ucHash = (ucHash * 31 + slug.charCodeAt(i)) >>> 0;
+  const ucOffset = sameCategoryUseCases.length > 0 ? ucHash % sameCategoryUseCases.length : 0;
+  const siblingUseCases = [
+    ...sameCategoryUseCases.slice(ucOffset),
+    ...sameCategoryUseCases.slice(0, ucOffset),
+  ].slice(0, 4);
+
+  const relatedGuides = getRelatedGuides(catSlug, 4);
+  const relatedTools = getRelatedTools(catSlug, 3);
+
+  const faqSchema = useCase.faqs.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: useCase.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.a,
+          },
+        })),
+      }
+    : null;
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -165,7 +198,7 @@ export default async function UseCasePage({
   return (
     <div className="min-h-screen bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 flex flex-col font-sans">
       <Navbar />
-      <Schema data={[schemaData, breadcrumbSchema]} />
+      <Schema data={[schemaData, breadcrumbSchema, faqSchema].filter(Boolean)} />
 
       <main className="flex-1 pb-16">
         {/* Header Hero */}
@@ -209,7 +242,7 @@ export default async function UseCasePage({
               </div>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-blue-500" />
-                <span>100% Free PDF Export</span>
+                <span>Free Preview &amp; Clean PDF Export</span>
               </div>
             </div>
           </div>
@@ -282,6 +315,74 @@ export default async function UseCasePage({
                   </Link>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* Related Tools, Guides & Sibling Use Cases */}
+          {(relatedGuides.length > 0 || relatedTools.length > 0 || siblingUseCases.length > 0) && (
+            <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {relatedTools.length > 0 && (
+                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 space-y-3">
+                  <h2 className="text-sm font-bold text-zinc-900 dark:text-white flex items-center gap-1.5">
+                    <Wrench className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                    Free Online Tools
+                  </h2>
+                  <ul className="space-y-2">
+                    {relatedTools.map((tl) => (
+                      <li key={tl.href}>
+                        <Link
+                          href={normalizeLocaleHref(tl.href, locale)}
+                          className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline block truncate"
+                        >
+                          &rarr; {tl.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {relatedGuides.length > 0 && (
+                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 space-y-3">
+                  <h2 className="text-sm font-bold text-zinc-900 dark:text-white flex items-center gap-1.5">
+                    <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                    Helpful Guides
+                  </h2>
+                  <ul className="space-y-2">
+                    {relatedGuides.map((g) => (
+                      <li key={g.href}>
+                        <Link
+                          href={normalizeLocaleHref(g.href, locale)}
+                          className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400 block truncate"
+                        >
+                          &rarr; {g.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {siblingUseCases.length > 0 && (
+                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 space-y-3">
+                  <h2 className="text-sm font-bold text-zinc-900 dark:text-white flex items-center gap-1.5">
+                    <Layers className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
+                    Related {useCase.category} Workflows
+                  </h2>
+                  <ul className="space-y-2">
+                    {siblingUseCases.map((sib) => (
+                      <li key={sib.slug}>
+                        <Link
+                          href={`/${locale}/use-cases/${sib.slug}`}
+                          className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400 block truncate"
+                        >
+                          &rarr; {sib.title.replace(/\s*—\s*Guide & Templates$/i, "")}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </section>
           )}
 

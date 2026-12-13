@@ -45,6 +45,7 @@ export async function generateMetadata({
   }
 
   const url = buildCanonical(locale, slug);
+  const enUrl = buildCanonical("en", slug);
 
   return {
     title: data.metaTitle,
@@ -52,6 +53,21 @@ export async function generateMetadata({
     keywords: [data.primaryKeyword, ...data.secondaryKeywords],
     alternates: {
       canonical: url,
+      languages: {
+        [locale]: url,
+        "x-default": enUrl,
+      },
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
     },
     openGraph: {
       title: data.metaTitle,
@@ -115,13 +131,14 @@ export default async function MasterLandingPage({
     })),
   };
 
-  // Schema.org BreadcrumbList JSON-LD
+  // Schema.org BreadcrumbList JSON-LD matching visible Home / Tools / {h1} trail
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/${locale}` },
-      { "@type": "ListItem", position: 2, name: data.h1, item: canonicalUrl },
+      { "@type": "ListItem", position: 2, name: "Tools", item: `${siteConfig.url}/${locale}/tools` },
+      { "@type": "ListItem", position: 3, name: data.h1, item: canonicalUrl },
     ],
   };
 

@@ -13,6 +13,12 @@ import {
   Code,
   Briefcase,
   HeartPulse,
+  Wrench,
+  Utensils,
+  ShoppingBag,
+  Scale,
+  Megaphone,
+  GraduationCap,
   ArrowRight,
   ShieldCheck,
   CheckCircle2,
@@ -43,6 +49,12 @@ const ICON_MAP: Record<string, any> = {
   Code,
   Briefcase,
   HeartPulse,
+  Wrench,
+  Utensils,
+  ShoppingBag,
+  Scale,
+  Megaphone,
+  GraduationCap,
 };
 
 export default async function IndustriesPage({ params }: IndustriesHubProps) {
@@ -56,17 +68,17 @@ export default async function IndustriesPage({ params }: IndustriesHubProps) {
   const itemListSchema = generateItemListSchema({
     name: "Industry Document Solutions",
     description: "Industry specific document templates and commercial business forms",
-    url: `/en/industries`,
+    url: `/${locale}/industries`,
     items: INDUSTRIES_DATA.map((ind, idx) => ({
       name: ind.name,
-      url: `/en/industries/${ind.slug}`,
+      url: `/${locale}/industries/${ind.slug}`,
       position: idx + 1,
     })),
   });
 
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: "/en" },
-    { name: "Industries", url: "/en/industries" },
+    { name: "Home", url: `/${locale}` },
+    { name: "Industries", url: `/${locale}/industries` },
   ]);
 
   return (

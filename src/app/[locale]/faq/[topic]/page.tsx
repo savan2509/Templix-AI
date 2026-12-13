@@ -18,6 +18,7 @@ import { ChevronDown, ArrowLeft, HelpCircle, ExternalLink } from "lucide-react";
 import { SEOEngine } from "@/services/seo";
 import { normalizeLocaleHref } from "@/lib/seo/href";
 import { allFallbackTemplates } from "@/data/templates-fallback";
+import { getRelatedGuides, getRelatedTools } from "@/lib/seo/internal-linking";
 import Schema from "@/components/seo/Schema";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -101,9 +102,26 @@ export default async function FaqTopicPage({ params }: PageProps) {
             : faqTopic.slug.includes("quotation")
               ? "quotations"
               : "letters");
-  const recommendedTemplates = allFallbackTemplates
-    .filter((t) => t.categorySlug === inferredCat)
-    .slice(0, 3);
+  const categoryPool = allFallbackTemplates.filter((t) => t.categorySlug === inferredCat);
+  const slugTerms = topic
+    .toLowerCase()
+    .split("-")
+    .filter((w) => w.length > 2 && !["faq", "faqs", "the", "and", "for", "how", "what", "difference", "between"].includes(w));
+  let faqHash = 0;
+  for (let i = 0; i < topic.length; i++) faqHash = (faqHash * 31 + topic.charCodeAt(i)) >>> 0;
+  const rotatedPool = categoryPool.length > 0
+    ? [...categoryPool.slice(faqHash % categoryPool.length), ...categoryPool.slice(0, faqHash % categoryPool.length)]
+    : [];
+  const recommendedTemplates = [...rotatedPool]
+    .sort((a, b) => {
+      const aScore = slugTerms.filter((term) => `${a.slug} ${a.title}`.toLowerCase().includes(term)).length;
+      const bScore = slugTerms.filter((term) => `${b.slug} ${b.title}`.toLowerCase().includes(term)).length;
+      return bScore - aScore;
+    })
+    .slice(0, 4);
+
+  const relatedGuides = getRelatedGuides(inferredCat, 3);
+  const relatedTools = getRelatedTools(inferredCat, 3);
 
   return (
     <>
@@ -198,7 +216,7 @@ export default async function FaqTopicPage({ params }: PageProps) {
                 ))}
               </ul>
               {recommendedTemplates.length > 0 && (
-                <div className="pt-3 border-t border-blue-100 dark:border-blue-900/40 grid sm:grid-cols-3 gap-2.5">
+                <div className="pt-3 border-t border-blue-100 dark:border-blue-900/40 grid sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
                   {recommendedTemplates.map((tpl) => (
                     <Link
                       key={tpl.slug}
@@ -213,6 +231,38 @@ export default async function FaqTopicPage({ params }: PageProps) {
                       </span>
                     </Link>
                   ))}
+                </div>
+              )}
+              {(relatedGuides.length > 0 || relatedTools.length > 0) && (
+                <div className="pt-3 border-t border-blue-100 dark:border-blue-900/40 grid sm:grid-cols-2 gap-4 text-xs">
+                  {relatedGuides.length > 0 && (
+                    <div className="space-y-1.5">
+                      <p className="font-bold text-blue-800 dark:text-blue-200">Related Writing Guides</p>
+                      <ul className="space-y-1">
+                        {relatedGuides.map((g) => (
+                          <li key={g.href}>
+                            <Link href={normalizeLocaleHref(g.href, locale)} className="text-blue-700 dark:text-blue-300 hover:underline block truncate">
+                              &rarr; {g.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {relatedTools.length > 0 && (
+                    <div className="space-y-1.5">
+                      <p className="font-bold text-blue-800 dark:text-blue-200">Related Free Tools</p>
+                      <ul className="space-y-1">
+                        {relatedTools.map((tl) => (
+                          <li key={tl.href}>
+                            <Link href={normalizeLocaleHref(tl.href, locale)} className="text-blue-700 dark:text-blue-300 hover:underline block truncate">
+                              &rarr; {tl.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                 </div>
               )}
             </section>

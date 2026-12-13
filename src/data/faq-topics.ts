@@ -404,7 +404,7 @@ const faqTopics: FAQTopic[] = [
   // ── 5 ────────────────────────────────────────────────────────────────────────
   {
     slug: "nda-faqs",
-    metaTitle: "NDA FAQ: 12 Questions About Non-Disclosure Agreements",
+    metaTitle: "NDA FAQ: 12 Questions About Confidentiality",
     metaDescription:
       "What is an NDA, when do you need one, is it enforceable, and what happens if it's breached? Plain-English answers plus a free NDA template.",
     h1: "NDA FAQ: 12 Non-Disclosure Agreement Questions Answered",
@@ -916,7 +916,7 @@ const faqTopics: FAQTopic[] = [
   // ── 12 ───────────────────────────────────────────────────────────────────────
   {
     slug: "freelance-contract-faqs",
-    metaTitle: "Freelance Contract FAQ: 12 Things Every Freelancer Asks",
+    metaTitle: "Freelance Contract FAQ: 12 Key Questions",
     metaDescription:
       "Everything freelancers need to know about contracts — what to include, when to use one, how to handle changes, and where to get a free template.",
     h1: "Freelance Contract FAQ: 12 Things Every Freelancer Asks",
@@ -1055,7 +1055,7 @@ const faqTopics: FAQTopic[] = [
 
   {
     slug: "independent-contractor-faqs",
-    metaTitle: "Independent Contractor FAQ: 10 Key Questions Answered",
+    metaTitle: "Independent Contractor FAQ: 10 Answers",
     metaDescription: "What makes someone an independent contractor, how do taxes work, and what's the difference from an employee? 10 clear answers for contractors and clients.",
     h1: "Independent Contractor FAQ: 10 Key Questions",
     intro: "Understanding contractor vs employee status is critical for both parties. Misclassification can result in significant legal and tax penalties.",

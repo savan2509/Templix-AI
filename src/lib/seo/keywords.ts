@@ -117,7 +117,7 @@ export function generatePageKeywords(options: {
   } else if (type === "tool") {
     keywords.add("free online tool");
     keywords.add("instant generator");
-    keywords.add("no sign up required");
+    keywords.add("browser-based online tool");
   } else if (type === "industry") {
     keywords.add("industry standard formats");
     keywords.add("commercial documentation");

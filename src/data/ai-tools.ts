@@ -1179,7 +1179,7 @@ export const AI_TOOLS: AiToolMeta[] = [
   {
     slug: "ai-invoice-generator",
     title: "AI Invoice Generator",
-    metaTitle: "Free AI Invoice Generator – Create Professional Invoices",
+    metaTitle: "Free AI Invoice Generator – PDF & Tax",
     short: "AI Invoice Generator",
     description: "Create GST-ready invoices in seconds with AI. Export as PDF or Word.",
     keywords: ["ai invoice generator", "free ai invoice generator", "gst invoice generator", "invoice maker ai"],
@@ -1209,7 +1209,7 @@ export const AI_TOOLS: AiToolMeta[] = [
   {
     slug: "ai-nda-generator",
     title: "AI NDA Generator",
-    metaTitle: "Free NDA Generator – Create Non-Disclosure Agreements",
+    metaTitle: "Free NDA Generator – Confidentiality Docs",
     short: "AI NDA Generator",
     description: "Create legally structured NDA templates in minutes.",
     keywords: ["nda generator", "free nda generator", "ai nda generator", "non disclosure agreement generator"],
@@ -1224,7 +1224,7 @@ export const AI_TOOLS: AiToolMeta[] = [
   {
     slug: "ai-quotation-generator",
     title: "AI Quotation Generator",
-    metaTitle: "Free Quotation Generator – Professional Business Quotes",
+    metaTitle: "Free Quotation Generator – Price Quotes",
     short: "AI Quotation Generator",
     description: "Generate accurate quotations for clients and businesses instantly.",
     keywords: ["quotation generator", "free quotation generator", "ai quotation generator", "business quote maker"],
@@ -1453,7 +1453,7 @@ export const AI_TOOLS: AiToolMeta[] = [
   {
     slug: "ai-essay-writer",
     title: "AI Essay Writer",
-    metaTitle: "AI Essay Writer – Academic & Persuasive Essay Generator",
+    metaTitle: "AI Essay Writer – Academic & Essay Drafts",
     short: "AI Essay Writer",
     description: "Draft persuasive, academic, and narrative essays with structured arguments.",
     keywords: ["ai essay writer", "ai essay generator", "write essay with ai", "academic essay writer"],
@@ -1501,7 +1501,7 @@ export const AI_TOOLS: AiToolMeta[] = [
   {
     slug: "ai-linkedin-summary-generator",
     title: "AI LinkedIn Summary Generator",
-    metaTitle: "AI LinkedIn Summary Generator – Professional Bio Creator",
+    metaTitle: "AI LinkedIn Summary Generator – Bio Writer",
     short: "LinkedIn Summary AI",
     description: "Generate high-converting About section summaries for your LinkedIn profile.",
     keywords: ["ai linkedin summary generator", "linkedin bio writer", "professional linkedin summary ai"],

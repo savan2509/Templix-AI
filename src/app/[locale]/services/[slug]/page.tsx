@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getService, SERVICES_DATA } from "@/data/services";
 import { SEOEngine } from "@/services/seo";
 import { normalizeLocaleHref } from "@/lib/seo/href";
+import { getRelatedGuides } from "@/lib/seo/internal-linking";
 import Schema from "@/components/seo/Schema";
 import { siteConfig } from "@/config/site";
 import Navbar from "@/components/Navbar";
@@ -57,6 +58,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   }
 
   const canonicalUrl = `${siteConfig.url}/${locale}/services/${service.slug}`;
+  const primaryCategory = service.relatedTemplates[0]?.category || "invoices";
+  const primaryActionHref = service.relatedTemplates[0]?.href
+    ? normalizeLocaleHref(service.relatedTemplates[0].href, locale)
+    : `/${locale}/templates/${primaryCategory}`;
+  const relatedGuides = getRelatedGuides(primaryCategory, 4);
 
   // ── JSON-LD Schemas ─────────────────────────────────────────────────────────
   const serviceSchema = {
@@ -149,18 +155,18 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
-              href={`/${locale}/templates`}
+              href={primaryActionHref}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 text-white font-bold text-base hover:bg-blue-700 transition-colors shadow-md hover:shadow-lg"
             >
               <Zap className="h-4 w-4" />
               {service.ctaText}
             </Link>
             <Link
-              href={`/${locale}/tools`}
+              href={`/${locale}/templates/${primaryCategory}`}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-900 dark:text-white font-bold text-base hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors"
             >
               <Layers className="h-4 w-4" />
-              Try Free AI Tools
+              Browse Category Templates
             </Link>
           </div>
         </section>
@@ -325,7 +331,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         </section>
 
         {/* ── 8. Related Services & Inter-Cluster Links ── */}
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-4">
           <div className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 space-y-3 shadow-sm">
             <h3 className="font-bold text-sm text-zinc-900 dark:text-white border-b border-zinc-100 dark:border-zinc-800 pb-2">
               Related Services
@@ -376,6 +382,23 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               ))}
             </div>
           </div>
+
+          <div className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 space-y-3 shadow-sm">
+            <h3 className="font-bold text-sm text-zinc-900 dark:text-white border-b border-zinc-100 dark:border-zinc-800 pb-2">
+              Helpful Guides
+            </h3>
+            <div className="space-y-2">
+              {relatedGuides.map((g) => (
+                <Link
+                  key={g.href}
+                  href={normalizeLocaleHref(g.href, locale)}
+                  className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400 block truncate"
+                >
+                  &rarr; {g.title}
+                </Link>
+              ))}
+            </div>
+          </div>
         </section>
 
         {/* ── 9. Bottom CTA Section ── */}
@@ -384,14 +407,14 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             Ready to Start Generating Professional Documents?
           </h2>
           <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto leading-relaxed">
-            Preview structured templates online or open the workspace editor for full PDF &amp; Word (.docx) downloads with zero watermarks.
+            Preview structured templates online or sign in to open the workspace editor for full PDF &amp; Word (.docx) downloads with zero watermarks.
           </p>
           <div className="pt-2">
             <Link
-              href={`/${locale}/templates`}
+              href={primaryActionHref}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-blue-700 font-bold text-sm hover:bg-blue-50 transition-colors shadow"
             >
-              Start Generating Documents Now
+              {service.ctaText}
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

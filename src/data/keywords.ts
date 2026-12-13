@@ -69,7 +69,7 @@ export const STRATEGIC_KEYWORD_CLUSTERS: KeywordCluster[] = [
     category: "invoices",
     pillarKeyword: "gst tax invoice format",
     searchIntent: "commercial",
-    targetUrl: "/en/templates/invoices/gst-invoice-format",
+    targetUrl: "/en/templates/invoices/invoice-gst",
     longTailQueries: [
       "gst invoice format for freelancers india",
       "tax invoice format with cgst sgst igst",

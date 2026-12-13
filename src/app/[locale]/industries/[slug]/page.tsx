@@ -24,6 +24,12 @@ import {
   Code,
   Briefcase,
   HeartPulse,
+  Wrench,
+  Utensils,
+  ShoppingBag,
+  Scale,
+  Megaphone,
+  GraduationCap,
   ArrowRight,
   Sparkles,
   CheckCircle2,
@@ -66,6 +72,12 @@ const ICON_MAP: Record<string, any> = {
   Code,
   Briefcase,
   HeartPulse,
+  Wrench,
+  Utensils,
+  ShoppingBag,
+  Scale,
+  Megaphone,
+  GraduationCap,
 };
 
 export default async function IndustryDetailPage({ params }: IndustryPageProps) {
@@ -86,9 +98,9 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
 
   // Generate Schemas
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: "/en" },
-    { name: "Industries", url: "/en/industries" },
-    { name: industry.name, url: `/en/industries/${industry.slug}` },
+    { name: "Home", url: `/${locale}` },
+    { name: "Industries", url: `/${locale}/industries` },
+    { name: industry.name, url: `/${locale}/industries/${industry.slug}` },
   ]);
 
   const faqSchema = generateFAQSchema(industry.faqs);
@@ -96,10 +108,10 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
   const templateListSchema = generateItemListSchema({
     name: `${industry.name} Templates`,
     description: `Curated document templates for ${industry.name}`,
-    url: `/en/industries/${industry.slug}`,
+    url: `/${locale}/industries/${industry.slug}`,
     items: industry.recommendedTemplates.map((tmpl, idx) => ({
       name: tmpl.title,
-      url: `/en/templates/${tmpl.category}/${tmpl.slug}`,
+      url: `/${locale}/templates/${tmpl.category}/${tmpl.slug}`,
       position: idx + 1,
     })),
   });

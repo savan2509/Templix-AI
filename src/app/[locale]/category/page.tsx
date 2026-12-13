@@ -7,6 +7,7 @@ import Schema from "@/components/seo/Schema";
 import { siteConfig } from "@/config/site";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Breadcrumb from "@/components/seo/Breadcrumb";
 import { ArrowRight, LayoutGrid } from "lucide-react";
 
 interface PageProps {
@@ -52,6 +53,7 @@ export default async function CategoryHubsPage({ params }: PageProps) {
         <Schema data={[collectionSchema]} />
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+          <Breadcrumb items={[{ label: "Home", href: `/${locale}` }, { label: "Category Hubs" }]} />
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-300 text-xs font-semibold uppercase tracking-wider">
               <LayoutGrid className="h-3.5 w-3.5" />

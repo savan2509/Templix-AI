@@ -26,7 +26,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an ATS-friendly resume?",
     "h1": "What is an ATS-friendly resume?",
     "metaTitle": "What is an ATS-friendly resume | Guide",
-    "metaDescription": "Practical guide to \"What is an ATS-friendly resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an ATS-friendly resume?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is an ats-friendly resume?",
       "resumes faq",
@@ -68,7 +68,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I create a professional resume?",
     "h1": "How do I create a professional resume?",
     "metaTitle": "How do I create a professional resume | Guide",
-    "metaDescription": "Practical guide to \"How do I create a professional resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I create a professional resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i create a professional resume?",
       "resumes faq",
@@ -95,12 +95,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
       "what-to-include-in-a-resume",
       "how-long-should-a-resume-be",
       "what-is-the-best-resume-format",
       "how-to-write-a-resume-summary",
-      "how-to-list-work-experience-on-a-resume"
+      "how-to-list-work-experience-on-a-resume",
+      "how-to-add-skills-to-a-resume"
     ]
   },
   {
@@ -110,7 +110,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What should I include in a resume?",
     "h1": "What should I include in a resume?",
     "metaTitle": "What should I include in a resume | Guide",
-    "metaDescription": "Practical guide to \"What should I include in a resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What should I include in a resume?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what should i include in a resume?",
       "resumes faq",
@@ -137,12 +137,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
       "how-long-should-a-resume-be",
       "what-is-the-best-resume-format",
       "how-to-write-a-resume-summary",
-      "how-to-list-work-experience-on-a-resume"
+      "how-to-list-work-experience-on-a-resume",
+      "how-to-add-skills-to-a-resume",
+      "how-to-write-a-resume-with-no-experience"
     ]
   },
   {
@@ -152,7 +152,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How long should a resume be?",
     "h1": "How long should a resume be?",
     "metaTitle": "How long should a resume be | Guide",
-    "metaDescription": "Practical guide to \"How long should a resume be?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How long should a resume be?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how long should a resume be?",
       "resumes faq",
@@ -179,12 +179,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
       "what-is-the-best-resume-format",
       "how-to-write-a-resume-summary",
-      "how-to-list-work-experience-on-a-resume"
+      "how-to-list-work-experience-on-a-resume",
+      "how-to-add-skills-to-a-resume",
+      "how-to-write-a-resume-with-no-experience",
+      "best-resume-templates"
     ]
   },
   {
@@ -194,7 +194,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is the best resume format?",
     "h1": "What is the best resume format?",
     "metaTitle": "What is the best resume format | Guide",
-    "metaDescription": "Practical guide to \"What is the best resume format?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is the best resume format?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is the best resume format?",
       "resumes faq",
@@ -221,12 +221,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
       "how-to-write-a-resume-summary",
-      "how-to-list-work-experience-on-a-resume"
+      "how-to-list-work-experience-on-a-resume",
+      "how-to-add-skills-to-a-resume",
+      "how-to-write-a-resume-with-no-experience",
+      "best-resume-templates",
+      "how-to-optimize-resume-for-ats"
     ]
   },
   {
@@ -236,7 +236,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write a resume summary?",
     "h1": "How do I write a resume summary?",
     "metaTitle": "How do I write a resume summary | Guide",
-    "metaDescription": "Practical guide to \"How do I write a resume summary?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I write a resume summary?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i write a resume summary?",
       "resumes faq",
@@ -263,12 +263,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-list-work-experience-on-a-resume"
+      "how-to-list-work-experience-on-a-resume",
+      "how-to-add-skills-to-a-resume",
+      "how-to-write-a-resume-with-no-experience",
+      "best-resume-templates",
+      "how-to-optimize-resume-for-ats",
+      "should-i-include-references-on-a-resume"
     ]
   },
   {
@@ -278,7 +278,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I list work experience?",
     "h1": "How do I list work experience?",
     "metaTitle": "How do I list work experience | Guide",
-    "metaDescription": "Practical guide to \"How do I list work experience?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I list work experience?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i list work experience?",
       "resumes faq",
@@ -305,12 +305,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-add-skills-to-a-resume",
+      "how-to-write-a-resume-with-no-experience",
+      "best-resume-templates",
+      "how-to-optimize-resume-for-ats",
+      "should-i-include-references-on-a-resume",
+      "what-are-resume-keywords"
     ]
   },
   {
@@ -320,7 +320,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I add skills to a resume?",
     "h1": "How do I add skills to a resume?",
     "metaTitle": "How do I add skills to a resume | Guide",
-    "metaDescription": "Practical guide to \"How do I add skills to a resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I add skills to a resume?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i add skills to a resume?",
       "resumes faq",
@@ -347,12 +347,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-write-a-resume-with-no-experience",
+      "best-resume-templates",
+      "how-to-optimize-resume-for-ats",
+      "should-i-include-references-on-a-resume",
+      "what-are-resume-keywords",
+      "can-ai-create-a-professional-resume"
     ]
   },
   {
@@ -362,7 +362,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write a resume with no experience?",
     "h1": "How do I write a resume with no experience?",
     "metaTitle": "How do I write a resume with no experience | Guide",
-    "metaDescription": "Practical guide to \"How do I write a resume with no experience?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templat",
+    "metaDescription": "Clear answer to \"How do I write a resume with no experience?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i write a resume with no experience?",
       "resumes faq",
@@ -389,12 +389,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "best-resume-templates",
+      "how-to-optimize-resume-for-ats",
+      "should-i-include-references-on-a-resume",
+      "what-are-resume-keywords",
+      "can-ai-create-a-professional-resume",
+      "how-to-write-achievements-on-a-resume"
     ]
   },
   {
@@ -404,7 +404,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What are the best resume templates?",
     "h1": "What are the best resume templates?",
     "metaTitle": "What are the best resume templates | Guide",
-    "metaDescription": "Practical guide to \"What are the best resume templates?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What are the best resume templates?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what are the best resume templates?",
       "resumes faq",
@@ -431,12 +431,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-optimize-resume-for-ats",
+      "should-i-include-references-on-a-resume",
+      "what-are-resume-keywords",
+      "can-ai-create-a-professional-resume",
+      "how-to-write-achievements-on-a-resume",
+      "difference-between-cv-and-resume"
     ]
   },
   {
@@ -446,7 +446,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I optimize my resume for ATS?",
     "h1": "How do I optimize my resume for ATS?",
     "metaTitle": "How do I optimize my resume for ATS | Guide",
-    "metaDescription": "Practical guide to \"How do I optimize my resume for ATS?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I optimize my resume for ATS?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i optimize my resume for ats?",
       "resumes faq",
@@ -473,12 +473,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "should-i-include-references-on-a-resume",
+      "what-are-resume-keywords",
+      "can-ai-create-a-professional-resume",
+      "how-to-write-achievements-on-a-resume",
+      "difference-between-cv-and-resume",
+      "should-i-include-a-photo-on-my-resume"
     ]
   },
   {
@@ -488,7 +488,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Should I include references on a resume?",
     "h1": "Should I include references on a resume?",
     "metaTitle": "Should I include references on a resume | Guide",
-    "metaDescription": "Practical guide to \"Should I include references on a resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Should I include references on a resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "should i include references on a resume?",
       "resumes faq",
@@ -515,12 +515,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "what-are-resume-keywords",
+      "can-ai-create-a-professional-resume",
+      "how-to-write-achievements-on-a-resume",
+      "difference-between-cv-and-resume",
+      "should-i-include-a-photo-on-my-resume",
+      "how-to-update-an-old-resume"
     ]
   },
   {
@@ -530,7 +530,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What are resume keywords?",
     "h1": "What are resume keywords?",
     "metaTitle": "What are resume keywords | Guide",
-    "metaDescription": "Practical guide to \"What are resume keywords?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What are resume keywords?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what are resume keywords?",
       "resumes faq",
@@ -557,12 +557,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "can-ai-create-a-professional-resume",
+      "how-to-write-achievements-on-a-resume",
+      "difference-between-cv-and-resume",
+      "should-i-include-a-photo-on-my-resume",
+      "how-to-update-an-old-resume",
+      "best-fonts-for-resumes"
     ]
   },
   {
@@ -572,7 +572,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI create a professional resume?",
     "h1": "Can AI create a professional resume?",
     "metaTitle": "Can AI create a professional resume | Guide",
-    "metaDescription": "Practical guide to \"Can AI create a professional resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI create a professional resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "can ai create a professional resume?",
       "resumes faq",
@@ -599,12 +599,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-write-achievements-on-a-resume",
+      "difference-between-cv-and-resume",
+      "should-i-include-a-photo-on-my-resume",
+      "how-to-update-an-old-resume",
+      "best-fonts-for-resumes",
+      "how-many-pages-should-a-resume-be"
     ]
   },
   {
@@ -614,7 +614,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write achievements on a resume?",
     "h1": "How do I write achievements on a resume?",
     "metaTitle": "How do I write achievements on a resume | Guide",
-    "metaDescription": "Practical guide to \"How do I write achievements on a resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I write achievements on a resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i write achievements on a resume?",
       "resumes faq",
@@ -641,12 +641,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "difference-between-cv-and-resume",
+      "should-i-include-a-photo-on-my-resume",
+      "how-to-update-an-old-resume",
+      "best-fonts-for-resumes",
+      "how-many-pages-should-a-resume-be",
+      "what-is-a-resume-objective"
     ]
   },
   {
@@ -655,8 +655,8 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "categoryTitle": "Resume FAQs",
     "question": "What's the difference between a CV and a resume?",
     "h1": "What's the difference between a CV and a resume?",
-    "metaTitle": "What's the difference between a CV and a resume | Guide",
-    "metaDescription": "Practical guide to \"What's the difference between a CV and a resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI te",
+    "metaTitle": "What's the difference between a CV and a resume",
+    "metaDescription": "Clear answer to \"What's the difference between a CV and a resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "what's the difference between a cv and a resume?",
       "resumes faq",
@@ -683,12 +683,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "should-i-include-a-photo-on-my-resume",
+      "how-to-update-an-old-resume",
+      "best-fonts-for-resumes",
+      "how-many-pages-should-a-resume-be",
+      "what-is-a-resume-objective",
+      "how-to-write-a-resume-for-freshers"
     ]
   },
   {
@@ -698,7 +698,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Should I include a photo on my resume?",
     "h1": "Should I include a photo on my resume?",
     "metaTitle": "Should I include a photo on my resume | Guide",
-    "metaDescription": "Practical guide to \"Should I include a photo on my resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Should I include a photo on my resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "should i include a photo on my resume?",
       "resumes faq",
@@ -725,12 +725,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-update-an-old-resume",
+      "best-fonts-for-resumes",
+      "how-many-pages-should-a-resume-be",
+      "what-is-a-resume-objective",
+      "how-to-write-a-resume-for-freshers",
+      "how-to-make-my-resume-stand-out"
     ]
   },
   {
@@ -740,7 +740,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I update an old resume?",
     "h1": "How do I update an old resume?",
     "metaTitle": "How do I update an old resume | Guide",
-    "metaDescription": "Practical guide to \"How do I update an old resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I update an old resume?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i update an old resume?",
       "resumes faq",
@@ -767,12 +767,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "best-fonts-for-resumes",
+      "how-many-pages-should-a-resume-be",
+      "what-is-a-resume-objective",
+      "how-to-write-a-resume-for-freshers",
+      "how-to-make-my-resume-stand-out",
+      "how-often-should-i-update-my-resume"
     ]
   },
   {
@@ -782,7 +782,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What fonts are best for resumes?",
     "h1": "What fonts are best for resumes?",
     "metaTitle": "What fonts are best for resumes | Guide",
-    "metaDescription": "Practical guide to \"What fonts are best for resumes?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What fonts are best for resumes?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what fonts are best for resumes?",
       "resumes faq",
@@ -809,12 +809,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-many-pages-should-a-resume-be",
+      "what-is-a-resume-objective",
+      "how-to-write-a-resume-for-freshers",
+      "how-to-make-my-resume-stand-out",
+      "how-often-should-i-update-my-resume",
+      "can-i-download-my-resume-as-pdf"
     ]
   },
   {
@@ -824,7 +824,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How many pages should a resume be?",
     "h1": "How many pages should a resume be?",
     "metaTitle": "How many pages should a resume be | Guide",
-    "metaDescription": "Practical guide to \"How many pages should a resume be?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How many pages should a resume be?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how many pages should a resume be?",
       "resumes faq",
@@ -851,12 +851,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "what-is-a-resume-objective",
+      "how-to-write-a-resume-for-freshers",
+      "how-to-make-my-resume-stand-out",
+      "how-often-should-i-update-my-resume",
+      "can-i-download-my-resume-as-pdf",
+      "resume-mistakes-to-avoid"
     ]
   },
   {
@@ -866,7 +866,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a resume objective?",
     "h1": "What is a resume objective?",
     "metaTitle": "What is a resume objective | Guide",
-    "metaDescription": "Practical guide to \"What is a resume objective?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a resume objective?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a resume objective?",
       "resumes faq",
@@ -893,12 +893,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-write-a-resume-for-freshers",
+      "how-to-make-my-resume-stand-out",
+      "how-often-should-i-update-my-resume",
+      "can-i-download-my-resume-as-pdf",
+      "resume-mistakes-to-avoid",
+      "is-a-one-page-resume-enough"
     ]
   },
   {
@@ -908,7 +908,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write a resume for freshers?",
     "h1": "How do I write a resume for freshers?",
     "metaTitle": "How do I write a resume for freshers | Guide",
-    "metaDescription": "Practical guide to \"How do I write a resume for freshers?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I write a resume for freshers?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i write a resume for freshers?",
       "resumes faq",
@@ -935,12 +935,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-make-my-resume-stand-out",
+      "how-often-should-i-update-my-resume",
+      "can-i-download-my-resume-as-pdf",
+      "resume-mistakes-to-avoid",
+      "is-a-one-page-resume-enough",
+      "what-are-ats-resume-keywords"
     ]
   },
   {
@@ -950,7 +950,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I make my resume stand out?",
     "h1": "How do I make my resume stand out?",
     "metaTitle": "How do I make my resume stand out | Guide",
-    "metaDescription": "Practical guide to \"How do I make my resume stand out?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I make my resume stand out?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i make my resume stand out?",
       "resumes faq",
@@ -977,12 +977,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-often-should-i-update-my-resume",
+      "can-i-download-my-resume-as-pdf",
+      "resume-mistakes-to-avoid",
+      "is-a-one-page-resume-enough",
+      "what-are-ats-resume-keywords",
+      "how-do-recruiters-scan-resumes"
     ]
   },
   {
@@ -992,7 +992,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How often should I update my resume?",
     "h1": "How often should I update my resume?",
     "metaTitle": "How often should I update my resume | Guide",
-    "metaDescription": "Practical guide to \"How often should I update my resume?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How often should I update my resume?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "how often should i update my resume?",
       "resumes faq",
@@ -1019,12 +1019,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "can-i-download-my-resume-as-pdf",
+      "resume-mistakes-to-avoid",
+      "is-a-one-page-resume-enough",
+      "what-are-ats-resume-keywords",
+      "how-do-recruiters-scan-resumes",
+      "which-resume-builder-is-best"
     ]
   },
   {
@@ -1034,7 +1034,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I download my resume as PDF?",
     "h1": "Can I download my resume as PDF?",
     "metaTitle": "Can I download my resume as PDF | Guide",
-    "metaDescription": "Practical guide to \"Can I download my resume as PDF?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I download my resume as PDF?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can i download my resume as pdf?",
       "resumes faq",
@@ -1061,12 +1061,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "resume-mistakes-to-avoid",
+      "is-a-one-page-resume-enough",
+      "what-are-ats-resume-keywords",
+      "how-do-recruiters-scan-resumes",
+      "which-resume-builder-is-best",
+      "what-is-an-ats-friendly-resume"
     ]
   },
   {
@@ -1076,7 +1076,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What resume mistakes should I avoid?",
     "h1": "What resume mistakes should I avoid?",
     "metaTitle": "What resume mistakes should I avoid | Guide",
-    "metaDescription": "Practical guide to \"What resume mistakes should I avoid?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What resume mistakes should I avoid?\" covering resume & ats readiness, key checklists, and free Templix AI templates.",
     "keywords": [
       "what resume mistakes should i avoid?",
       "resumes faq",
@@ -1103,12 +1103,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "is-a-one-page-resume-enough",
+      "what-are-ats-resume-keywords",
+      "how-do-recruiters-scan-resumes",
+      "which-resume-builder-is-best",
       "what-is-an-ats-friendly-resume",
-      "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-to-create-a-professional-resume"
     ]
   },
   {
@@ -1118,7 +1118,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is a one-page resume enough?",
     "h1": "Is a one-page resume enough?",
     "metaTitle": "Is a one-page resume enough | Guide",
-    "metaDescription": "Practical guide to \"Is a one-page resume enough?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is a one-page resume enough?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is a one-page resume enough?",
       "resumes faq",
@@ -1145,12 +1145,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-are-ats-resume-keywords",
+      "how-do-recruiters-scan-resumes",
+      "which-resume-builder-is-best",
       "what-is-an-ats-friendly-resume",
       "how-to-create-a-professional-resume",
-      "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "what-to-include-in-a-resume"
     ]
   },
   {
@@ -1160,7 +1160,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What are ATS resume keywords?",
     "h1": "What are ATS resume keywords?",
     "metaTitle": "What are ATS resume keywords | Guide",
-    "metaDescription": "Practical guide to \"What are ATS resume keywords?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What are ATS resume keywords?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what are ats resume keywords?",
       "resumes faq",
@@ -1187,12 +1187,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-do-recruiters-scan-resumes",
+      "which-resume-builder-is-best",
       "what-is-an-ats-friendly-resume",
       "how-to-create-a-professional-resume",
       "what-to-include-in-a-resume",
-      "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "how-long-should-a-resume-be"
     ]
   },
   {
@@ -1202,7 +1202,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do recruiters scan resumes?",
     "h1": "How do recruiters scan resumes?",
     "metaTitle": "How do recruiters scan resumes | Guide",
-    "metaDescription": "Practical guide to \"How do recruiters scan resumes?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do recruiters scan resumes?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do recruiters scan resumes?",
       "resumes faq",
@@ -1229,12 +1229,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "which-resume-builder-is-best",
       "what-is-an-ats-friendly-resume",
       "how-to-create-a-professional-resume",
       "what-to-include-in-a-resume",
       "how-long-should-a-resume-be",
-      "what-is-the-best-resume-format",
-      "how-to-write-a-resume-summary"
+      "what-is-the-best-resume-format"
     ]
   },
   {
@@ -1244,7 +1244,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Which resume builder is best?",
     "h1": "Which resume builder is best?",
     "metaTitle": "Which resume builder is best | Guide",
-    "metaDescription": "Practical guide to \"Which resume builder is best?\" covering resume & ats readiness, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Which resume builder is best?\" covering resume & ats readiness, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "which resume builder is best?",
       "resumes faq",
@@ -1286,7 +1286,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an invoice?",
     "h1": "What is an invoice?",
     "metaTitle": "What is an invoice | Guide",
-    "metaDescription": "Practical guide to \"What is an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an invoice?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is an invoice?",
       "invoices faq",
@@ -1313,12 +1313,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices",
-      "can-i-create-invoices-online"
+      "what-is-a-proforma-invoice",
+      "what-is-a-commercial-invoice",
+      "difference-between-invoice-and-receipt",
+      "how-freelancers-create-invoices",
+      "invoice-payment-terms-to-include",
+      "how-to-calculate-gst"
     ]
   },
   {
@@ -1328,7 +1328,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I create an invoice?",
     "h1": "How do I create an invoice?",
     "metaTitle": "How do I create an invoice | Guide",
-    "metaDescription": "Practical guide to \"How do I create an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I create an invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i create an invoice?",
       "invoices faq",
@@ -1355,12 +1355,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices",
-      "can-i-create-invoices-online"
+      "what-is-a-commercial-invoice",
+      "difference-between-invoice-and-receipt",
+      "how-freelancers-create-invoices",
+      "invoice-payment-terms-to-include",
+      "how-to-calculate-gst",
+      "can-i-download-invoices-as-pdf"
     ]
   },
   {
@@ -1370,7 +1370,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What should an invoice include?",
     "h1": "What should an invoice include?",
     "metaTitle": "What should an invoice include | Guide",
-    "metaDescription": "Practical guide to \"What should an invoice include?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What should an invoice include?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what should an invoice include?",
       "invoices faq",
@@ -1397,12 +1397,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices",
-      "can-i-create-invoices-online"
+      "difference-between-invoice-and-receipt",
+      "how-freelancers-create-invoices",
+      "invoice-payment-terms-to-include",
+      "how-to-calculate-gst",
+      "can-i-download-invoices-as-pdf",
+      "what-is-an-overdue-invoice"
     ]
   },
   {
@@ -1412,7 +1412,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a GST invoice?",
     "h1": "What is a GST invoice?",
     "metaTitle": "What is a GST invoice | Guide",
-    "metaDescription": "Practical guide to \"What is a GST invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a GST invoice?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a gst invoice?",
       "invoices faq",
@@ -1439,12 +1439,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices",
-      "can-i-create-invoices-online"
+      "how-freelancers-create-invoices",
+      "invoice-payment-terms-to-include",
+      "how-to-calculate-gst",
+      "can-i-download-invoices-as-pdf",
+      "what-is-an-overdue-invoice",
+      "how-to-edit-an-invoice"
     ]
   },
   {
@@ -1454,7 +1454,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I send an invoice?",
     "h1": "How do I send an invoice?",
     "metaTitle": "How do I send an invoice | Guide",
-    "metaDescription": "Practical guide to \"How do I send an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I send an invoice?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i send an invoice?",
       "invoices faq",
@@ -1481,12 +1481,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-number-invoices",
-      "can-i-create-invoices-online"
+      "invoice-payment-terms-to-include",
+      "how-to-calculate-gst",
+      "can-i-download-invoices-as-pdf",
+      "what-is-an-overdue-invoice",
+      "how-to-edit-an-invoice",
+      "can-i-add-logo-to-an-invoice"
     ]
   },
   {
@@ -1496,7 +1496,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I number invoices?",
     "h1": "How do I number invoices?",
     "metaTitle": "How do I number invoices | Guide",
-    "metaDescription": "Practical guide to \"How do I number invoices?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I number invoices?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i number invoices?",
       "invoices faq",
@@ -1523,12 +1523,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "can-i-create-invoices-online"
+      "how-to-calculate-gst",
+      "can-i-download-invoices-as-pdf",
+      "what-is-an-overdue-invoice",
+      "how-to-edit-an-invoice",
+      "can-i-add-logo-to-an-invoice",
+      "best-invoice-format"
     ]
   },
   {
@@ -1538,7 +1538,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I create invoices online?",
     "h1": "Can I create invoices online?",
     "metaTitle": "Can I create invoices online | Guide",
-    "metaDescription": "Practical guide to \"Can I create invoices online?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I create invoices online?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i create invoices online?",
       "invoices faq",
@@ -1565,12 +1565,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "can-i-download-invoices-as-pdf",
+      "what-is-an-overdue-invoice",
+      "how-to-edit-an-invoice",
+      "can-i-add-logo-to-an-invoice",
+      "best-invoice-format",
+      "how-to-cancel-an-invoice"
     ]
   },
   {
@@ -1580,7 +1580,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a proforma invoice?",
     "h1": "What is a proforma invoice?",
     "metaTitle": "What is a proforma invoice | Guide",
-    "metaDescription": "Practical guide to \"What is a proforma invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a proforma invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a proforma invoice?",
       "invoices faq",
@@ -1607,12 +1607,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "what-is-an-overdue-invoice",
+      "how-to-edit-an-invoice",
+      "can-i-add-logo-to-an-invoice",
+      "best-invoice-format",
+      "how-to-cancel-an-invoice",
+      "what-is-an-invoice-due-date"
     ]
   },
   {
@@ -1622,7 +1622,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a commercial invoice?",
     "h1": "What is a commercial invoice?",
     "metaTitle": "What is a commercial invoice | Guide",
-    "metaDescription": "Practical guide to \"What is a commercial invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a commercial invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a commercial invoice?",
       "invoices faq",
@@ -1649,12 +1649,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-edit-an-invoice",
+      "can-i-add-logo-to-an-invoice",
+      "best-invoice-format",
+      "how-to-cancel-an-invoice",
+      "what-is-an-invoice-due-date",
+      "best-software-for-invoices"
     ]
   },
   {
@@ -1663,8 +1663,8 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "categoryTitle": "Invoice FAQs",
     "question": "What's the difference between an invoice and a receipt?",
     "h1": "What's the difference between an invoice and a receipt?",
-    "metaTitle": "What's the difference between an invoice and a receipt...",
-    "metaDescription": "Practical guide to \"What's the difference between an invoice and a receipt?\" covering billing clarity & payment speed, key checklists, common mistakes, and fr",
+    "metaTitle": "Difference: an invoice and a receipt",
+    "metaDescription": "Guide to \"What's the difference between an invoice and a receipt?\" covering billing clarity & payment speed and free Templix AI templates.",
     "keywords": [
       "what's the difference between an invoice and a receipt?",
       "invoices faq",
@@ -1691,12 +1691,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "can-i-add-logo-to-an-invoice",
+      "best-invoice-format",
+      "how-to-cancel-an-invoice",
+      "what-is-an-invoice-due-date",
+      "best-software-for-invoices",
+      "can-ai-generate-invoices"
     ]
   },
   {
@@ -1706,7 +1706,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do freelancers create invoices?",
     "h1": "How do freelancers create invoices?",
     "metaTitle": "How do freelancers create invoices | Guide",
-    "metaDescription": "Practical guide to \"How do freelancers create invoices?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"How do freelancers create invoices?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do freelancers create invoices?",
       "invoices faq",
@@ -1733,12 +1733,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "best-invoice-format",
+      "how-to-cancel-an-invoice",
+      "what-is-an-invoice-due-date",
+      "best-software-for-invoices",
+      "can-ai-generate-invoices",
+      "is-templix-ai-invoice-generator-free"
     ]
   },
   {
@@ -1748,7 +1748,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What payment terms should I include?",
     "h1": "What payment terms should I include?",
     "metaTitle": "What payment terms should I include | Guide",
-    "metaDescription": "Practical guide to \"What payment terms should I include?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templ",
+    "metaDescription": "Clear answer to \"What payment terms should I include?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what payment terms should i include?",
       "invoices faq",
@@ -1775,12 +1775,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-cancel-an-invoice",
+      "what-is-an-invoice-due-date",
+      "best-software-for-invoices",
+      "can-ai-generate-invoices",
+      "is-templix-ai-invoice-generator-free",
+      "can-i-share-invoices-via-email"
     ]
   },
   {
@@ -1790,7 +1790,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I calculate GST?",
     "h1": "How do I calculate GST?",
     "metaTitle": "How do I calculate GST | Guide",
-    "metaDescription": "Practical guide to \"How do I calculate GST?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I calculate GST?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i calculate gst?",
       "invoices faq",
@@ -1817,12 +1817,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "what-is-an-invoice-due-date",
+      "best-software-for-invoices",
+      "can-ai-generate-invoices",
+      "is-templix-ai-invoice-generator-free",
+      "can-i-share-invoices-via-email",
+      "how-to-print-invoices"
     ]
   },
   {
@@ -1832,7 +1832,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I download invoices as PDF?",
     "h1": "Can I download invoices as PDF?",
     "metaTitle": "Can I download invoices as PDF | Guide",
-    "metaDescription": "Practical guide to \"Can I download invoices as PDF?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I download invoices as PDF?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i download invoices as pdf?",
       "invoices faq",
@@ -1859,12 +1859,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "best-software-for-invoices",
+      "can-ai-generate-invoices",
+      "is-templix-ai-invoice-generator-free",
+      "can-i-share-invoices-via-email",
+      "how-to-print-invoices",
+      "what-is-an-invoice"
     ]
   },
   {
@@ -1874,7 +1874,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an overdue invoice?",
     "h1": "What is an overdue invoice?",
     "metaTitle": "What is an overdue invoice | Guide",
-    "metaDescription": "Practical guide to \"What is an overdue invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an overdue invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an overdue invoice?",
       "invoices faq",
@@ -1901,12 +1901,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-ai-generate-invoices",
+      "is-templix-ai-invoice-generator-free",
+      "can-i-share-invoices-via-email",
+      "how-to-print-invoices",
       "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-create-an-invoice"
     ]
   },
   {
@@ -1916,7 +1916,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I edit an invoice?",
     "h1": "How do I edit an invoice?",
     "metaTitle": "How do I edit an invoice | Guide",
-    "metaDescription": "Practical guide to \"How do I edit an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I edit an invoice?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i edit an invoice?",
       "invoices faq",
@@ -1943,12 +1943,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "is-templix-ai-invoice-generator-free",
+      "can-i-share-invoices-via-email",
+      "how-to-print-invoices",
       "what-is-an-invoice",
       "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "what-should-an-invoice-include"
     ]
   },
   {
@@ -1958,7 +1958,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I add my logo to an invoice?",
     "h1": "Can I add my logo to an invoice?",
     "metaTitle": "Can I add my logo to an invoice | Guide",
-    "metaDescription": "Practical guide to \"Can I add my logo to an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"Can I add my logo to an invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i add my logo to an invoice?",
       "invoices faq",
@@ -1985,12 +1985,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-share-invoices-via-email",
+      "how-to-print-invoices",
       "what-is-an-invoice",
       "how-to-create-an-invoice",
       "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "what-is-a-gst-invoice"
     ]
   },
   {
@@ -2000,7 +2000,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What invoice format is best?",
     "h1": "What invoice format is best?",
     "metaTitle": "What invoice format is best | Guide",
-    "metaDescription": "Practical guide to \"What invoice format is best?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What invoice format is best?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what invoice format is best?",
       "invoices faq",
@@ -2027,12 +2027,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-to-print-invoices",
       "what-is-an-invoice",
       "how-to-create-an-invoice",
       "what-should-an-invoice-include",
       "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-send-an-invoice"
     ]
   },
   {
@@ -2042,7 +2042,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I cancel an invoice?",
     "h1": "How do I cancel an invoice?",
     "metaTitle": "How do I cancel an invoice | Guide",
-    "metaDescription": "Practical guide to \"How do I cancel an invoice?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I cancel an invoice?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i cancel an invoice?",
       "invoices faq",
@@ -2084,7 +2084,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an invoice due date?",
     "h1": "What is an invoice due date?",
     "metaTitle": "What is an invoice due date | Guide",
-    "metaDescription": "Practical guide to \"What is an invoice due date?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an invoice due date?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an invoice due date?",
       "invoices faq",
@@ -2111,12 +2111,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
       "how-to-create-an-invoice",
       "what-should-an-invoice-include",
       "what-is-a-gst-invoice",
       "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-number-invoices",
+      "can-i-create-invoices-online"
     ]
   },
   {
@@ -2126,7 +2126,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What software is best for invoices?",
     "h1": "What software is best for invoices?",
     "metaTitle": "What software is best for invoices | Guide",
-    "metaDescription": "Practical guide to \"What software is best for invoices?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"What software is best for invoices?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "what software is best for invoices?",
       "invoices faq",
@@ -2153,12 +2153,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
       "what-should-an-invoice-include",
       "what-is-a-gst-invoice",
       "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-number-invoices",
+      "can-i-create-invoices-online",
+      "what-is-a-proforma-invoice"
     ]
   },
   {
@@ -2168,7 +2168,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI generate invoices?",
     "h1": "Can AI generate invoices?",
     "metaTitle": "Can AI generate invoices | Guide",
-    "metaDescription": "Practical guide to \"Can AI generate invoices?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI generate invoices?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can ai generate invoices?",
       "invoices faq",
@@ -2195,12 +2195,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
       "what-is-a-gst-invoice",
       "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-number-invoices",
+      "can-i-create-invoices-online",
+      "what-is-a-proforma-invoice",
+      "what-is-a-commercial-invoice"
     ]
   },
   {
@@ -2210,7 +2210,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is Templix AI invoice generator free?",
     "h1": "Is Templix AI invoice generator free?",
     "metaTitle": "Is Templix AI invoice generator free | Guide",
-    "metaDescription": "Practical guide to \"Is Templix AI invoice generator free?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI temp",
+    "metaDescription": "Clear answer to \"Is Templix AI invoice generator free?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "is templix ai invoice generator free?",
       "invoices faq",
@@ -2237,12 +2237,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
       "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-number-invoices",
+      "can-i-create-invoices-online",
+      "what-is-a-proforma-invoice",
+      "what-is-a-commercial-invoice",
+      "difference-between-invoice-and-receipt"
     ]
   },
   {
@@ -2252,7 +2252,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I share invoices via email?",
     "h1": "Can I share invoices via email?",
     "metaTitle": "Can I share invoices via email | Guide",
-    "metaDescription": "Practical guide to \"Can I share invoices via email?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I share invoices via email?\" covering billing clarity & payment speed, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i share invoices via email?",
       "invoices faq",
@@ -2279,12 +2279,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "how-to-number-invoices",
+      "can-i-create-invoices-online",
+      "what-is-a-proforma-invoice",
+      "what-is-a-commercial-invoice",
+      "difference-between-invoice-and-receipt",
+      "how-freelancers-create-invoices"
     ]
   },
   {
@@ -2294,7 +2294,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I print invoices?",
     "h1": "How do I print invoices?",
     "metaTitle": "How do I print invoices | Guide",
-    "metaDescription": "Practical guide to \"How do I print invoices?\" covering billing clarity & payment speed, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I print invoices?\" covering billing clarity & payment speed, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i print invoices?",
       "invoices faq",
@@ -2321,12 +2321,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-invoice",
-      "how-to-create-an-invoice",
-      "what-should-an-invoice-include",
-      "what-is-a-gst-invoice",
-      "how-to-send-an-invoice",
-      "how-to-number-invoices"
+      "can-i-create-invoices-online",
+      "what-is-a-proforma-invoice",
+      "what-is-a-commercial-invoice",
+      "difference-between-invoice-and-receipt",
+      "how-freelancers-create-invoices",
+      "invoice-payment-terms-to-include"
     ]
   },
   {
@@ -2336,7 +2336,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a cover letter?",
     "h1": "What is a cover letter?",
     "metaTitle": "What is a cover letter | Guide",
-    "metaDescription": "Practical guide to \"What is a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a cover letter?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a cover letter?",
       "cover-letters faq",
@@ -2359,12 +2359,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "difference-between-cover-letter-and-resume",
       "why-do-i-need-a-cover-letter",
       "how-long-should-a-cover-letter-be",
       "how-to-start-a-cover-letter",
       "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters",
-      "best-cover-letter-format"
+      "can-ai-write-cover-letters"
     ]
   },
   {
@@ -2374,7 +2374,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Why do I need a cover letter?",
     "h1": "Why do I need a cover letter?",
     "metaTitle": "Why do I need a cover letter | Guide",
-    "metaDescription": "Practical guide to \"Why do I need a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Why do I need a cover letter?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "why do i need a cover letter?",
       "cover-letters faq",
@@ -2412,7 +2412,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How long should a cover letter be?",
     "h1": "How long should a cover letter be?",
     "metaTitle": "How long should a cover letter be | Guide",
-    "metaDescription": "Practical guide to \"How long should a cover letter be?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How long should a cover letter be?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "how long should a cover letter be?",
       "cover-letters faq",
@@ -2435,12 +2435,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
       "why-do-i-need-a-cover-letter",
       "how-to-start-a-cover-letter",
       "what-to-include-in-a-cover-letter",
       "can-ai-write-cover-letters",
-      "best-cover-letter-format"
+      "best-cover-letter-format",
+      "should-every-job-have-a-unique-cover-letter"
     ]
   },
   {
@@ -2450,7 +2450,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I start a cover letter?",
     "h1": "How do I start a cover letter?",
     "metaTitle": "How do I start a cover letter | Guide",
-    "metaDescription": "Practical guide to \"How do I start a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I start a cover letter?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i start a cover letter?",
       "cover-letters faq",
@@ -2473,12 +2473,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
       "how-long-should-a-cover-letter-be",
       "what-to-include-in-a-cover-letter",
       "can-ai-write-cover-letters",
-      "best-cover-letter-format"
+      "best-cover-letter-format",
+      "should-every-job-have-a-unique-cover-letter",
+      "can-i-download-my-cover-letter"
     ]
   },
   {
@@ -2488,7 +2488,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What should I include in a cover letter?",
     "h1": "What should I include in a cover letter?",
     "metaTitle": "What should I include in a cover letter | Guide",
-    "metaDescription": "Practical guide to \"What should I include in a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templat",
+    "metaDescription": "Clear answer to \"What should I include in a cover letter?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "what should i include in a cover letter?",
       "cover-letters faq",
@@ -2511,12 +2511,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
       "how-to-start-a-cover-letter",
       "can-ai-write-cover-letters",
-      "best-cover-letter-format"
+      "best-cover-letter-format",
+      "should-every-job-have-a-unique-cover-letter",
+      "can-i-download-my-cover-letter",
+      "cover-letter-mistakes-to-avoid"
     ]
   },
   {
@@ -2526,7 +2526,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI write cover letters?",
     "h1": "Can AI write cover letters?",
     "metaTitle": "Can AI write cover letters | Guide",
-    "metaDescription": "Practical guide to \"Can AI write cover letters?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI write cover letters?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can ai write cover letters?",
       "cover-letters faq",
@@ -2549,12 +2549,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
       "what-to-include-in-a-cover-letter",
-      "best-cover-letter-format"
+      "best-cover-letter-format",
+      "should-every-job-have-a-unique-cover-letter",
+      "can-i-download-my-cover-letter",
+      "cover-letter-mistakes-to-avoid",
+      "how-to-address-a-hiring-manager"
     ]
   },
   {
@@ -2564,7 +2564,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What's the best cover letter format?",
     "h1": "What's the best cover letter format?",
     "metaTitle": "What's the best cover letter format | Guide",
-    "metaDescription": "Practical guide to \"What's the best cover letter format?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What's the best cover letter format?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "what's the best cover letter format?",
       "cover-letters faq",
@@ -2587,12 +2587,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "can-ai-write-cover-letters",
+      "should-every-job-have-a-unique-cover-letter",
+      "can-i-download-my-cover-letter",
+      "cover-letter-mistakes-to-avoid",
+      "how-to-address-a-hiring-manager",
+      "how-to-end-a-cover-letter"
     ]
   },
   {
@@ -2602,7 +2602,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Should every job have a unique cover letter?",
     "h1": "Should every job have a unique cover letter?",
     "metaTitle": "Should every job have a unique cover letter | Guide",
-    "metaDescription": "Practical guide to \"Should every job have a unique cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI tem",
+    "metaDescription": "Clear answer to \"Should every job have a unique cover letter?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "should every job have a unique cover letter?",
       "cover-letters faq",
@@ -2625,12 +2625,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "best-cover-letter-format",
+      "can-i-download-my-cover-letter",
+      "cover-letter-mistakes-to-avoid",
+      "how-to-address-a-hiring-manager",
+      "how-to-end-a-cover-letter",
+      "cover-letter-keywords-to-use"
     ]
   },
   {
@@ -2640,7 +2640,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I download my cover letter?",
     "h1": "Can I download my cover letter?",
     "metaTitle": "Can I download my cover letter | Guide",
-    "metaDescription": "Practical guide to \"Can I download my cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I download my cover letter?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can i download my cover letter?",
       "cover-letters faq",
@@ -2663,12 +2663,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "should-every-job-have-a-unique-cover-letter",
+      "cover-letter-mistakes-to-avoid",
+      "how-to-address-a-hiring-manager",
+      "how-to-end-a-cover-letter",
+      "cover-letter-keywords-to-use",
+      "is-a-cover-letter-required"
     ]
   },
   {
@@ -2678,7 +2678,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What cover letter mistakes should I avoid?",
     "h1": "What cover letter mistakes should I avoid?",
     "metaTitle": "What cover letter mistakes should I avoid | Guide",
-    "metaDescription": "Practical guide to \"What cover letter mistakes should I avoid?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templ",
+    "metaDescription": "Clear answer to \"What cover letter mistakes should I avoid?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "what cover letter mistakes should i avoid?",
       "cover-letters faq",
@@ -2701,12 +2701,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "can-i-download-my-cover-letter",
+      "how-to-address-a-hiring-manager",
+      "how-to-end-a-cover-letter",
+      "cover-letter-keywords-to-use",
+      "is-a-cover-letter-required",
+      "difference-between-cover-letter-and-resume"
     ]
   },
   {
@@ -2716,7 +2716,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I address a hiring manager?",
     "h1": "How do I address a hiring manager?",
     "metaTitle": "How do I address a hiring manager | Guide",
-    "metaDescription": "Practical guide to \"How do I address a hiring manager?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I address a hiring manager?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i address a hiring manager?",
       "cover-letters faq",
@@ -2739,12 +2739,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "cover-letter-mistakes-to-avoid",
+      "how-to-end-a-cover-letter",
+      "cover-letter-keywords-to-use",
+      "is-a-cover-letter-required",
+      "difference-between-cover-letter-and-resume",
+      "what-is-a-cover-letter"
     ]
   },
   {
@@ -2754,7 +2754,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I end a cover letter?",
     "h1": "How do I end a cover letter?",
     "metaTitle": "How do I end a cover letter | Guide",
-    "metaDescription": "Practical guide to \"How do I end a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I end a cover letter?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i end a cover letter?",
       "cover-letters faq",
@@ -2777,12 +2777,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-to-address-a-hiring-manager",
+      "cover-letter-keywords-to-use",
+      "is-a-cover-letter-required",
+      "difference-between-cover-letter-and-resume",
       "what-is-a-cover-letter",
-      "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "why-do-i-need-a-cover-letter"
     ]
   },
   {
@@ -2792,7 +2792,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What keywords belong in a cover letter?",
     "h1": "What keywords belong in a cover letter?",
     "metaTitle": "What keywords belong in a cover letter | Guide",
-    "metaDescription": "Practical guide to \"What keywords belong in a cover letter?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI template",
+    "metaDescription": "Clear answer to \"What keywords belong in a cover letter?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "what keywords belong in a cover letter?",
       "cover-letters faq",
@@ -2815,12 +2815,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-to-end-a-cover-letter",
+      "is-a-cover-letter-required",
+      "difference-between-cover-letter-and-resume",
       "what-is-a-cover-letter",
       "why-do-i-need-a-cover-letter",
-      "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "how-long-should-a-cover-letter-be"
     ]
   },
   {
@@ -2830,7 +2830,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is a cover letter required?",
     "h1": "Is a cover letter required?",
     "metaTitle": "Is a cover letter required | Guide",
-    "metaDescription": "Practical guide to \"Is a cover letter required?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is a cover letter required?\" covering hiring manager persuasion, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is a cover letter required?",
       "cover-letters faq",
@@ -2853,12 +2853,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "cover-letter-keywords-to-use",
+      "difference-between-cover-letter-and-resume",
       "what-is-a-cover-letter",
       "why-do-i-need-a-cover-letter",
       "how-long-should-a-cover-letter-be",
-      "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "how-to-start-a-cover-letter"
     ]
   },
   {
@@ -2868,7 +2868,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Cover letter vs resume: what differs?",
     "h1": "Cover letter vs resume: what differs?",
     "metaTitle": "Cover letter vs resume: what differs | Guide",
-    "metaDescription": "Practical guide to \"Cover letter vs resume: what differs?\" covering hiring manager persuasion, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Cover letter vs resume: what differs?\" covering hiring manager persuasion, key checklists, and free Templix AI templates.",
     "keywords": [
       "cover letter vs resume: what differs?",
       "cover-letters faq",
@@ -2891,12 +2891,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "is-a-cover-letter-required",
       "what-is-a-cover-letter",
       "why-do-i-need-a-cover-letter",
       "how-long-should-a-cover-letter-be",
       "how-to-start-a-cover-letter",
-      "what-to-include-in-a-cover-letter",
-      "can-ai-write-cover-letters"
+      "what-to-include-in-a-cover-letter"
     ]
   },
   {
@@ -2906,7 +2906,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a business proposal?",
     "h1": "What is a business proposal?",
     "metaTitle": "What is a business proposal | Guide",
-    "metaDescription": "Practical guide to \"What is a business proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a business proposal?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a business proposal?",
       "proposals faq",
@@ -2948,7 +2948,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write a proposal?",
     "h1": "How do I write a proposal?",
     "metaTitle": "How do I write a proposal | Guide",
-    "metaDescription": "Practical guide to \"How do I write a proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I write a proposal?\" covering scope alignment & deal approval, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i write a proposal?",
       "proposals faq",
@@ -2975,12 +2975,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
       "proposal-sections-to-include",
       "can-ai-generate-proposals",
       "difference-between-proposal-and-quotation",
       "how-long-should-a-proposal-be",
-      "how-to-price-a-proposal"
+      "how-to-price-a-proposal",
+      "available-proposal-templates"
     ]
   },
   {
@@ -2990,7 +2990,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What sections should a proposal include?",
     "h1": "What sections should a proposal include?",
     "metaTitle": "What sections should a proposal include | Guide",
-    "metaDescription": "Practical guide to \"What sections should a proposal include?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI t",
+    "metaDescription": "Clear answer to \"What sections should a proposal include?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what sections should a proposal include?",
       "proposals faq",
@@ -3017,12 +3017,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
       "can-ai-generate-proposals",
       "difference-between-proposal-and-quotation",
       "how-long-should-a-proposal-be",
-      "how-to-price-a-proposal"
+      "how-to-price-a-proposal",
+      "available-proposal-templates",
+      "can-i-export-proposals-as-pdf"
     ]
   },
   {
@@ -3032,7 +3032,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI generate proposals?",
     "h1": "Can AI generate proposals?",
     "metaTitle": "Can AI generate proposals | Guide",
-    "metaDescription": "Practical guide to \"Can AI generate proposals?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI generate proposals?\" covering scope alignment & deal approval, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can ai generate proposals?",
       "proposals faq",
@@ -3059,12 +3059,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
       "difference-between-proposal-and-quotation",
       "how-long-should-a-proposal-be",
-      "how-to-price-a-proposal"
+      "how-to-price-a-proposal",
+      "available-proposal-templates",
+      "can-i-export-proposals-as-pdf",
+      "how-to-send-proposals"
     ]
   },
   {
@@ -3074,7 +3074,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Proposal vs quotation: what differs?",
     "h1": "Proposal vs quotation: what differs?",
     "metaTitle": "Proposal vs quotation: what differs | Guide",
-    "metaDescription": "Practical guide to \"Proposal vs quotation: what differs?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templ",
+    "metaDescription": "Clear answer to \"Proposal vs quotation: what differs?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "proposal vs quotation: what differs?",
       "proposals faq",
@@ -3101,12 +3101,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
       "how-long-should-a-proposal-be",
-      "how-to-price-a-proposal"
+      "how-to-price-a-proposal",
+      "available-proposal-templates",
+      "can-i-export-proposals-as-pdf",
+      "how-to-send-proposals",
+      "what-is-a-project-proposal"
     ]
   },
   {
@@ -3116,7 +3116,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How long should a proposal be?",
     "h1": "How long should a proposal be?",
     "metaTitle": "How long should a proposal be | Guide",
-    "metaDescription": "Practical guide to \"How long should a proposal be?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How long should a proposal be?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "how long should a proposal be?",
       "proposals faq",
@@ -3143,12 +3143,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-to-price-a-proposal"
+      "how-to-price-a-proposal",
+      "available-proposal-templates",
+      "can-i-export-proposals-as-pdf",
+      "how-to-send-proposals",
+      "what-is-a-project-proposal",
+      "what-is-a-sales-proposal"
     ]
   },
   {
@@ -3158,7 +3158,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I price a proposal?",
     "h1": "How do I price a proposal?",
     "metaTitle": "How do I price a proposal | Guide",
-    "metaDescription": "Practical guide to \"How do I price a proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I price a proposal?\" covering scope alignment & deal approval, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i price a proposal?",
       "proposals faq",
@@ -3185,12 +3185,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "available-proposal-templates",
+      "can-i-export-proposals-as-pdf",
+      "how-to-send-proposals",
+      "what-is-a-project-proposal",
+      "what-is-a-sales-proposal",
+      "what-is-a-marketing-proposal"
     ]
   },
   {
@@ -3200,7 +3200,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What proposal templates are available?",
     "h1": "What proposal templates are available?",
     "metaTitle": "What proposal templates are available | Guide",
-    "metaDescription": "Practical guide to \"What proposal templates are available?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI tem",
+    "metaDescription": "Clear answer to \"What proposal templates are available?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what proposal templates are available?",
       "proposals faq",
@@ -3227,12 +3227,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "can-i-export-proposals-as-pdf",
+      "how-to-send-proposals",
+      "what-is-a-project-proposal",
+      "what-is-a-sales-proposal",
+      "what-is-a-marketing-proposal",
+      "how-to-write-a-winning-proposal"
     ]
   },
   {
@@ -3242,7 +3242,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I export proposals as PDF?",
     "h1": "Can I export proposals as PDF?",
     "metaTitle": "Can I export proposals as PDF | Guide",
-    "metaDescription": "Practical guide to \"Can I export proposals as PDF?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I export proposals as PDF?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i export proposals as pdf?",
       "proposals faq",
@@ -3269,12 +3269,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "how-to-send-proposals",
+      "what-is-a-project-proposal",
+      "what-is-a-sales-proposal",
+      "what-is-a-marketing-proposal",
+      "how-to-write-a-winning-proposal",
+      "proposal-mistakes-to-avoid"
     ]
   },
   {
@@ -3284,7 +3284,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I send proposals?",
     "h1": "How do I send proposals?",
     "metaTitle": "How do I send proposals | Guide",
-    "metaDescription": "Practical guide to \"How do I send proposals?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I send proposals?\" covering scope alignment & deal approval, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i send proposals?",
       "proposals faq",
@@ -3311,12 +3311,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "what-is-a-project-proposal",
+      "what-is-a-sales-proposal",
+      "what-is-a-marketing-proposal",
+      "how-to-write-a-winning-proposal",
+      "proposal-mistakes-to-avoid",
+      "what-is-a-business-proposal"
     ]
   },
   {
@@ -3326,7 +3326,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a project proposal?",
     "h1": "What is a project proposal?",
     "metaTitle": "What is a project proposal | Guide",
-    "metaDescription": "Practical guide to \"What is a project proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a project proposal?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a project proposal?",
       "proposals faq",
@@ -3353,12 +3353,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-is-a-sales-proposal",
+      "what-is-a-marketing-proposal",
+      "how-to-write-a-winning-proposal",
+      "proposal-mistakes-to-avoid",
       "what-is-a-business-proposal",
-      "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "how-to-write-a-proposal"
     ]
   },
   {
@@ -3368,7 +3368,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a sales proposal?",
     "h1": "What is a sales proposal?",
     "metaTitle": "What is a sales proposal | Guide",
-    "metaDescription": "Practical guide to \"What is a sales proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a sales proposal?\" covering scope alignment & deal approval, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a sales proposal?",
       "proposals faq",
@@ -3395,12 +3395,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-is-a-marketing-proposal",
+      "how-to-write-a-winning-proposal",
+      "proposal-mistakes-to-avoid",
       "what-is-a-business-proposal",
       "how-to-write-a-proposal",
-      "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "proposal-sections-to-include"
     ]
   },
   {
@@ -3410,7 +3410,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a marketing proposal?",
     "h1": "What is a marketing proposal?",
     "metaTitle": "What is a marketing proposal | Guide",
-    "metaDescription": "Practical guide to \"What is a marketing proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a marketing proposal?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a marketing proposal?",
       "proposals faq",
@@ -3437,12 +3437,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-to-write-a-winning-proposal",
+      "proposal-mistakes-to-avoid",
       "what-is-a-business-proposal",
       "how-to-write-a-proposal",
       "proposal-sections-to-include",
-      "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "can-ai-generate-proposals"
     ]
   },
   {
@@ -3452,7 +3452,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I write a winning proposal?",
     "h1": "How do I write a winning proposal?",
     "metaTitle": "How do I write a winning proposal | Guide",
-    "metaDescription": "Practical guide to \"How do I write a winning proposal?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI templat",
+    "metaDescription": "Clear answer to \"How do I write a winning proposal?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i write a winning proposal?",
       "proposals faq",
@@ -3479,12 +3479,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "proposal-mistakes-to-avoid",
       "what-is-a-business-proposal",
       "how-to-write-a-proposal",
       "proposal-sections-to-include",
       "can-ai-generate-proposals",
-      "difference-between-proposal-and-quotation",
-      "how-long-should-a-proposal-be"
+      "difference-between-proposal-and-quotation"
     ]
   },
   {
@@ -3494,7 +3494,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What proposal mistakes should I avoid?",
     "h1": "What proposal mistakes should I avoid?",
     "metaTitle": "What proposal mistakes should I avoid | Guide",
-    "metaDescription": "Practical guide to \"What proposal mistakes should I avoid?\" covering scope alignment & deal approval, key checklists, common mistakes, and free Templix AI tem",
+    "metaDescription": "Clear answer to \"What proposal mistakes should I avoid?\" covering scope alignment & deal approval, key checklists, and free Templix AI templates.",
     "keywords": [
       "what proposal mistakes should i avoid?",
       "proposals faq",
@@ -3536,7 +3536,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a contract?",
     "h1": "What is a contract?",
     "metaTitle": "What is a contract | Guide",
-    "metaDescription": "Practical guide to \"What is a contract?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a contract?\" covering enforceable terms & risk protection, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a contract?",
       "contracts faq",
@@ -3559,12 +3559,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-nda",
       "how-to-create-a-contract",
       "can-ai-generate-contracts",
       "what-is-a-service-agreement",
       "difference-between-contract-and-agreement",
-      "are-online-contracts-legally-valid"
+      "are-online-contracts-legally-valid",
+      "what-should-every-contract-include"
     ]
   },
   {
@@ -3574,7 +3574,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an NDA?",
     "h1": "What is an NDA?",
     "metaTitle": "What is an NDA | Guide",
-    "metaDescription": "Practical guide to \"What is an NDA?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an NDA?\" covering enforceable terms & risk protection, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is an nda?",
       "contracts faq",
@@ -3597,12 +3597,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "how-to-create-a-contract",
       "can-ai-generate-contracts",
       "what-is-a-service-agreement",
       "difference-between-contract-and-agreement",
-      "are-online-contracts-legally-valid"
+      "are-online-contracts-legally-valid",
+      "what-should-every-contract-include",
+      "how-to-sign-contracts-digitally"
     ]
   },
   {
@@ -3612,7 +3612,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I create a contract?",
     "h1": "How do I create a contract?",
     "metaTitle": "How do I create a contract | Guide",
-    "metaDescription": "Practical guide to \"How do I create a contract?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I create a contract?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i create a contract?",
       "contracts faq",
@@ -3635,12 +3635,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "can-ai-generate-contracts",
       "what-is-a-service-agreement",
       "difference-between-contract-and-agreement",
-      "are-online-contracts-legally-valid"
+      "are-online-contracts-legally-valid",
+      "what-should-every-contract-include",
+      "how-to-sign-contracts-digitally",
+      "can-i-edit-contracts-later"
     ]
   },
   {
@@ -3650,7 +3650,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI generate contracts?",
     "h1": "Can AI generate contracts?",
     "metaTitle": "Can AI generate contracts | Guide",
-    "metaDescription": "Practical guide to \"Can AI generate contracts?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI generate contracts?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "can ai generate contracts?",
       "contracts faq",
@@ -3673,12 +3673,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "what-is-a-service-agreement",
       "difference-between-contract-and-agreement",
-      "are-online-contracts-legally-valid"
+      "are-online-contracts-legally-valid",
+      "what-should-every-contract-include",
+      "how-to-sign-contracts-digitally",
+      "can-i-edit-contracts-later",
+      "what-is-an-employment-contract"
     ]
   },
   {
@@ -3688,7 +3688,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a service agreement?",
     "h1": "What is a service agreement?",
     "metaTitle": "What is a service agreement | Guide",
-    "metaDescription": "Practical guide to \"What is a service agreement?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"What is a service agreement?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a service agreement?",
       "contracts faq",
@@ -3711,12 +3711,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "difference-between-contract-and-agreement",
-      "are-online-contracts-legally-valid"
+      "are-online-contracts-legally-valid",
+      "what-should-every-contract-include",
+      "how-to-sign-contracts-digitally",
+      "can-i-edit-contracts-later",
+      "what-is-an-employment-contract",
+      "what-is-a-rental-agreement"
     ]
   },
   {
@@ -3726,7 +3726,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Contract vs agreement: what differs?",
     "h1": "Contract vs agreement: what differs?",
     "metaTitle": "Contract vs agreement: what differs | Guide",
-    "metaDescription": "Practical guide to \"Contract vs agreement: what differs?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI t",
+    "metaDescription": "Clear answer to \"Contract vs agreement: what differs?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "contract vs agreement: what differs?",
       "contracts faq",
@@ -3749,12 +3749,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "are-online-contracts-legally-valid"
+      "what-should-every-contract-include",
+      "how-to-sign-contracts-digitally",
+      "can-i-edit-contracts-later",
+      "what-is-an-employment-contract",
+      "what-is-a-rental-agreement",
+      "can-i-export-contracts-as-pdf"
     ]
   },
   {
@@ -3764,7 +3764,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Are online contracts legally valid?",
     "h1": "Are online contracts legally valid?",
     "metaTitle": "Are online contracts legally valid | Guide",
-    "metaDescription": "Practical guide to \"Are online contracts legally valid?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI te",
+    "metaDescription": "Clear answer to \"Are online contracts legally valid?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "are online contracts legally valid?",
       "contracts faq",
@@ -3787,12 +3787,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "how-to-sign-contracts-digitally",
+      "can-i-edit-contracts-later",
+      "what-is-an-employment-contract",
+      "what-is-a-rental-agreement",
+      "can-i-export-contracts-as-pdf",
+      "what-is-a-freelance-contract"
     ]
   },
   {
@@ -3802,7 +3802,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What should every contract include?",
     "h1": "What should every contract include?",
     "metaTitle": "What should every contract include | Guide",
-    "metaDescription": "Practical guide to \"What should every contract include?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI te",
+    "metaDescription": "Clear answer to \"What should every contract include?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "what should every contract include?",
       "contracts faq",
@@ -3825,12 +3825,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "can-i-edit-contracts-later",
+      "what-is-an-employment-contract",
+      "what-is-a-rental-agreement",
+      "can-i-export-contracts-as-pdf",
+      "what-is-a-freelance-contract",
+      "do-i-need-a-lawyer-to-create-contracts"
     ]
   },
   {
@@ -3840,7 +3840,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I sign contracts digitally?",
     "h1": "How do I sign contracts digitally?",
     "metaTitle": "How do I sign contracts digitally | Guide",
-    "metaDescription": "Practical guide to \"How do I sign contracts digitally?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI tem",
+    "metaDescription": "Clear answer to \"How do I sign contracts digitally?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i sign contracts digitally?",
       "contracts faq",
@@ -3863,12 +3863,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "what-is-an-employment-contract",
+      "what-is-a-rental-agreement",
+      "can-i-export-contracts-as-pdf",
+      "what-is-a-freelance-contract",
+      "do-i-need-a-lawyer-to-create-contracts",
+      "what-is-a-contract"
     ]
   },
   {
@@ -3878,7 +3878,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I edit contracts later?",
     "h1": "Can I edit contracts later?",
     "metaTitle": "Can I edit contracts later | Guide",
-    "metaDescription": "Practical guide to \"Can I edit contracts later?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I edit contracts later?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i edit contracts later?",
       "contracts faq",
@@ -3901,12 +3901,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-is-a-rental-agreement",
+      "can-i-export-contracts-as-pdf",
+      "what-is-a-freelance-contract",
+      "do-i-need-a-lawyer-to-create-contracts",
       "what-is-a-contract",
-      "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "what-is-an-nda"
     ]
   },
   {
@@ -3916,7 +3916,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an employment contract?",
     "h1": "What is an employment contract?",
     "metaTitle": "What is an employment contract | Guide",
-    "metaDescription": "Practical guide to \"What is an employment contract?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"What is an employment contract?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an employment contract?",
       "contracts faq",
@@ -3939,12 +3939,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-export-contracts-as-pdf",
+      "what-is-a-freelance-contract",
+      "do-i-need-a-lawyer-to-create-contracts",
       "what-is-a-contract",
       "what-is-an-nda",
-      "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "how-to-create-a-contract"
     ]
   },
   {
@@ -3954,7 +3954,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a rental agreement?",
     "h1": "What is a rental agreement?",
     "metaTitle": "What is a rental agreement | Guide",
-    "metaDescription": "Practical guide to \"What is a rental agreement?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a rental agreement?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a rental agreement?",
       "contracts faq",
@@ -3977,12 +3977,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-is-a-freelance-contract",
+      "do-i-need-a-lawyer-to-create-contracts",
       "what-is-a-contract",
       "what-is-an-nda",
       "how-to-create-a-contract",
-      "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "can-ai-generate-contracts"
     ]
   },
   {
@@ -3992,7 +3992,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I export contracts as PDF?",
     "h1": "Can I export contracts as PDF?",
     "metaTitle": "Can I export contracts as PDF | Guide",
-    "metaDescription": "Practical guide to \"Can I export contracts as PDF?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI templat",
+    "metaDescription": "Clear answer to \"Can I export contracts as PDF?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i export contracts as pdf?",
       "contracts faq",
@@ -4015,12 +4015,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "do-i-need-a-lawyer-to-create-contracts",
       "what-is-a-contract",
       "what-is-an-nda",
       "how-to-create-a-contract",
       "can-ai-generate-contracts",
-      "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "what-is-a-service-agreement"
     ]
   },
   {
@@ -4030,7 +4030,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a freelance contract?",
     "h1": "What is a freelance contract?",
     "metaTitle": "What is a freelance contract | Guide",
-    "metaDescription": "Practical guide to \"What is a freelance contract?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI template",
+    "metaDescription": "Clear answer to \"What is a freelance contract?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is a freelance contract?",
       "contracts faq",
@@ -4068,7 +4068,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Do I need a lawyer for contracts?",
     "h1": "Do I need a lawyer for contracts?",
     "metaTitle": "Do I need a lawyer for contracts | Guide",
-    "metaDescription": "Practical guide to \"Do I need a lawyer for contracts?\" covering enforceable terms & risk protection, key checklists, common mistakes, and free Templix AI temp",
+    "metaDescription": "Clear answer to \"Do I need a lawyer for contracts?\" covering enforceable terms & risk protection, key checklists, and free Templix AI templates.",
     "keywords": [
       "do i need a lawyer for contracts?",
       "contracts faq",
@@ -4091,12 +4091,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-a-contract",
       "what-is-an-nda",
       "how-to-create-a-contract",
       "can-ai-generate-contracts",
       "what-is-a-service-agreement",
-      "difference-between-contract-and-agreement"
+      "difference-between-contract-and-agreement",
+      "are-online-contracts-legally-valid"
     ]
   },
   {
@@ -4106,7 +4106,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an offer letter?",
     "h1": "What is an offer letter?",
     "metaTitle": "What is an offer letter | Guide",
-    "metaDescription": "Practical guide to \"What is an offer letter?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an offer letter?\" covering compliant employee documentation, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is an offer letter?",
       "hr faq",
@@ -4129,12 +4129,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
       "what-is-a-salary-slip",
       "how-to-create-hr-documents",
       "can-ai-generate-hr-documents",
-      "what-should-an-offer-letter-include"
+      "what-should-an-offer-letter-include",
+      "what-is-an-internship-certificate",
+      "how-to-issue-experience-letters"
     ]
   },
   {
@@ -4144,7 +4144,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an appointment letter?",
     "h1": "What is an appointment letter?",
     "metaTitle": "What is an appointment letter | Guide",
-    "metaDescription": "Practical guide to \"What is an appointment letter?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an appointment letter?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an appointment letter?",
       "hr faq",
@@ -4167,12 +4167,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
       "how-to-create-hr-documents",
       "can-ai-generate-hr-documents",
-      "what-should-an-offer-letter-include"
+      "what-should-an-offer-letter-include",
+      "what-is-an-internship-certificate",
+      "how-to-issue-experience-letters",
+      "what-payroll-information-is-required"
     ]
   },
   {
@@ -4182,7 +4182,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an experience letter?",
     "h1": "What is an experience letter?",
     "metaTitle": "What is an experience letter | Guide",
-    "metaDescription": "Practical guide to \"What is an experience letter?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is an experience letter?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an experience letter?",
       "hr faq",
@@ -4205,12 +4205,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
       "can-ai-generate-hr-documents",
-      "what-should-an-offer-letter-include"
+      "what-should-an-offer-letter-include",
+      "what-is-an-internship-certificate",
+      "how-to-issue-experience-letters",
+      "what-payroll-information-is-required",
+      "can-i-customize-hr-templates"
     ]
   },
   {
@@ -4220,7 +4220,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is a salary slip?",
     "h1": "What is a salary slip?",
     "metaTitle": "What is a salary slip | Guide",
-    "metaDescription": "Practical guide to \"What is a salary slip?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is a salary slip?\" covering compliant employee documentation, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is a salary slip?",
       "hr faq",
@@ -4243,12 +4243,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents",
-      "what-should-an-offer-letter-include"
+      "what-should-an-offer-letter-include",
+      "what-is-an-internship-certificate",
+      "how-to-issue-experience-letters",
+      "what-payroll-information-is-required",
+      "can-i-customize-hr-templates",
+      "can-i-add-company-logo-to-hr-documents"
     ]
   },
   {
@@ -4258,7 +4258,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I create HR documents?",
     "h1": "How do I create HR documents?",
     "metaTitle": "How do I create HR documents | Guide",
-    "metaDescription": "Practical guide to \"How do I create HR documents?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I create HR documents?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i create hr documents?",
       "hr faq",
@@ -4281,12 +4281,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "can-ai-generate-hr-documents",
-      "what-should-an-offer-letter-include"
+      "what-is-an-internship-certificate",
+      "how-to-issue-experience-letters",
+      "what-payroll-information-is-required",
+      "can-i-customize-hr-templates",
+      "can-i-add-company-logo-to-hr-documents",
+      "can-hr-documents-be-downloaded"
     ]
   },
   {
@@ -4296,7 +4296,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI generate HR documents?",
     "h1": "Can AI generate HR documents?",
     "metaTitle": "Can AI generate HR documents | Guide",
-    "metaDescription": "Practical guide to \"Can AI generate HR documents?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI generate HR documents?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "can ai generate hr documents?",
       "hr faq",
@@ -4319,12 +4319,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "what-should-an-offer-letter-include"
+      "how-to-issue-experience-letters",
+      "what-payroll-information-is-required",
+      "can-i-customize-hr-templates",
+      "can-i-add-company-logo-to-hr-documents",
+      "can-hr-documents-be-downloaded",
+      "best-hr-document-format"
     ]
   },
   {
@@ -4334,7 +4334,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What should an offer letter include?",
     "h1": "What should an offer letter include?",
     "metaTitle": "What should an offer letter include | Guide",
-    "metaDescription": "Practical guide to \"What should an offer letter include?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI temp",
+    "metaDescription": "Clear answer to \"What should an offer letter include?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what should an offer letter include?",
       "hr faq",
@@ -4357,12 +4357,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "what-payroll-information-is-required",
+      "can-i-customize-hr-templates",
+      "can-i-add-company-logo-to-hr-documents",
+      "can-hr-documents-be-downloaded",
+      "best-hr-document-format",
+      "are-hr-templates-free"
     ]
   },
   {
@@ -4372,7 +4372,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is an internship certificate?",
     "h1": "What is an internship certificate?",
     "metaTitle": "What is an internship certificate | Guide",
-    "metaDescription": "Practical guide to \"What is an internship certificate?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"What is an internship certificate?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what is an internship certificate?",
       "hr faq",
@@ -4395,12 +4395,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "can-i-customize-hr-templates",
+      "can-i-add-company-logo-to-hr-documents",
+      "can-hr-documents-be-downloaded",
+      "best-hr-document-format",
+      "are-hr-templates-free",
+      "what-is-an-offer-letter"
     ]
   },
   {
@@ -4410,7 +4410,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I issue experience letters?",
     "h1": "How do I issue experience letters?",
     "metaTitle": "How do I issue experience letters | Guide",
-    "metaDescription": "Practical guide to \"How do I issue experience letters?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"How do I issue experience letters?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i issue experience letters?",
       "hr faq",
@@ -4433,12 +4433,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-add-company-logo-to-hr-documents",
+      "can-hr-documents-be-downloaded",
+      "best-hr-document-format",
+      "are-hr-templates-free",
       "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "what-is-an-appointment-letter"
     ]
   },
   {
@@ -4448,7 +4448,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What payroll details are required?",
     "h1": "What payroll details are required?",
     "metaTitle": "What payroll details are required | Guide",
-    "metaDescription": "Practical guide to \"What payroll details are required?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templa",
+    "metaDescription": "Clear answer to \"What payroll details are required?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what payroll details are required?",
       "hr faq",
@@ -4471,12 +4471,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-hr-documents-be-downloaded",
+      "best-hr-document-format",
+      "are-hr-templates-free",
       "what-is-an-offer-letter",
       "what-is-an-appointment-letter",
-      "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "what-is-an-experience-letter"
     ]
   },
   {
@@ -4486,7 +4486,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I customize HR templates?",
     "h1": "Can I customize HR templates?",
     "metaTitle": "Can I customize HR templates | Guide",
-    "metaDescription": "Practical guide to \"Can I customize HR templates?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I customize HR templates?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i customize hr templates?",
       "hr faq",
@@ -4509,12 +4509,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "best-hr-document-format",
+      "are-hr-templates-free",
       "what-is-an-offer-letter",
       "what-is-an-appointment-letter",
       "what-is-an-experience-letter",
-      "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "what-is-a-salary-slip"
     ]
   },
   {
@@ -4524,7 +4524,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I add a logo to HR letters?",
     "h1": "Can I add a logo to HR letters?",
     "metaTitle": "Can I add a logo to HR letters | Guide",
-    "metaDescription": "Practical guide to \"Can I add a logo to HR letters?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"Can I add a logo to HR letters?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i add a logo to hr letters?",
       "hr faq",
@@ -4547,12 +4547,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "are-hr-templates-free",
       "what-is-an-offer-letter",
       "what-is-an-appointment-letter",
       "what-is-an-experience-letter",
       "what-is-a-salary-slip",
-      "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "how-to-create-hr-documents"
     ]
   },
   {
@@ -4562,7 +4562,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can HR documents be downloaded?",
     "h1": "Can HR documents be downloaded?",
     "metaTitle": "Can HR documents be downloaded | Guide",
-    "metaDescription": "Practical guide to \"Can HR documents be downloaded?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"Can HR documents be downloaded?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "can hr documents be downloaded?",
       "hr faq",
@@ -4600,7 +4600,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What's the best HR document format?",
     "h1": "What's the best HR document format?",
     "metaTitle": "What's the best HR document format | Guide",
-    "metaDescription": "Practical guide to \"What's the best HR document format?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templ",
+    "metaDescription": "Clear answer to \"What's the best HR document format?\" covering compliant employee documentation, key checklists, and free Templix AI templates.",
     "keywords": [
       "what's the best hr document format?",
       "hr faq",
@@ -4623,12 +4623,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
       "what-is-an-appointment-letter",
       "what-is-an-experience-letter",
       "what-is-a-salary-slip",
       "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "can-ai-generate-hr-documents",
+      "what-should-an-offer-letter-include"
     ]
   },
   {
@@ -4638,7 +4638,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Are HR templates free?",
     "h1": "Are HR templates free?",
     "metaTitle": "Are HR templates free | Guide",
-    "metaDescription": "Practical guide to \"Are HR templates free?\" covering compliant employee documentation, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Are HR templates free?\" covering compliant employee documentation, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "are hr templates free?",
       "hr faq",
@@ -4661,12 +4661,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-an-offer-letter",
-      "what-is-an-appointment-letter",
       "what-is-an-experience-letter",
       "what-is-a-salary-slip",
       "how-to-create-hr-documents",
-      "can-ai-generate-hr-documents"
+      "can-ai-generate-hr-documents",
+      "what-should-an-offer-letter-include",
+      "what-is-an-internship-certificate"
     ]
   },
   {
@@ -4676,7 +4676,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I edit PDF files?",
     "h1": "How do I edit PDF files?",
     "metaTitle": "How do I edit PDF files | Guide",
-    "metaDescription": "Practical guide to \"How do I edit PDF files?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I edit PDF files?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i edit pdf files?",
       "pdf faq",
@@ -4699,12 +4699,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
       "how-to-convert-pdf-to-word",
       "how-to-convert-word-to-pdf",
-      "can-ai-summarize-pdfs"
+      "can-ai-summarize-pdfs",
+      "is-my-pdf-secure",
+      "can-i-edit-pdfs-online",
+      "what-is-ocr"
     ]
   },
   {
@@ -4714,7 +4714,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I merge PDFs?",
     "h1": "How do I merge PDFs?",
     "metaTitle": "How do I merge PDFs | Guide",
-    "metaDescription": "Practical guide to \"How do I merge PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I merge PDFs?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i merge pdfs?",
       "pdf faq",
@@ -4737,12 +4737,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
       "how-to-convert-word-to-pdf",
-      "can-ai-summarize-pdfs"
+      "can-ai-summarize-pdfs",
+      "is-my-pdf-secure",
+      "can-i-edit-pdfs-online",
+      "what-is-ocr",
+      "can-i-sign-pdfs"
     ]
   },
   {
@@ -4752,7 +4752,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I split PDFs?",
     "h1": "How do I split PDFs?",
     "metaTitle": "How do I split PDFs | Guide",
-    "metaDescription": "Practical guide to \"How do I split PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I split PDFs?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i split pdfs?",
       "pdf faq",
@@ -4775,12 +4775,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf",
-      "can-ai-summarize-pdfs"
+      "can-ai-summarize-pdfs",
+      "is-my-pdf-secure",
+      "can-i-edit-pdfs-online",
+      "what-is-ocr",
+      "can-i-sign-pdfs",
+      "can-i-password-protect-pdfs"
     ]
   },
   {
@@ -4790,7 +4790,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I compress PDFs?",
     "h1": "How do I compress PDFs?",
     "metaTitle": "How do I compress PDFs | Guide",
-    "metaDescription": "Practical guide to \"How do I compress PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I compress PDFs?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i compress pdfs?",
       "pdf faq",
@@ -4813,12 +4813,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf",
-      "can-ai-summarize-pdfs"
+      "is-my-pdf-secure",
+      "can-i-edit-pdfs-online",
+      "what-is-ocr",
+      "can-i-sign-pdfs",
+      "can-i-password-protect-pdfs",
+      "best-pdf-editor"
     ]
   },
   {
@@ -4828,7 +4828,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I convert PDF to Word?",
     "h1": "How do I convert PDF to Word?",
     "metaTitle": "How do I convert PDF to Word | Guide",
-    "metaDescription": "Practical guide to \"How do I convert PDF to Word?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI template",
+    "metaDescription": "Clear answer to \"How do I convert PDF to Word?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i convert pdf to word?",
       "pdf faq",
@@ -4851,12 +4851,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-word-to-pdf",
-      "can-ai-summarize-pdfs"
+      "can-i-edit-pdfs-online",
+      "what-is-ocr",
+      "can-i-sign-pdfs",
+      "can-i-password-protect-pdfs",
+      "best-pdf-editor",
+      "can-i-remove-pdf-pages"
     ]
   },
   {
@@ -4866,7 +4866,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I convert Word to PDF?",
     "h1": "How do I convert Word to PDF?",
     "metaTitle": "How do I convert Word to PDF | Guide",
-    "metaDescription": "Practical guide to \"How do I convert Word to PDF?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI template",
+    "metaDescription": "Clear answer to \"How do I convert Word to PDF?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "how do i convert word to pdf?",
       "pdf faq",
@@ -4889,12 +4889,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "can-ai-summarize-pdfs"
+      "what-is-ocr",
+      "can-i-sign-pdfs",
+      "can-i-password-protect-pdfs",
+      "best-pdf-editor",
+      "can-i-remove-pdf-pages",
+      "are-pdf-tools-free"
     ]
   },
   {
@@ -4904,7 +4904,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI summarize PDFs?",
     "h1": "Can AI summarize PDFs?",
     "metaTitle": "Can AI summarize PDFs | Guide",
-    "metaDescription": "Practical guide to \"Can AI summarize PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI summarize PDFs?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can ai summarize pdfs?",
       "pdf faq",
@@ -4927,12 +4927,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "can-i-sign-pdfs",
+      "can-i-password-protect-pdfs",
+      "best-pdf-editor",
+      "can-i-remove-pdf-pages",
+      "are-pdf-tools-free",
+      "how-to-edit-pdf-files"
     ]
   },
   {
@@ -4942,7 +4942,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is my PDF secure?",
     "h1": "Is my PDF secure?",
     "metaTitle": "Is my PDF secure | Guide",
-    "metaDescription": "Practical guide to \"Is my PDF secure?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is my PDF secure?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is my pdf secure?",
       "pdf faq",
@@ -4965,12 +4965,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-password-protect-pdfs",
+      "best-pdf-editor",
+      "can-i-remove-pdf-pages",
+      "are-pdf-tools-free",
       "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-merge-pdfs"
     ]
   },
   {
@@ -4980,7 +4980,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I edit PDFs online?",
     "h1": "Can I edit PDFs online?",
     "metaTitle": "Can I edit PDFs online | Guide",
-    "metaDescription": "Practical guide to \"Can I edit PDFs online?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I edit PDFs online?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i edit pdfs online?",
       "pdf faq",
@@ -5003,12 +5003,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "best-pdf-editor",
+      "can-i-remove-pdf-pages",
+      "are-pdf-tools-free",
       "how-to-edit-pdf-files",
       "how-to-merge-pdfs",
-      "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-split-pdfs"
     ]
   },
   {
@@ -5018,7 +5018,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is OCR?",
     "h1": "What is OCR?",
     "metaTitle": "What is OCR | Guide",
-    "metaDescription": "Practical guide to \"What is OCR?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is OCR?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is ocr?",
       "pdf faq",
@@ -5041,12 +5041,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-remove-pdf-pages",
+      "are-pdf-tools-free",
       "how-to-edit-pdf-files",
       "how-to-merge-pdfs",
       "how-to-split-pdfs",
-      "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-compress-pdfs"
     ]
   },
   {
@@ -5056,7 +5056,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I sign PDFs?",
     "h1": "Can I sign PDFs?",
     "metaTitle": "Can I sign PDFs | Guide",
-    "metaDescription": "Practical guide to \"Can I sign PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I sign PDFs?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can i sign pdfs?",
       "pdf faq",
@@ -5079,12 +5079,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "are-pdf-tools-free",
       "how-to-edit-pdf-files",
       "how-to-merge-pdfs",
       "how-to-split-pdfs",
       "how-to-compress-pdfs",
-      "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-convert-pdf-to-word"
     ]
   },
   {
@@ -5094,7 +5094,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I password-protect PDFs?",
     "h1": "Can I password-protect PDFs?",
     "metaTitle": "Can I password-protect PDFs | Guide",
-    "metaDescription": "Practical guide to \"Can I password-protect PDFs?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"Can I password-protect PDFs?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i password-protect pdfs?",
       "pdf faq",
@@ -5132,7 +5132,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What's the best PDF editor?",
     "h1": "What's the best PDF editor?",
     "metaTitle": "What's the best PDF editor | Guide",
-    "metaDescription": "Practical guide to \"What's the best PDF editor?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What's the best PDF editor?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "what's the best pdf editor?",
       "pdf faq",
@@ -5155,12 +5155,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
       "how-to-merge-pdfs",
       "how-to-split-pdfs",
       "how-to-compress-pdfs",
       "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-convert-word-to-pdf",
+      "can-ai-summarize-pdfs"
     ]
   },
   {
@@ -5170,7 +5170,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I remove PDF pages?",
     "h1": "Can I remove PDF pages?",
     "metaTitle": "Can I remove PDF pages | Guide",
-    "metaDescription": "Practical guide to \"Can I remove PDF pages?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I remove PDF pages?\" covering privacy-first browser pdf utilities, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i remove pdf pages?",
       "pdf faq",
@@ -5193,12 +5193,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
       "how-to-split-pdfs",
       "how-to-compress-pdfs",
       "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-convert-word-to-pdf",
+      "can-ai-summarize-pdfs",
+      "is-my-pdf-secure"
     ]
   },
   {
@@ -5208,7 +5208,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Are PDF tools free?",
     "h1": "Are PDF tools free?",
     "metaTitle": "Are PDF tools free | Guide",
-    "metaDescription": "Practical guide to \"Are PDF tools free?\" covering privacy-first browser pdf utilities, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Are PDF tools free?\" covering privacy-first browser pdf utilities, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "are pdf tools free?",
       "pdf faq",
@@ -5231,12 +5231,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "how-to-edit-pdf-files",
-      "how-to-merge-pdfs",
-      "how-to-split-pdfs",
       "how-to-compress-pdfs",
       "how-to-convert-pdf-to-word",
-      "how-to-convert-word-to-pdf"
+      "how-to-convert-word-to-pdf",
+      "can-ai-summarize-pdfs",
+      "is-my-pdf-secure",
+      "can-i-edit-pdfs-online"
     ]
   },
   {
@@ -5246,7 +5246,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What is Templix AI?",
     "h1": "What is Templix AI?",
     "metaTitle": "What is Templix AI | Guide",
-    "metaDescription": "Practical guide to \"What is Templix AI?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What is Templix AI?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "what is templix ai?",
       "ai-tools faq",
@@ -5269,12 +5269,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "how-do-i-contact-support",
+      "what-makes-templix-ai-different",
+      "why-should-i-choose-templix-ai",
       "how-does-templix-ai-work",
       "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate",
-      "can-ai-create-business-documents"
+      "what-ai-models-does-templix-ai-use"
     ]
   },
   {
@@ -5284,7 +5284,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How does Templix AI work?",
     "h1": "How does Templix AI work?",
     "metaTitle": "How does Templix AI work | Guide",
-    "metaDescription": "Practical guide to \"How does Templix AI work?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How does Templix AI work?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how does templix ai work?",
       "ai-tools faq",
@@ -5307,12 +5307,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "what-makes-templix-ai-different",
+      "why-should-i-choose-templix-ai",
       "what-is-templix-ai",
       "is-templix-ai-free",
       "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate",
-      "can-ai-create-business-documents"
+      "can-ai-generate-documents"
     ]
   },
   {
@@ -5322,7 +5322,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is Templix AI free?",
     "h1": "Is Templix AI free?",
     "metaTitle": "Is Templix AI free | Guide",
-    "metaDescription": "Practical guide to \"Is Templix AI free?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is Templix AI free?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is templix ai free?",
       "ai-tools faq",
@@ -5345,12 +5345,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "why-should-i-choose-templix-ai",
       "what-is-templix-ai",
       "how-does-templix-ai-work",
       "what-ai-models-does-templix-ai-use",
       "can-ai-generate-documents",
-      "is-ai-writing-accurate",
-      "can-ai-create-business-documents"
+      "is-ai-writing-accurate"
     ]
   },
   {
@@ -5360,7 +5360,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What AI models power Templix AI?",
     "h1": "What AI models power Templix AI?",
     "metaTitle": "What AI models power Templix AI | Guide",
-    "metaDescription": "Practical guide to \"What AI models power Templix AI?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What AI models power Templix AI?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "what ai models power templix ai?",
       "ai-tools faq",
@@ -5398,7 +5398,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI generate documents?",
     "h1": "Can AI generate documents?",
     "metaTitle": "Can AI generate documents | Guide",
-    "metaDescription": "Practical guide to \"Can AI generate documents?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI generate documents?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can ai generate documents?",
       "ai-tools faq",
@@ -5421,12 +5421,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
       "how-does-templix-ai-work",
       "is-templix-ai-free",
       "what-ai-models-does-templix-ai-use",
       "is-ai-writing-accurate",
-      "can-ai-create-business-documents"
+      "can-ai-create-business-documents",
+      "is-my-data-secure"
     ]
   },
   {
@@ -5436,7 +5436,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is AI writing accurate?",
     "h1": "Is AI writing accurate?",
     "metaTitle": "Is AI writing accurate | Guide",
-    "metaDescription": "Practical guide to \"Is AI writing accurate?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is AI writing accurate?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is ai writing accurate?",
       "ai-tools faq",
@@ -5459,12 +5459,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
       "is-templix-ai-free",
       "what-ai-models-does-templix-ai-use",
       "can-ai-generate-documents",
-      "can-ai-create-business-documents"
+      "can-ai-create-business-documents",
+      "is-my-data-secure",
+      "can-i-export-documents"
     ]
   },
   {
@@ -5474,7 +5474,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can AI draft business documents?",
     "h1": "Can AI draft business documents?",
     "metaTitle": "Can AI draft business documents | Guide",
-    "metaDescription": "Practical guide to \"Can AI draft business documents?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can AI draft business documents?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "can ai draft business documents?",
       "ai-tools faq",
@@ -5497,12 +5497,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
       "what-ai-models-does-templix-ai-use",
       "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "is-ai-writing-accurate",
+      "is-my-data-secure",
+      "can-i-export-documents",
+      "does-templix-ai-support-pdf"
     ]
   },
   {
@@ -5512,7 +5512,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Is my data secure?",
     "h1": "Is my data secure?",
     "metaTitle": "Is my data secure | Guide",
-    "metaDescription": "Practical guide to \"Is my data secure?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Is my data secure?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "is my data secure?",
       "ai-tools faq",
@@ -5535,12 +5535,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
       "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "is-ai-writing-accurate",
+      "can-ai-create-business-documents",
+      "can-i-export-documents",
+      "does-templix-ai-support-pdf",
+      "can-i-collaborate-with-others"
     ]
   },
   {
@@ -5550,7 +5550,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I export documents?",
     "h1": "Can I export documents?",
     "metaTitle": "Can I export documents | Guide",
-    "metaDescription": "Practical guide to \"Can I export documents?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I export documents?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can i export documents?",
       "ai-tools faq",
@@ -5573,12 +5573,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "is-ai-writing-accurate",
+      "can-ai-create-business-documents",
+      "is-my-data-secure",
+      "does-templix-ai-support-pdf",
+      "can-i-collaborate-with-others",
+      "does-templix-ai-support-multiple-languages"
     ]
   },
   {
@@ -5588,7 +5588,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Does Templix AI support PDF?",
     "h1": "Does Templix AI support PDF?",
     "metaTitle": "Does Templix AI support PDF | Guide",
-    "metaDescription": "Practical guide to \"Does Templix AI support PDF?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Does Templix AI support PDF?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "does templix ai support pdf?",
       "ai-tools faq",
@@ -5611,12 +5611,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "can-ai-create-business-documents",
+      "is-my-data-secure",
+      "can-i-export-documents",
+      "can-i-collaborate-with-others",
+      "does-templix-ai-support-multiple-languages",
+      "can-i-edit-ai-generated-content"
     ]
   },
   {
@@ -5626,7 +5626,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can teams collaborate on docs?",
     "h1": "Can teams collaborate on docs?",
     "metaTitle": "Can teams collaborate on docs | Guide",
-    "metaDescription": "Practical guide to \"Can teams collaborate on docs?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can teams collaborate on docs?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "can teams collaborate on docs?",
       "ai-tools faq",
@@ -5649,12 +5649,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "is-my-data-secure",
+      "can-i-export-documents",
+      "does-templix-ai-support-pdf",
+      "does-templix-ai-support-multiple-languages",
+      "can-i-edit-ai-generated-content",
+      "how-fast-does-ai-generate-documents"
     ]
   },
   {
@@ -5664,7 +5664,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What languages are supported?",
     "h1": "What languages are supported?",
     "metaTitle": "What languages are supported | Guide",
-    "metaDescription": "Practical guide to \"What languages are supported?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What languages are supported?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "what languages are supported?",
       "ai-tools faq",
@@ -5687,12 +5687,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "can-i-export-documents",
+      "does-templix-ai-support-pdf",
+      "can-i-collaborate-with-others",
+      "can-i-edit-ai-generated-content",
+      "how-fast-does-ai-generate-documents",
+      "can-i-use-templix-ai-for-business"
     ]
   },
   {
@@ -5702,7 +5702,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I edit AI-generated text?",
     "h1": "Can I edit AI-generated text?",
     "metaTitle": "Can I edit AI-generated text | Guide",
-    "metaDescription": "Practical guide to \"Can I edit AI-generated text?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I edit AI-generated text?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "can i edit ai-generated text?",
       "ai-tools faq",
@@ -5725,12 +5725,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "does-templix-ai-support-pdf",
+      "can-i-collaborate-with-others",
+      "does-templix-ai-support-multiple-languages",
+      "how-fast-does-ai-generate-documents",
+      "can-i-use-templix-ai-for-business",
+      "does-templix-ai-work-on-mobile"
     ]
   },
   {
@@ -5740,7 +5740,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How fast does AI generate drafts?",
     "h1": "How fast does AI generate drafts?",
     "metaTitle": "How fast does AI generate drafts | Guide",
-    "metaDescription": "Practical guide to \"How fast does AI generate drafts?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates",
+    "metaDescription": "Clear answer to \"How fast does AI generate drafts?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "how fast does ai generate drafts?",
       "ai-tools faq",
@@ -5763,12 +5763,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "can-i-collaborate-with-others",
+      "does-templix-ai-support-multiple-languages",
+      "can-i-edit-ai-generated-content",
+      "can-i-use-templix-ai-for-business",
+      "does-templix-ai-work-on-mobile",
+      "can-i-save-my-documents"
     ]
   },
   {
@@ -5778,7 +5778,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can businesses use Templix AI?",
     "h1": "Can businesses use Templix AI?",
     "metaTitle": "Can businesses use Templix AI | Guide",
-    "metaDescription": "Practical guide to \"Can businesses use Templix AI?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can businesses use Templix AI?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "can businesses use templix ai?",
       "ai-tools faq",
@@ -5801,12 +5801,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "does-templix-ai-support-multiple-languages",
+      "can-i-edit-ai-generated-content",
+      "how-fast-does-ai-generate-documents",
+      "does-templix-ai-work-on-mobile",
+      "can-i-save-my-documents",
+      "how-do-i-contact-support"
     ]
   },
   {
@@ -5816,7 +5816,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Does Templix AI work on mobile?",
     "h1": "Does Templix AI work on mobile?",
     "metaTitle": "Does Templix AI work on mobile | Guide",
-    "metaDescription": "Practical guide to \"Does Templix AI work on mobile?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Does Templix AI work on mobile?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "does templix ai work on mobile?",
       "ai-tools faq",
@@ -5839,12 +5839,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "can-i-edit-ai-generated-content",
+      "how-fast-does-ai-generate-documents",
+      "can-i-use-templix-ai-for-business",
+      "can-i-save-my-documents",
+      "how-do-i-contact-support",
+      "what-makes-templix-ai-different"
     ]
   },
   {
@@ -5854,7 +5854,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Can I save my documents?",
     "h1": "Can I save my documents?",
     "metaTitle": "Can I save my documents | Guide",
-    "metaDescription": "Practical guide to \"Can I save my documents?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Can I save my documents?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "can i save my documents?",
       "ai-tools faq",
@@ -5877,12 +5877,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "how-fast-does-ai-generate-documents",
+      "can-i-use-templix-ai-for-business",
+      "does-templix-ai-work-on-mobile",
+      "how-do-i-contact-support",
+      "what-makes-templix-ai-different",
+      "why-should-i-choose-templix-ai"
     ]
   },
   {
@@ -5892,7 +5892,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "How do I contact support?",
     "h1": "How do I contact support?",
     "metaTitle": "How do I contact support | Guide",
-    "metaDescription": "Practical guide to \"How do I contact support?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"How do I contact support?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "how do i contact support?",
       "ai-tools faq",
@@ -5915,12 +5915,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
-      "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "can-i-use-templix-ai-for-business",
+      "does-templix-ai-work-on-mobile",
+      "can-i-save-my-documents",
+      "what-makes-templix-ai-different",
+      "why-should-i-choose-templix-ai",
+      "what-is-templix-ai"
     ]
   },
   {
@@ -5930,7 +5930,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "What makes Templix AI different?",
     "h1": "What makes Templix AI different?",
     "metaTitle": "What makes Templix AI different | Guide",
-    "metaDescription": "Practical guide to \"What makes Templix AI different?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"What makes Templix AI different?\" covering structured drafting & accuracy, key checklists, and free Templix AI templates.",
     "keywords": [
       "what makes templix ai different?",
       "ai-tools faq",
@@ -5953,12 +5953,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "does-templix-ai-work-on-mobile",
+      "can-i-save-my-documents",
+      "how-do-i-contact-support",
+      "why-should-i-choose-templix-ai",
       "what-is-templix-ai",
-      "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "how-does-templix-ai-work"
     ]
   },
   {
@@ -5968,7 +5968,7 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
     "question": "Why choose Templix AI?",
     "h1": "Why choose Templix AI?",
     "metaTitle": "Why choose Templix AI | Guide",
-    "metaDescription": "Practical guide to \"Why choose Templix AI?\" covering structured drafting & accuracy, key checklists, common mistakes, and free Templix AI templates.",
+    "metaDescription": "Clear answer to \"Why choose Templix AI?\" covering structured drafting & accuracy, practical checklists, common mistakes, and free Templix AI templates.",
     "keywords": [
       "why choose templix ai?",
       "ai-tools faq",
@@ -5991,12 +5991,12 @@ export const INDIVIDUAL_FAQS: IndividualFAQ[] = [
       }
     ],
     "relatedFaqSlugs": [
+      "can-i-save-my-documents",
+      "how-do-i-contact-support",
+      "what-makes-templix-ai-different",
       "what-is-templix-ai",
       "how-does-templix-ai-work",
-      "is-templix-ai-free",
-      "what-ai-models-does-templix-ai-use",
-      "can-ai-generate-documents",
-      "is-ai-writing-accurate"
+      "is-templix-ai-free"
     ]
   }
 ];

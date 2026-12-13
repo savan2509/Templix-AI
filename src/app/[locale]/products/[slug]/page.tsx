@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { getProduct, PRODUCTS_DATA } from "@/data/products";
 import { CATEGORY_HUBS } from "@/data/categories";
 import { getProfessionsByCategory } from "@/features/templates/profession-content";
+import { getRelatedTemplates } from "@/lib/seo/internal-linking";
+import { normalizeLocaleHref } from "@/lib/seo/href";
 import { SEOEngine } from "@/services/seo";
 import Schema from "@/components/seo/Schema";
 import { siteConfig } from "@/config/site";
@@ -58,13 +60,26 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
   const canonicalUrl = `${siteConfig.url}/${locale}/products/${product.slug}`;
 
-  // Fetch relevant role and industry variants for this product's category
+  // Fetch relevant role and industry variants plus up to 6 category templates
   const roleVariants = getProfessionsByCategory(product.categorySlug);
   const categoryHubSlug = CATEGORY_HUBS.some((h) => h.slug === product.categorySlug)
     ? product.categorySlug
     : CATEGORY_HUBS.some((h) => h.slug === product.categorySlug.replace(/s$/, ""))
     ? product.categorySlug.replace(/s$/, "")
     : "invoice";
+  const effectiveCatForTemplates = ["invoices", "resumes", "contracts", "proposals", "letters", "reports", "business-plans", "quotations"].includes(product.categorySlug)
+    ? product.categorySlug
+    : "invoices";
+  const dynamicTemplates = getRelatedTemplates(product.slug, effectiveCatForTemplates, 6).map((rt) => ({
+    name: rt.title,
+    href: rt.href,
+  }));
+  const combinedTemplates = [
+    ...(product.relatedTemplates ?? []).map((t) => ({ name: t.name, href: normalizeLocaleHref(t.href, locale) })),
+    ...dynamicTemplates.map((t) => ({ name: t.name, href: normalizeLocaleHref(t.href, locale) })),
+  ]
+    .filter((item, idx, arr) => arr.findIndex((x) => x.href === item.href) === idx)
+    .slice(0, 6);
   const launchTarget = product.launchHref
     ? `/${locale}${product.launchHref}`
     : product.toolSlug
@@ -239,20 +254,20 @@ export default async function ProductDetailPage({ params }: PageProps) {
           )}
 
           {/* Related Templates */}
-          {product.relatedTemplates && product.relatedTemplates.length > 0 && (
+          {combinedTemplates.length > 0 && (
             <section className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-8 space-y-4 shadow-sm">
               <h2 className="text-xl font-bold text-zinc-900 dark:text-white">
                 Featured Document Templates for {product.title}
               </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {product.relatedTemplates.map((t, i) => (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {combinedTemplates.map((t) => (
                   <Link
-                    key={i}
-                    href={`/${locale}${t.href}`}
-                    className="p-3.5 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-xs font-bold text-zinc-800 dark:text-zinc-200 hover:border-blue-500 hover:text-blue-600 transition-all flex items-center justify-between"
+                    key={t.href}
+                    href={t.href}
+                    className="p-3.5 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-xs font-bold text-zinc-800 dark:text-zinc-200 hover:border-blue-500 hover:text-blue-600 transition-all flex items-center justify-between gap-2"
                   >
-                    <span>{t.name}</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-blue-600" />
+                    <span className="truncate">{t.name}</span>
+                    <ArrowRight className="h-3.5 w-3.5 text-blue-600 shrink-0" />
                   </Link>
                 ))}
               </div>

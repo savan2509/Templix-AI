@@ -372,7 +372,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href={`/${locale}/industries`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
-                  Industry Templates (6)
+                  Industry Templates (12)
                 </Link>
               </li>
               <li>
@@ -387,7 +387,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href={`/${locale}/category`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
-                  Category Hubs (9)
+                  Category Hubs (11)
                 </Link>
               </li>
 

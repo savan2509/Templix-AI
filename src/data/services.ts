@@ -25,7 +25,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "ai-document-generation",
     title: "AI Document Generation Service",
-    metaTitle: "AI Document Generation Service | Automated Business Documents | Templix AI",
+    metaTitle: "AI Document Generation Service (PDF & Word) | Templix AI",
     description: "Automate your business document creation with Templix AI's document generation service. Create invoices, contracts, proposals, and resumes instantly.",
     metaDescription: "Generate professional business documents using Templix AI's automated document generation service. Customize templates online with AI and export to PDF or Word.",
     primaryKeyword: "AI document generation service",
@@ -35,7 +35,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ctaText: "Generate Documents Now",
     introText: "Templix AI's Document Generation Service combines structured HRXML/e-invoice standards with real-time browser rendering. Whether you need financial invoices, commercial agreements, client proposals, or ATS resumes, our platform generates publication-ready PDF and Word files from customizable browser workspaces.",
     whyChooseUs: [
-      { title: "Browser-Local Privacy", desc: "All text rendering and PDF generation happens directly in your browser. Drafts are never saved on external servers.", icon: "ShieldCheck" },
+      { title: "Browser-First Privacy", desc: "All preview rendering runs directly in your browser. Saved workspace drafts remain isolated inside your private account.", icon: "ShieldCheck" },
       { title: "Smart AI Rewriting", desc: "Built-in LLM assistance lets you polish tone, check grammar, and translate content in real time.", icon: "Sparkles" },
       { title: "Multi-Format Export", desc: "Download high-resolution PDFs or fully editable Microsoft Word (.docx) documents with one click.", icon: "Download" },
       { title: "Zero Subscription Fees", desc: "Enjoy 100% free document creation with no hidden charges, mandatory credits, or trial period caps.", icon: "Zap" },
@@ -47,7 +47,7 @@ export const SERVICES_DATA: ServiceData[] = [
       { title: "Instant PDF Compilation", desc: "Client-side PDF compilation renders pixel-perfect documents ready for instant printing or emailing.", icon: "FileText" },
     ],
     howItWorks: [
-      { step: 1, title: "Select Document Type", desc: "Choose from 530+ templates spanning invoices, resumes, contracts, proposals, reports, and letters." },
+      { step: 1, title: "Select Document Type", desc: "Choose from 600+ templates spanning invoices, resumes, contracts, proposals, reports, and letters." },
       { step: 2, title: "Customize & Fill Details", desc: "Use fill-in prompts or edit text directly in the interactive rich-text browser editor." },
       { step: 3, title: "Enhance with AI", desc: "Use the AI assistant to refine tone, check grammar, or summarize section points." },
       { step: 4, title: "Export to PDF / Word", desc: "Download print-ready PDF or editable Word (.docx) files instantly with zero watermark." },
@@ -65,7 +65,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     faqs: [
       { question: "Is this document generation service free to use?", answer: "Yes! Preview templates and run AI drafting tools online for free, then sign in to your workspace to save drafts and export PDF/DOCX files with no subscription or credit card required." },
-      { question: "Are my document drafts private and secure?", answer: "Yes. Templix AI runs client-side document processing directly in your browser. Confidential figures and personal data are never stored on external databases." },
+      { question: "Are my document drafts private and secure?", answer: "Yes. Template previews run directly in your browser, and when you sign in to save documents, your drafts stay isolated inside your private workspace." },
       { question: "Can I export documents to Microsoft Word?", answer: "Yes, every generated document can be exported as a fully formatted Microsoft Word (.docx) or vector PDF file." },
     ],
     relatedServices: [
@@ -85,7 +85,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "resume-writing-service",
     title: "Resume Writing Service",
-    metaTitle: "Professional Resume Writing Service | ATS-Friendly AI Resume | Templix AI",
+    metaTitle: "AI Resume Writing Service | ATS-Friendly CVs | Templix AI",
     description: "Create ATS-friendly resumes with Templix AI. Our AI-powered resume writing service helps students, professionals, and job seekers build modern resumes in minutes.",
     metaDescription: "Create ATS-friendly resumes online with Templix AI's resume writing service. Built-in ATS checker, AI bullet point enhancer, and PDF/Word exports.",
     primaryKeyword: "resume writing service",
@@ -144,7 +144,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "invoice-creation-service",
     title: "Invoice Creation Service",
-    metaTitle: "Automated Invoice Creation Service | GST & Business Invoicing | Templix AI",
+    metaTitle: "Invoice Creation Service | GST & Tax Billing | Templix AI",
     description: "Issue professional GST, VAT, and freelance invoices with Templix AI's invoice creation service. Auto-calculate tax, track due dates, and export PDF.",
     metaDescription: "Generate itemized invoices online with Templix AI's automated invoice creation service. Calculate GST/VAT taxes, add payment links, and export PDF.",
     primaryKeyword: "invoice creation service",
@@ -185,7 +185,7 @@ export const SERVICES_DATA: ServiceData[] = [
     faqs: [
       { question: "Does the invoice creation service calculate taxes automatically?", answer: "Yes! Simply enter line items and select your tax rate (e.g. 18% GST or 20% VAT) — sub-totals and grand totals calculate instantly." },
       { question: "Can I add my business logo to the invoice?", answer: "Yes, you can upload your company logo, select brand colors, and add custom signature fields." },
-      { question: "Is my financial data stored on your servers?", answer: "No. Invoice compilation operates client-side in your browser for 100% financial data privacy." },
+      { question: "Is my financial data stored on your servers?", answer: "Invoice previews run locally in your browser; saved account drafts stay private to your workspace so you can delete them anytime." },
     ],
     relatedServices: [
       { name: "Business Proposal Service", href: "/services/business-proposal-service" },
@@ -262,7 +262,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "contract-drafting-service",
     title: "Contract Drafting Service",
-    metaTitle: "Contract Drafting Service | Legal & Service Agreements | Templix AI",
+    metaTitle: "Contract Drafting Service | NDAs & Agreements | Templix AI",
     description: "Draft legally binding contracts, NDAs, and service agreements with Templix AI's contract drafting service. Customizable terms and PDF export.",
     metaDescription: "Generate professional service contracts and NDAs with Templix AI's contract drafting service. Add payment terms, liability caps, and digital sign-off lines.",
     primaryKeyword: "contract drafting service",
@@ -321,7 +321,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "cover-letter-writing-service",
     title: "Cover Letter Writing Service",
-    metaTitle: "AI Cover Letter Writing Service | Job Application Letters | Templix AI",
+    metaTitle: "AI Cover Letter Writing Service | PDF & Word | Templix AI",
     description: "Draft targeted job cover letters with Templix AI's cover letter writing service. Match job descriptions, highlight achievements, and export PDF.",
     metaDescription: "Write persuasive cover letters online with Templix AI's cover letter writing service. Match keywords from job descriptions and export to PDF/Word.",
     primaryKeyword: "cover letter writing service",
@@ -380,7 +380,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "hr-document-service",
     title: "HR Document Service",
-    metaTitle: "HR Document Creation Service | Offer & Experience Letters | Templix AI",
+    metaTitle: "HR Document Service | Offer & Experience Letters | Templix AI",
     description: "Streamline workplace documentation with Templix AI's HR document service. Generate offer letters, appointment letters, and experience certificates.",
     metaDescription: "Create workplace HR documents online with Templix AI's HR document service. Offer letters, experience certificates, and resignation acceptance forms.",
     primaryKeyword: "HR document service",
@@ -479,7 +479,7 @@ export const SERVICES_DATA: ServiceData[] = [
     ],
     faqs: [
       { question: "Does the PDF service add watermarks to exported files?", answer: "No! All PDF downloads generated on Templix AI are 100% free of watermarks or forced platform logos." },
-      { question: "Are my PDF document files saved on remote servers?", answer: "No. PDF rendering executes locally inside your web browser engine. Drafts are never stored or logged on external servers." },
+      { question: "Are my PDF document files saved on remote servers?", answer: "PDF rendering runs locally inside your browser engine; files are saved remotely only if you choose to store a draft inside your signed-in workspace." },
       { question: "Can I convert or export my PDF text to Microsoft Word?", answer: "Yes! Every template supports dual export: PDF and editable Word (.docx) formats." },
     ],
     relatedServices: [
@@ -498,7 +498,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "business-document-service",
     title: "Business Document Service",
-    metaTitle: "Commercial Business Document Service | Reports & Proposals | Templix AI",
+    metaTitle: "Business Document Service | Reports & Quotes | Templix AI",
     description: "Generate corporate business reports, quotations, proposals, and statements with Templix AI's business document service. Free PDF/DOCX downloads.",
     metaDescription: "Create professional corporate business documents online with Templix AI's business document service. Business reports, price quotes, and PDF downloads.",
     primaryKeyword: "business document service",
@@ -617,7 +617,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "ai-document-editing",
     title: "AI Document Editing & Rewriting Service",
-    metaTitle: "Free AI Document Editor & Rewriter | Edit Contracts & Proposals | Templix AI",
+    metaTitle: "Free AI Document Editor | Polish PDF & Word | Templix AI",
     description: "Edit, rephrase, and polish documents online with Templix AI's AI document editing service. Enhance tone, fix grammar, and format contracts.",
     metaDescription: "Rewrite and polish business documents with Templix AI's free AI document editing service. Adjust tone, simplify legal terms, and export clean PDF/Word files.",
     primaryKeyword: "AI document editing",
@@ -676,7 +676,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "free-invoice-generator",
     title: "Free Online Invoice Generator Service",
-    metaTitle: "Free Online Invoice Generator: Create PDF Invoices Instantly | Templix AI",
+    metaTitle: "Free Online Invoice Generator (PDF & Word) | Templix AI",
     description: "Create, calculate, and download professional PDF invoices online in seconds. Auto-calculate tax, discounts, and item totals cleanly.",
     metaDescription: "Generate itemized PDF invoices online for free with Templix AI. Add company logos, calculate GST/VAT, customize payment terms, and download instantly.",
     primaryKeyword: "free invoice generator",
@@ -712,7 +712,7 @@ export const SERVICES_DATA: ServiceData[] = [
     benefits: [
       { title: "Get Paid Faster", desc: "Clear itemized breakdowns with explicit due dates speed up client approvals." },
       { title: "Look 100% Professional", desc: "Clean modern typography and structured layout establish instant trust." },
-      { title: "Zero Data Stored", desc: "All invoice generation is client-side for complete financial privacy." },
+      { title: "Workspace Privacy Controls", desc: "Invoice preview math computes in-browser, with private account saves only when signed in." },
     ],
     faqs: [
       { question: "Is this invoice generator really free?", answer: "Yes, preview invoice calculations online for free and export clean PDF or Word files from your free workspace with no monthly subscription or watermark." },
@@ -735,7 +735,7 @@ export const SERVICES_DATA: ServiceData[] = [
   {
     slug: "free-resume-builder",
     title: "Free Online Resume Builder Service",
-    metaTitle: "Free AI Resume Builder: Build ATS-Friendly Resumes Online | Templix AI",
+    metaTitle: "Free AI Resume Builder: ATS Resumes Online | Templix AI",
     description: "Build ATS-friendly, HRXML-compliant resumes online for free. AI bullet point assistance, single-column formatting, and instant PDF/Word download.",
     metaDescription: "Create ATS-compliant resumes online with Templix AI's free resume builder. Single-column layouts, pre-written bullet points, and free PDF downloads.",
     primaryKeyword: "free resume builder",

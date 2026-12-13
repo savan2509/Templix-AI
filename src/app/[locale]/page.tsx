@@ -656,7 +656,7 @@ export default async function HomePage({ params }: PageProps) {
                   </div>
                 </div>
                 <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                  Document state and PDF exports are processed directly inside your local web browser memory with zero remote storage of document text.
+                  Document previews and browser PDF tools process directly inside your local browser memory, while signed-in drafts persist privately inside your workspace.
                 </p>
                 <div className="pt-1">
                   <Link href={`/${locale}/about#editorial-standards`} className="group inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/60 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-900/50 transition-all">
@@ -703,7 +703,7 @@ export default async function HomePage({ params }: PageProps) {
                   Built to Professional Drafting Standards
                 </h2>
                 <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  Every template across our 530+ catalog is formatted for clean client billing, single-column ATS parsing, and clear tax breakdowns.
+                  Every template across our {CATALOG_STATS.totalTemplates}+ catalog is formatted for clean client billing, single-column ATS parsing, and clear tax breakdowns.
                 </p>
               </div>
               <Link

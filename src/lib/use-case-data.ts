@@ -123,7 +123,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "resume-builder-for-freshers",
     title: "Free Resume Builder for Freshers (ATS-Friendly Resume Maker)",
-    metaTitle: "Free Resume Builder for Freshers: ATS-Friendly Resume Maker",
+    metaTitle: "Free Resume Builder for Freshers (ATS-Friendly)",
     description: "Build an ATS-compliant fresher resume with no work experience. Free templates for students and recent graduates with instant PDF downloads.",
     metaDescription: "Free resume builder for freshers and students. Create ATS-friendly resumes without work experience and download watermark-free PDFs.",
     category: "Resumes",
@@ -177,7 +177,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
     `,
     faqs: [
       { q: "How do I make a resume if I have no work experience?", a: "Focus on your academic projects, degree details, technical skill stack, online certifications, and student club leadership. Templix AI provides specialized blueprints for freshers." },
-      { q: "Is Templix AI really 100% free for downloading resumes?", a: "Yes. Templix AI allows unlimited PDF and Word downloads without paywalls, trial credit cards, or watermarks." },
+      { q: "Is Templix AI really 100% free for downloading resumes?", a: "Yes. Preview any fresher resume free online, then sign in or launch an instant browser workspace to download clean PDF or Word files with no paywalls or watermarks." },
       { q: "Are fresher resumes from Templix AI ATS-friendly?", a: "Yes. Templix AI resume templates follow clean single-column hierarchy, readable fonts, and standard headings designed for ATS parsing." },
       { q: "Can I edit my fresher resume in Microsoft Word later?", a: "Yes. You can export native editable .docx files alongside PDF formats." },
       { q: "How many pages should a fresher resume be?", a: "A fresher resume should usually fit cleanly on 1 concise page highlighting projects, skills, and education." }
@@ -200,7 +200,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "invoice-generator-for-freelancers",
     title: "Free Invoice Generator for Freelancers",
-    metaTitle: "Free Invoice Generator for Freelancers: Instant PDF Invoices",
+    metaTitle: "Free Invoice Generator for Freelancers (PDF)",
     description: "Generate professional freelancer invoices with auto-calculating tax rows, milestone line items, and instant PDF/DOCX downloads.",
     metaDescription: "Free invoice generator for freelancers. Create professional invoices with tax calculations, payment terms, and instant PDF downloads.",
     category: "Invoices",
@@ -279,7 +279,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "ai-resume-builder",
     title: "Free AI Resume Builder – Create ATS-Friendly Resumes Online",
-    metaTitle: "Free AI Resume Builder: Create ATS-Friendly Resumes Online",
+    metaTitle: "Free AI Resume Builder: ATS-Friendly Resumes",
     description: "Build ATS-compliant resumes with AI writing assistance, single-column HRXML formatting, and instant watermark-free PDF/Word downloads.",
     metaDescription: "Free AI resume builder. Create ATS-friendly resumes online with instant AI writing assistance and watermark-free PDF exports.",
     category: "Resumes",
@@ -354,7 +354,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "ai-invoice-generator",
     title: "Free AI Invoice Generator – Create Professional Invoices Online",
-    metaTitle: "Free AI Invoice Generator: Create Professional Invoices Online",
+    metaTitle: "Free AI Invoice Generator: PDF & Tax Billing",
     description: "Generate professional billing invoices online with automated tax calculations, custom payment terms, and instant PDF downloads.",
     metaDescription: "Free AI invoice generator. Generate GST/VAT compliant invoices online with automated math, itemized rows, and watermark-free PDF exports.",
     category: "Invoices",
@@ -432,7 +432,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "word-invoice-template",
     title: "Free Invoice Template for Word (Editable .docx Download)",
-    metaTitle: "Free Invoice Template for Word: Editable .docx Download",
+    metaTitle: "Free Invoice Template for Word (.docx Download)",
     description: "Get a professional invoice template you can open and edit directly in Microsoft Word. Fill in your details online, then export a clean, watermark-free .docx file.",
     metaDescription: "Free invoice template for Word. Fill totals online, sign in to edit & export an editable .docx file with tax rows and payment terms — zero watermarks.",
     category: "Invoices",
@@ -511,7 +511,7 @@ export const USE_CASES_RAW: UseCaseData[] = [
   {
     slug: "word-resume-template",
     title: "Free Resume Template for Word (ATS-Friendly .docx Download)",
-    metaTitle: "Free Resume Template for Word: ATS-Friendly .docx Download",
+    metaTitle: "Free ATS Resume Template for Word (.docx)",
     description: "Download ATS-friendly resume templates for Microsoft Word. Edit online with AI bullet points, then export an editable .docx or PDF file with zero watermark.",
     metaDescription: "Free ATS resume template for Word. Customize your skills and work history online, then sign in to export editable .docx or PDF files with zero watermarks.",
     category: "Resumes",
@@ -628,17 +628,52 @@ function categoryToTemplateRoute(cat: UseCaseData["category"], slug: string): { 
   }
 }
 
+const USE_CASE_ACRONYMS: Record<string, string> = {
+  ai: "AI",
+  pdf: "PDF",
+  ats: "ATS",
+  cv: "CV",
+  gst: "GST",
+  hr: "HR",
+  it: "IT",
+  mba: "MBA",
+  nda: "NDA",
+};
+
+function formatUseCaseTitle(slug: string): string {
+  return slug
+    .split("-")
+    .map((w) => USE_CASE_ACRONYMS[w.toLowerCase()] ?? (w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(" ");
+}
+
+function clampOnWordBoundary(text: string, maxLen: number): string {
+  if (text.length <= maxLen) return text;
+  const sliced = text.slice(0, maxLen).replace(/\s+[^\s]*$/, "").trim();
+  return sliced || text.slice(0, maxLen);
+}
+
+function buildBoundedUseCaseMetaTitle(titleFormatted: string): string {
+  // Layout template appends " | Templix AI" (13 chars), so <= 52 keeps rendered title <= 65 chars.
+  const candidates = [
+    `${titleFormatted} — Templates & Guide`,
+    `${titleFormatted} — Free Templates`,
+    `${titleFormatted} Guide`,
+    titleFormatted,
+  ];
+  const fit = candidates.find((c) => c.length <= 52);
+  if (fit) return fit;
+  return clampOnWordBoundary(titleFormatted, 52);
+}
+
 // Helper generator to build structured use cases using category-accurate guidance & valid links
 export function getUseCaseBySlug(slug: string): UseCaseData | undefined {
   const found = USE_CASES_RAW.find((u) => u.slug === slug);
   if (found) return found;
 
-  const titleFormatted = slug
-    .split("-")
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
+  const titleFormatted = formatUseCaseTitle(slug);
   const category = inferUseCaseCategory(slug);
-  const roleLabel = titleFormatted.replace(/\b(Online|Free|Generator|Builder|Maker|Ai|Template|Templates)\b/gi, "").replace(/\s+/g, " ").trim() || titleFormatted;
+  const roleLabel = titleFormatted.replace(/\b(Online|Free|Generator|Builder|Maker|AI|Template|Templates)\b/gi, "").replace(/\s+/g, " ").trim() || titleFormatted;
 
   const catDetails: Record<
     UseCaseData["category"],
@@ -909,9 +944,12 @@ export function getUseCaseBySlug(slug: string): UseCaseData | undefined {
   return {
     slug,
     title: `${titleFormatted} — Guide & Templates`,
-    metaTitle: `${titleFormatted} — Free Templates & Guide`.slice(0, 60),
+    metaTitle: buildBoundedUseCaseMetaTitle(titleFormatted),
     description: `Create structured ${titleFormatted.toLowerCase()} documents online. Preview matching templates, apply domain best practices, and export clean PDF or Word files.`,
-    metaDescription: `Create clean ${titleFormatted.toLowerCase()} outputs on Templix AI. Preview live templates, follow formatting best practices, and export PDF or Word files.`.slice(0, 160),
+    metaDescription: clampOnWordBoundary(
+      `Create clean ${titleFormatted.toLowerCase()} documents on Templix AI. Preview live templates, follow formatting best practices, and export PDF or Word files.`,
+      158
+    ),
     category,
     primaryKeyword: slug.replace(/-/g, " "),
     secondaryKeywords: [
