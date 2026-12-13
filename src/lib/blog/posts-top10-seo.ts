@@ -264,7 +264,7 @@ export const top10SeoPosts: BlogPost[] = [
     id: "blog-top10-06",
     slug: "how-to-write-winning-business-proposal",
     title: "How to Write a Winning Business Proposal (With Free Template)",
-    metaTitle: "How to Write a Winning Business Proposal (Free Template)",
+    metaTitle: "Winning Business Proposal Guide & Free Template",
     description: "Learn how to structure, write, and price a high-converting business proposal. Includes free proposal blueprints and client closing techniques.",
     metaDescription: "Master client proposals with our comprehensive guide. Includes executive summary tips, pricing tables, milestone breakdowns, and free proposal templates.",
     category: "Proposals",

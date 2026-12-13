@@ -9,6 +9,7 @@ import { HIGH_DEMAND_WAVE4_DEFAULTS } from "@/data/templates/high-demand-wave4-2
 import { HIGH_DEMAND_WAVE5_DEFAULTS } from "@/data/templates/high-demand-wave5-2026";
 import { HIGH_DEMAND_WAVE6_DEFAULTS } from "@/data/templates/high-demand-wave6-2026";
 import { HIGH_DEMAND_WAVE7_DEFAULTS } from "@/data/templates/high-demand-wave7-2026";
+import { HIGH_DEMAND_WAVE8_DEFAULTS } from "@/data/templates/high-demand-wave8-2026";
 
 export const FIELD_DEFAULTS: Record<string, string> = {
   // — Universal / Shared —
@@ -626,6 +627,7 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
   ...HIGH_DEMAND_WAVE5_DEFAULTS,
   ...HIGH_DEMAND_WAVE6_DEFAULTS,
   ...HIGH_DEMAND_WAVE7_DEFAULTS,
+  ...HIGH_DEMAND_WAVE8_DEFAULTS,
   "quotation-solar-panel-installation": {
     quoteNumber: "QT-SOLAR-2026-084",
     quoteDate: "July 12, 2026",

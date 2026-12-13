@@ -849,6 +849,8 @@ const faqTopics: FAQTopic[] = [
       { text: "JPG to PDF Converter", href: "/en/tools/jpg-to-pdf" },
       { text: "PDF to Word Converter", href: "/en/blog/how-to-convert-pdf-to-word" },
       { text: "Word vs PDF Guide", href: "/en/faq/word-vs-pdf-faqs" },
+      { text: "Standard Operating Procedure Template", href: "/en/templates/reports/standard-operating-procedure-template" },
+      { text: "Simple Invoice Template", href: "/en/templates/invoices/invoice-simple" },
     ],
     relatedFaqs: ["word-vs-pdf-faqs", "invoice-vs-receipt-faqs"],
   },
@@ -1342,6 +1344,7 @@ const faqTopics: FAQTopic[] = [
     ],
     internalLinks: [
       { text: "Letter of Intent Template", href: "/en/templates/letters/letter-of-intent" },
+      { text: "Commercial Lease LOI Template", href: "/en/templates/contracts/commercial-lease-loi" },
       { text: "How to Write a Letter of Intent", href: "/en/blog/how-to-write-a-letter-of-intent" },
       { text: "Memorandum of Understanding", href: "/en/templates/contracts/memorandum-of-understanding" },
     ],
@@ -1388,6 +1391,7 @@ const faqTopics: FAQTopic[] = [
     ],
     internalLinks: [
       { text: "MOU Template", href: "/en/templates/contracts/memorandum-of-understanding" },
+      { text: "Joint Venture MOU Template", href: "/en/templates/contracts/joint-venture-mou" },
       { text: "Partnership Agreement Template", href: "/en/templates/contracts/partnership-agreement" },
       { text: "Letter of Intent FAQ", href: "/en/faq/letter-of-intent-faqs" },
     ],

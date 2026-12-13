@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import { comparisonPosts } from "@/lib/blog/posts-comparisons";
 import { resolvePostImage } from "@/lib/blog-data";
 import { SEOEngine } from "@/services/seo";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import { siteConfig } from "@/config/site";
 import { ArrowRight, Scale, Sparkles, CheckCircle2, ShieldCheck, Zap, ChevronLeft, ChevronRight } from "lucide-react";
 
@@ -33,19 +34,33 @@ const ITEMS_PER_PAGE = 12;
 export async function generateMetadata({ params, searchParams }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const { category, page } = await searchParams;
-  const currentPage = Math.max(1, parseInt(page || "1", 10));
+  const currentPage = Math.max(1, parseInt(page || "1", 10) || 1);
+  const activeCategory = category && category !== "All" ? category.trim() : "";
 
   let pageTitle = "Software Comparisons & Alternatives (2026)";
-  if (category && category !== "All") {
-    pageTitle = `${category} Software Comparisons — Page ${currentPage}`;
+  if (activeCategory) {
+    pageTitle = currentPage > 1
+      ? `${activeCategory} Comparisons — Page ${currentPage}`
+      : `${activeCategory} Software Comparisons (2026)`;
   } else if (currentPage > 1) {
     pageTitle = `Software Comparisons — Page ${currentPage}`;
   }
 
+  const rawDesc = activeCategory
+    ? `Page ${currentPage}: Compare Templix AI against leading ${activeCategory.toLowerCase()} platforms with feature tables and pricing breakdowns.`
+    : currentPage > 1
+      ? `Browse page ${currentPage} of side-by-side software comparisons contrasting Templix AI with ChatGPT, Notion, Google Docs, Word, and Canva.`
+      : "Compare Templix AI vs ChatGPT, Canva, Notion, Word, Google Docs, Adobe, and leading productivity tools with feature tables and pricing breakdowns.";
+
+  const canonical =
+    !activeCategory && currentPage > 1
+      ? `${siteConfig.url}/${locale}/compare?page=${currentPage}`
+      : undefined;
+
   return SEOEngine.generateMetadata({
-    title: pageTitle,
-    description:
-      "Compare Templix AI vs ChatGPT, Canva, Notion, Word, Google Docs, Adobe, Zety, and leading productivity tools. Feature-by-feature breakdowns and pricing comparisons.",
+    title: fitSeoTitle(pageTitle, 52),
+    description: fitSeoDescription(rawDesc, 158),
+    canonical,
     slug: "/compare",
     locale,
   }) as Metadata;

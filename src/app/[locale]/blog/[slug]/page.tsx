@@ -20,6 +20,7 @@ import {
 } from "@/lib/blog-data";
 import { comparisonPosts } from "@/lib/blog/posts-comparisons";
 import { SEOEngine } from "@/services/seo";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import { getRelatedTemplates } from "@/lib/seo/internal-linking";
 import { generateBlogAlt } from "@/lib/image-alt";
 
@@ -62,9 +63,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     notFound();
   }
   return SEOEngine.generateMetadata({
-    title: post.title,
-    metaTitle: post.metaTitle,
-    description: post.metaDescription || post.description,
+    title: fitSeoTitle(post.title, 52),
+    metaTitle: fitSeoTitle(post.metaTitle || post.title, 52),
+    description: fitSeoDescription(post.metaDescription || post.description, 158),
     keywords: post.keywords,
     canonical: post.canonicalUrl,
     image: resolvePostImage(post),

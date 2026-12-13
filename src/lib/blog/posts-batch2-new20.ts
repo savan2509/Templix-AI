@@ -172,7 +172,7 @@ export const batch2New20Posts: BlogPost[] = [
     id: "blog-how-to-add-sales-tax-to-invoice",
     slug: "how-to-add-sales-tax-to-invoice",
     title: "How to Add Sales Tax to an Invoice (Single-State vs. Multi-State)",
-    metaTitle: "How to Add Sales Tax to an Invoice: State & Multi-State Guide (2026)",
+    metaTitle: "Invoice Sales Tax Guide: Single vs. Multi-State",
     description: "A complete step-by-step walkthrough for calculating and displaying sales tax, VAT, and GST on business invoices across single-state and multi-state operations.",
     metaDescription: "Learn how to properly calculate and display sales tax, VAT, and GST on your invoices. Covers single-state vs multi-state nexus compliance.",
     category: "Invoices",

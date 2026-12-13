@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import { db, isDbOnline } from "@/lib/db";
 import { STATIC_BLOG_POSTS, BLOG_CATEGORIES, type BlogPost, resolvePostImage } from "@/lib/blog-data";
 import { SEOEngine } from "@/services/seo";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import { generateBlogAlt } from "@/lib/image-alt";
 import { readingTime } from "@/lib/blog-seo";
 import { siteConfig } from "@/config/site";
@@ -27,14 +28,36 @@ interface PageProps {
   searchParams: Promise<{ category?: string; page?: string }>;
 }
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: PageProps): Promise<Metadata> {
   const { locale } = await params;
+  const { category, page } = await searchParams;
+  const currentPage = Math.max(1, parseInt(page || "1", 10) || 1);
+  const activeCategory = category && category !== "All" ? category.trim() : "";
+
+  let rawTitle = "Free Document Templates Blog — Guides & Tips";
+  if (activeCategory && currentPage > 1) {
+    rawTitle = `${activeCategory} Guides & Tips — Page ${currentPage}`;
+  } else if (activeCategory) {
+    rawTitle = `${activeCategory} Document Guides & Templates`;
+  } else if (currentPage > 1) {
+    rawTitle = `Document Templates Blog — Page ${currentPage}`;
+  }
+
+  const rawDesc = activeCategory
+    ? `Page ${currentPage}: Practical ${activeCategory.toLowerCase()} guides, formatting tips, and ready-to-edit document templates from Templix AI.`
+    : currentPage > 1
+      ? `Browse page ${currentPage} of expert guides on invoices, resumes, contracts, proposals, and free customizable templates on Templix AI.`
+      : "Explore expert guides on invoices, resumes, contracts, proposals, and more. Professional writing tips and document templates from Templix AI.";
+
+  const canonical =
+    !activeCategory && currentPage > 1
+      ? `${siteConfig.url}/${locale}/blog?page=${currentPage}`
+      : undefined;
+
   return SEOEngine.generateMetadata({
-    // Kept short so the rendered <title> (with " | Templix AI") stays within
-    // the ~60-char budget: "Free Document Templates Blog — Guides & Tips | Templix AI" (57).
-    title: "Free Document Templates Blog — Guides & Tips",
-    description:
-      "Explore expert guides on invoices, resumes, contracts, proposals, and more. Professional writing tips and document templates from Templix AI.",
+    title: fitSeoTitle(rawTitle, 52),
+    description: fitSeoDescription(rawDesc, 158),
+    canonical,
     slug: "/blog",
     locale,
   }) as Metadata;

@@ -65,4 +65,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "progress-billing-invoice": "2026-12-13",
   "time-and-materials-invoice": "2026-12-13",
   "salary-increment-letter": "2026-12-13",
+  "commercial-lease-loi": "2026-12-13",
+  "joint-venture-mou": "2026-12-13",
+  "cease-and-desist-letter": "2026-12-13",
+  "power-of-attorney-form": "2026-12-13",
+  "freelance-retainer-invoice": "2026-12-13",
+  "medical-receipt-invoice": "2026-12-13",
+  "employee-handbook-acknowledgment": "2026-12-13",
+  "standard-operating-procedure-template": "2026-12-13",
 };

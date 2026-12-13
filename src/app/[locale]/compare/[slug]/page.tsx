@@ -6,9 +6,11 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 import Schema from "@/components/seo/Schema";
-import { comparisonPosts } from "@/lib/blog/posts-comparisons";
+import { comparisonPosts, getComparisonFaqs } from "@/lib/blog/posts-comparisons";
+import { buildFaqSchema } from "@/lib/blog-seo";
 import { resolvePostImage } from "@/lib/blog-data";
 import { SEOEngine } from "@/services/seo";
+import { fitComparisonTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import { siteConfig } from "@/config/site";
 import { ArrowLeft, Clock, Calendar, Scale, Sparkles, ArrowRight } from "lucide-react";
 
@@ -31,9 +33,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return SEOEngine.generateMetadata({
-    title: post.title,
-    metaTitle: post.metaTitle,
-    description: post.metaDescription || post.description,
+    title: fitComparisonTitle(post.title, 52),
+    metaTitle: fitComparisonTitle(post.metaTitle || post.title, 52),
+    description: fitSeoDescription(post.metaDescription || post.description, 158),
     slug: `/compare/${post.slug}`,
     locale,
     image: post.image,
@@ -85,10 +87,13 @@ export default async function CompareDetailPage({ params }: PageProps) {
   );
   const recommendedTemplates = SEOEngine.generateInternalLinks(post.category, slug, locale).relatedTemplates.slice(0, 4);
 
+  const comparisonFaqs = getComparisonFaqs(slug);
+  const faqSchema = comparisonFaqs.length > 0 ? buildFaqSchema(comparisonFaqs) : null;
+
   return (
     <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col font-sans transition-colors duration-200">
       <Navbar />
-      <Schema data={[breadcrumbSchema, articleSchema]} />
+      <Schema data={faqSchema ? [breadcrumbSchema, articleSchema, faqSchema] : [breadcrumbSchema, articleSchema]} />
 
       {/* ── Breadcrumb Navigation ── */}
       <nav aria-label="Breadcrumb" className="bg-white dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800">

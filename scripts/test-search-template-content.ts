@@ -11,6 +11,9 @@ import { getCategoryFaqs } from "../src/data/faq-category";
 import { generateProductSchema } from "../src/data/schemas/product";
 import { SEOEngine } from "../src/services/seo";
 import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
+import { comparisonPosts, getComparisonFaqs } from "../src/lib/blog/posts-comparisons";
+import { fitSeoTitle, fitComparisonTitle, fitSeoDescription } from "../src/lib/seo/fit-metadata";
+import { professionRoutes } from "../src/features/templates/profession-content";
 import { ALL_USE_CASE_SLUGS, getUseCaseBySlug } from "../src/lib/use-case-data";
 import { INDUSTRIES_DATA } from "../src/data/industries";
 import { SERVICES_DATA } from "../src/data/services";
@@ -136,6 +139,14 @@ for (const slug of [
   "landscaping-work-order",
   "auto-repair-work-order",
   "lease-termination-notice",
+  "commercial-lease-loi",
+  "joint-venture-mou",
+  "cease-and-desist-letter",
+  "power-of-attorney-form",
+  "freelance-retainer-invoice",
+  "medical-receipt-invoice",
+  "employee-handbook-acknowledgment",
+  "standard-operating-procedure-template",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -148,11 +159,20 @@ for (const slug of [
   assert.ok(copy.whoFor[0] !== getTemplateCopy(find("invoice-small-business")).whoFor[0], `${slug}: expected distinct copy`);
 }
 
-// Verify Statement of Account subtotal/total math and batch 6/7 template insights
+// Verify Statement of Account and Wave 8 invoice subtotal/tax/total math + batch 6/7/8 template insights
 for (const resolve of [getTemplateValues, getTemplateDefaults]) {
   const stmt = resolve(find("statement-of-account"));
   assert.equal(stmt.subtotal, "$2,920.00");
   assert.equal(stmt.total, "$2,920.00");
+  const retainerInv = resolve(find("freelance-retainer-invoice"));
+  assert.equal(retainerInv.subtotal, "$2,800.00");
+  assert.equal(retainerInv.taxAmount, "$224.00");
+  assert.equal(retainerInv.total, "$3,024.00");
+  const medicalInv = resolve(find("medical-receipt-invoice"));
+  assert.equal(medicalInv.subtotal, "$365.00");
+  assert.equal(medicalInv.tax, "0%");
+  assert.equal(medicalInv.taxAmount, "$0.00");
+  assert.equal(medicalInv.total, "$365.00");
 }
 for (const insightSlug of [
   "invoice-template-word",
@@ -192,6 +212,14 @@ for (const insightSlug of [
   "progress-billing-invoice",
   "time-and-materials-invoice",
   "salary-increment-letter",
+  "commercial-lease-loi",
+  "joint-venture-mou",
+  "cease-and-desist-letter",
+  "power-of-attorney-form",
+  "freelance-retainer-invoice",
+  "medical-receipt-invoice",
+  "employee-handbook-acknowledgment",
+  "standard-operating-procedure-template",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }
@@ -251,6 +279,49 @@ const cateringProductSchema = JSON.stringify(generateProductSchema({
 const sharedFaqsText = JSON.stringify([...getCategoryFaqs("invoices"), ...getCategoryFaqs(null)]);
 for (const payload of [cateringSchema, cateringProductSchema, sharedFaqsText]) {
   assert.ok(!/no sign-up|no account(,| required| or)/i.test(payload), "Shared template schemas/FAQs must not claim account-free export");
+}
+
+// Verify fitted titles, descriptions, deduplication, and comparison FAQs across core collections
+const seenTemplateTitles = new Map<string, string>();
+for (const tpl of allFallbackTemplates) {
+  const baseName = tpl.title.replace(/\s+Template$/i, "").trim();
+  const docName = /\bformats?$/i.test(baseName) ? baseName : `${baseName} Template`;
+  const cands = [`Free ${docName} (PDF & Word)`, `Free ${docName}`, docName];
+  const rawMeta = cands.find((c) => c.length >= 37 && c.length <= 47) ?? cands.find((c) => c.length <= 47) ?? docName;
+  const fittedTitle = fitSeoTitle(SEARCH_TEMPLATE_CONTENT[tpl.slug]?.metaTitle ?? rawMeta, 52);
+  assert.ok(fittedTitle.length <= 52 && !fittedTitle.endsWith("..."), `Template ${tpl.slug}: bad fitted title "${fittedTitle}"`);
+  const key = fittedTitle.toLowerCase();
+  assert.ok(!seenTemplateTitles.has(key), `Duplicate fitted template title "${fittedTitle}" for ${tpl.slug} and ${seenTemplateTitles.get(key)}`);
+  seenTemplateTitles.set(key, tpl.slug);
+  const desc = fitSeoDescription(SEARCH_TEMPLATE_CONTENT[tpl.slug]?.description ?? tpl.description, 158);
+  assert.ok(desc.length >= 70 && desc.length <= 160, `Template ${tpl.slug}: invalid description length ${desc.length}`);
+}
+
+const seenBlogTitles = new Map<string, string>();
+for (const post of STATIC_BLOG_POSTS.filter((p) => !p.slug.startsWith("templix-ai-vs-"))) {
+  const fitted = fitSeoTitle(post.metaTitle || post.title, 52);
+  const desc = fitSeoDescription(post.metaDescription || post.description, 158);
+  assert.ok(fitted.length <= 52, `Blog ${post.slug}: fitted title > 52 (${fitted.length})`);
+  assert.ok(desc.length <= 160, `Blog ${post.slug}: fitted desc > 160 (${desc.length})`);
+  assert.ok(!seenBlogTitles.has(fitted.toLowerCase()), `Duplicate fitted blog title "${fitted}" on ${post.slug} and ${seenBlogTitles.get(fitted.toLowerCase())}`);
+  seenBlogTitles.set(fitted.toLowerCase(), post.slug);
+}
+
+for (const comp of comparisonPosts) {
+  const fitted = fitComparisonTitle(comp.metaTitle || comp.title, 52);
+  const desc = fitSeoDescription(comp.metaDescription || comp.description, 158);
+  assert.ok(fitted.length <= 52, `Compare ${comp.slug}: fitted title > 52 (${fitted.length})`);
+  assert.ok(desc.length <= 160, `Compare ${comp.slug}: fitted desc > 160 (${desc.length})`);
+  assert.ok(getComparisonFaqs(comp.slug).length >= 2, `Compare ${comp.slug}: missing FAQ entries for FAQPage schema`);
+  assert.ok(!comp.content.includes("532+"), `Compare ${comp.slug}: stale 532+ count in body`);
+}
+
+for (const pr of professionRoutes()) {
+  const pc = getProfessionContent(pr.category, pr.niche)!;
+  const fittedTitle = fitSeoTitle(pc.metaTitle || "", 52);
+  const fittedDesc = fitSeoDescription(pc.subtitle || "", 158);
+  assert.ok(fittedTitle.length <= 52, `Profession ${pr.category}/${pr.niche}: title > 52`);
+  assert.ok(fittedDesc.length <= 160, `Profession ${pr.category}/${pr.niche}: desc > 160`);
 }
 
 console.log("Search template checks passed: catering totals, timesheet regression, proposal fields, copy, schemas, FAQs and internal links.");

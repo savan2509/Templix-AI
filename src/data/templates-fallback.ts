@@ -58,6 +58,7 @@ import { highDemandWave4Templates } from "./templates/high-demand-wave4-2026";
 import { highDemandWave5Templates } from "./templates/high-demand-wave5-2026";
 import { highDemandWave6Templates } from "./templates/high-demand-wave6-2026";
 import { highDemandWave7Templates } from "./templates/high-demand-wave7-2026";
+import { highDemandWave8Templates } from "./templates/high-demand-wave8-2026";
 
 const rawFallbackTemplates: any[] = [
   ...aiConsultingSowTemplates,
@@ -108,6 +109,7 @@ const rawFallbackTemplates: any[] = [
   ...highDemandWave5Templates,
   ...highDemandWave6Templates,
   ...highDemandWave7Templates,
+  ...highDemandWave8Templates,
 ];
 
 const seenTemplates = new Set<string>();

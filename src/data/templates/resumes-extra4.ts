@@ -429,14 +429,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-software-engineer-v2",
     "slug": "resume-software-engineer-v2",
-    "title": "Software Engineer Resume",
+    "title": "Modern Software Engineer Resume",
     "description": "Senior software engineer resume with tech stack, GitHub projects, system design experience, open-source contributions, and leetcode ranking.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-software-engineer-v2.jpg",
     "content": {
-      "title": "Software Engineer Resume",
+      "title": "Modern Software Engineer Resume",
       "fields": [
         "fullName",
         "email",
@@ -1158,14 +1158,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-graphic-designer-v2",
     "slug": "resume-graphic-designer-v2",
-    "title": "Graphic Designer Resume",
+    "title": "Modern Graphic Designer Resume",
     "description": "Visual and creative graphic designer resume showcasing portfolio, design tools, brand projects, and design philosophy.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-graphic-designer-v2.jpg",
     "content": {
-      "title": "Graphic Designer Resume",
+      "title": "Modern Graphic Designer Resume",
       "fields": [
         "fullName",
         "designerTitle",
@@ -3344,14 +3344,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-accountant-v2",
     "slug": "resume-accountant-v2",
-    "title": "Accountant Resume",
+    "title": "CPA & Corporate Accountant Resume",
     "description": "CPA and accounting professional resume with financial reporting, audit, tax compliance, ERP systems, and regulatory expertise.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-accountant-v2.jpg",
     "content": {
-      "title": "Accountant Resume",
+      "title": "CPA & Corporate Accountant Resume",
       "fields": [
         "fullName",
         "cpaLicenseNumber",
@@ -4037,14 +4037,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-teacher-v2",
     "slug": "resume-teacher-v2",
-    "title": "Teacher Resume",
+    "title": "K-12 & College Educator Resume",
     "description": "K-12 and college educator resume with teaching philosophy, classroom management, curriculum development, and student achievement metrics.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-teacher-v2.jpg",
     "content": {
-      "title": "Teacher Resume",
+      "title": "K-12 & College Educator Resume",
       "fields": [
         "fullName",
         "teachingLicenseNumber",
@@ -4756,14 +4756,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-nurse-v2",
     "slug": "resume-nurse-v2",
-    "title": "Nurse Resume",
+    "title": "Registered Nurse (RN) Resume",
     "description": "Registered nurse and NP resume with nursing license, clinical specialties, patient-to-nurse ratios, EMR proficiency, and BLS/ACLS certifications.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-nurse-v2.jpg",
     "content": {
-      "title": "Nurse Resume",
+      "title": "Registered Nurse (RN) Resume",
       "fields": [
         "fullName",
         "nursingLicenseNumber",
@@ -5482,14 +5482,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-civil-engineer-v2",
     "slug": "resume-civil-engineer-v2",
-    "title": "Civil Engineer Resume",
+    "title": "Structural Civil Engineer Resume",
     "description": "Licensed civil and structural engineer resume with PE license, AutoCAD/BIM proficiency, project value, and regulatory compliance.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-civil-engineer-v2.jpg",
     "content": {
-      "title": "Civil Engineer Resume",
+      "title": "Structural Civil Engineer Resume",
       "fields": [
         "fullName",
         "peLicenseNumber",
@@ -6251,14 +6251,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-mechanical-engineer-v2",
     "slug": "resume-mechanical-engineer-v2",
-    "title": "Mechanical Engineer Resume",
+    "title": "CAD & Mechanical Engineer Resume",
     "description": "Mechanical engineer resume with CAD/CAE expertise, product development lifecycle, manufacturing process experience, and ASME certification.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-mechanical-engineer-v2.jpg",
     "content": {
-      "title": "Mechanical Engineer Resume",
+      "title": "CAD & Mechanical Engineer Resume",
       "fields": [
         "fullName",
         "peLicenseNumber",
@@ -7718,14 +7718,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-customer-service-v2",
     "slug": "resume-customer-service-v2",
-    "title": "Customer Service Resume",
+    "title": "Customer Experience Lead Resume",
     "description": "Customer service representative and team lead resume with CSAT score, FCR rate, ticket volume, and CRM tool proficiency.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-customer-service-v2.jpg",
     "content": {
-      "title": "Customer Service Resume",
+      "title": "Customer Experience Lead Resume",
       "fields": [
         "fullName",
         "customerServiceTitle",
@@ -10022,14 +10022,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-data-analyst-v2",
     "slug": "resume-data-analyst-v2",
-    "title": "Data Analyst Resume",
+    "title": "BI & SQL Data Analyst Resume",
     "description": "Data analyst resume with SQL proficiency, Python/R skills, BI dashboards, statistical modeling, and business impact of insights delivered.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-data-analyst-v2.jpg",
     "content": {
-      "title": "Data Analyst Resume",
+      "title": "BI & SQL Data Analyst Resume",
       "fields": [
         "fullName",
         "email",
@@ -11485,14 +11485,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-project-manager-v2",
     "slug": "resume-project-manager-v2",
-    "title": "Project Manager Resume",
+    "title": "PMP Project Manager Resume",
     "description": "PMP-certified project manager resume with budget accountability, stakeholder management, risk mitigation, and on-time delivery track record.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-project-manager-v2.jpg",
     "content": {
-      "title": "Project Manager Resume",
+      "title": "PMP Project Manager Resume",
       "fields": [
         "fullName",
         "pmpLicenseNumber",
@@ -12297,14 +12297,14 @@ export const resumesExtra4Templates: any[] = [
   {
     "id": "resume-business-analyst-v2",
     "slug": "resume-business-analyst-v2",
-    "title": "Business Analyst Resume",
+    "title": "Agile Business Analyst Resume",
     "description": "Business analyst resume with requirements elicitation, process mapping, stakeholder workshops, Agile BA practices, and business case ROI.",
     "isPremium": false,
     "categorySlug": "resumes",
     "categoryName": "Resumes & CVs",
     "image": "/templates/resume-business-analyst-v2.jpg",
     "content": {
-      "title": "Business Analyst Resume",
+      "title": "Agile Business Analyst Resume",
       "fields": [
         "fullName",
         "baCertification",

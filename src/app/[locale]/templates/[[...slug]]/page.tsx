@@ -31,6 +31,7 @@ import {
   User as UserIcon,
 } from "lucide-react";
 import { SEOEngine } from "@/services/seo";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import { getDictionary, INTL_LOCALE } from "@/lib/i18n";
 import { allFallbackTemplates } from "@/data/templates-fallback";
 import { siteConfig } from "@/config/site";
@@ -190,16 +191,20 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
 
     const seoOverride = SEARCH_TEMPLATE_CONTENT[template.slug];
     const cleanSummary = (template.description || "").replace(/\.+$/, "").trim();
-    const formatSuffix = " Edit live online & export watermark-free PDF or Word.";
-    const uniqueDescription =
+    const fullSuffix = " Edit live online & export watermark-free PDF or Word.";
+    const shortSuffix = " Export clean PDF or Word.";
+    const rawDescription =
       seoOverride?.description ??
-      (cleanSummary && cleanSummary.length + 1 + formatSuffix.length <= 160
-        ? `${cleanSummary}.${formatSuffix}`
-        : `Customize this free ${baseName.toLowerCase()} template with live preview fields & sample values. Export clean PDF or Word (.docx) with zero watermarks.`);
+      (cleanSummary && cleanSummary.length + 1 + fullSuffix.length <= 158
+        ? `${cleanSummary}.${fullSuffix}`
+        : cleanSummary && cleanSummary.length + 1 + shortSuffix.length <= 158
+          ? `${cleanSummary}.${shortSuffix}`
+          : cleanSummary || `Customize this free ${baseName.toLowerCase()} template with live preview fields & sample values. Export clean PDF or Word (.docx) with zero watermarks.`);
+    const uniqueDescription = fitSeoDescription(rawDescription, 158);
 
     return SEOEngine.generateMetadata({
-      title: `${baseName} Template | Customize & Download`,
-      metaTitle: seoOverride?.metaTitle ?? metaTitle,
+      title: fitSeoTitle(`${baseName} Template | Customize & Download`, 52),
+      metaTitle: fitSeoTitle(seoOverride?.metaTitle ?? metaTitle, 52),
       description: uniqueDescription,
       slug: `/templates/${template.categorySlug}/${template.slug}`,
       locale,
@@ -255,11 +260,6 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   // A profession landing page ships its own hand-written title + description
   // (unique copy, not a keyword-swap), so prefer those when this niche is one.
   const professionMeta = getProfessionContent(slug[0] || null, slug[1] || null);
-  const metaTitle =
-    categorySeoKit?.titleTag.replace(/\s*\|\s*Templix AI$/i, "") ??
-    professionMeta?.metaTitle ??
-    (withFormat.length <= 47 ? withFormat : pageTitle);
-
   // Paginated pages self-canonicalize (page 2 → its own ?page=2 URL) so Google
   // crawls templates on pages 2+; page 1 keeps the clean category URL. A search
   // (?q=) result canonicalizes to the clean category to avoid infinite variants.
@@ -269,13 +269,30 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   const canonical =
     pageNum > 1 ? `${siteConfig.url}/${locale}${slugPath}?page=${pageNum}` : undefined;
 
+  const baseMetaTitle =
+    categorySeoKit?.titleTag.replace(/\s*\|\s*Templix AI$/i, "") ??
+    professionMeta?.metaTitle ??
+    (withFormat.length <= 47 ? withFormat : pageTitle);
+  const pageSuffix = pageNum > 1 ? ` — Page ${pageNum}` : "";
+  const metaTitle =
+    pageNum > 1
+      ? `${fitSeoTitle(baseMetaTitle, 52 - pageSuffix.length)}${pageSuffix}`
+      : fitSeoTitle(baseMetaTitle, 52);
+
+  const rawListDescription =
+    categorySeoKit?.metaDescription
+      ?? professionMeta?.subtitle
+      ?? `Browse free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Customize sample fields online and export watermark-free PDF or Word files.`;
+  const fittedListDescription = fitSeoDescription(
+    pageNum > 1 ? `Page ${pageNum}: ${rawListDescription}` : rawListDescription,
+    158,
+  );
+
   return SEOEngine.generateMetadata({
-    title: pageTitle,
+    title: fitSeoTitle(pageTitle, 52),
     metaTitle,
     canonical,
-    description: categorySeoKit?.metaDescription
-      ?? professionMeta?.subtitle
-      ?? `Browse free ${pageTitle.replace(/^Free /, "").toLowerCase()}. Customize sample fields online and export watermark-free PDF or Word files.`,
+    description: fittedListDescription,
     slug: slugPath,
     locale,
     categoryName: category || undefined,
