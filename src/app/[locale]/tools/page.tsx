@@ -149,6 +149,25 @@ export default async function ToolsHubPage({ params }: PageProps) {
         <Link href={`/${locale}/templates`} className="text-blue-600 dark:text-blue-400 hover:underline font-semibold">{t.needDocLink}</Link>
         {t.needDocPost}
       </p>
+
+      <div className="pt-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap gap-2 text-xs">
+        {[
+          { label: "Plumbing Invoice", href: `/${locale}/templates/invoices/invoice-plumbing` },
+          { label: "Timesheet Invoice", href: `/${locale}/templates/invoices/invoice-timesheet` },
+          { label: "Statement of Account", href: `/${locale}/templates/invoices/statement-of-account` },
+          { label: "Conditional Lien Waiver", href: `/${locale}/templates/contracts/conditional-lien-waiver` },
+          { label: "Browse All 95 Use Cases", href: `/${locale}/use-cases` },
+          { label: "Explore 30 Product Pages", href: `/${locale}/products` },
+        ].map((item) => (
+          <Link
+            key={item.href}
+            href={item.href}
+            className="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 font-medium text-zinc-600 dark:text-zinc-300 hover:border-blue-500 hover:text-blue-600 transition-colors"
+          >
+            {item.label}
+          </Link>
+        ))}
+      </div>
     </InfoPageShell>
   );
 }

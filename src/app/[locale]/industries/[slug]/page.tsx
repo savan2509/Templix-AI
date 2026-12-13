@@ -136,14 +136,14 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
 
               <div className="pt-2 flex flex-wrap gap-4 items-center">
                 <Link
-                  href={`/${locale}/templates`}
+                  href={`/${locale}/templates/${industry.featuredCategories[0] || "invoices"}`}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm shadow-sm transition-all hover:scale-105"
                 >
                   <Sparkles className="h-4 w-4" />
                   Browse All {industry.name} Templates
                 </Link>
                 <Link
-                  href={`/${locale}/editor/invoice-freelancer`}
+                  href={`/${locale}/editor/new?template=${industry.recommendedTemplates[0]?.slug || "invoice-freelancer"}`}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-800 dark:text-zinc-100 font-semibold text-sm hover:bg-zinc-50 dark:hover:bg-zinc-700 transition-colors"
                 >
                   <Edit3 className="h-4 w-4" />
@@ -199,7 +199,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
                       <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
                     <Link
-                      href={`/${locale}/editor/${tmpl.slug}`}
+                      href={`/${locale}/editor/new?template=${tmpl.slug}`}
                       className="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 hover:bg-blue-600 hover:text-white transition-colors"
                       title="Edit template directly"
                     >

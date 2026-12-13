@@ -4,7 +4,9 @@ import { STATIC_BLOG_POSTS } from "@/lib/blog-data";
 import { siteConfig } from "@/config/site";
 
 // Fallback: the full set of static articles, newest first (used when the DB is offline).
-const fallbackBlogs = [...STATIC_BLOG_POSTS]
+const fallbackBlogs = STATIC_BLOG_POSTS
+  .filter((p) => !p.slug.startsWith("templix-ai-vs-"))
+  .slice()
   .sort((a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt))
   .slice(0, 20)
   .map((p) => ({

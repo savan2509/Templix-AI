@@ -1687,4 +1687,220 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "meeting minutes template", path: "/templates/reports/meeting-minutes-template" },
     ],
   },
+  "lawn-care-service-agreement": {
+    metaTitle: "Lawn Care Service Agreement Template (PDF)",
+    description: "Free recurring lawn care & grounds maintenance contract covering weekly schedule, included services, rain-day delays, monthly fee & termination.",
+    intro: "Set clear expectations for recurring residential and HOA turf service before the spring growing season starts. Defines scheduled mowing frequency, included edging/cleanup, excluded tree/mulch extras, monthly retainer fee, and rain-delay makeups.",
+    audience: [
+      "Lawn care operators formalizing seasonal April–November maintenance routes",
+      "Landscaping crews converting one-off mows into dependable monthly retainers",
+      "HOA boards and property managers locking predictable grounds upkeep",
+    ],
+    steps: [
+      "Enter Lawn Care Provider company details, client name, and active season window.",
+      "Specify weekly or biweekly cut cadence and clear bed edging/cleanup boundaries.",
+      "Clarify excluded upgrades (mulch, core aeration, limb pruning) and rain reschedule policy.",
+      "Lock monthly retainer fee and collect signatures before the first seasonal visit.",
+    ],
+    tips: [
+      "Ask homeowners to mark concealed dog-fence wires or shallow drip irrigation prior to initial edging.",
+      "Attach extra mulch or shrub additions using our Landscaping Work Order template.",
+    ],
+    faqs: [
+      {
+        question: "Why bill recurring lawn care on a flat seasonal monthly retainer?",
+        answer: "Equal monthly billing across active mowing months smooths contractor payroll across rainy spring growth spikes and late-summer dry weeks.",
+      },
+      {
+        question: "What should stay excluded from base weekly mowing agreements?",
+        answer: "Keep seasonal mulching, shrub trimming, aeration, leaf cleanups, and pesticide applications priced as clearly labeled optional add-ons.",
+      },
+    ],
+    relatedHeading: "Related landscaping & yard templates",
+    related: [
+      { label: "landscaping work order template", path: "/templates/invoices/landscaping-work-order" },
+      { label: "landscaping quotation template", path: "/templates/quotations/landscaping-quotation" },
+      { label: "landscaping invoice template", path: "/templates/invoices/invoice-landscaping" },
+    ],
+  },
+  "move-in-move-out-checklist": {
+    metaTitle: "Move-In Move-Out Inspection Checklist (PDF)",
+    description: "Free room-by-room apartment & rental house move-in/move-out condition checklist documenting floors, appliances, keys & security deposit evidence.",
+    intro: "Eliminate security-deposit disputes at lease end by documenting unit condition together on Move-In day. Records keys and garage fobs issued, room-by-room surfaces, appliances, lock checks, prior wear notes, and joint signatures.",
+    audience: [
+      "Residential landlords and leasing agents documenting apartment turnovers",
+      "Tenants safeguarding full move-out security deposit refunds against prior wear",
+      "Property managers maintaining organized visual audit trails per unit",
+    ],
+    steps: [
+      "Mark Lease Move-In or Move-Out inspection phase and record issued keys/fobs.",
+      "Walk room by room verifying flooring, walls, plumbing leaks, appliances, and locks.",
+      "Record any minor pre-existing scuffs clearly beside timestamped photo references.",
+      "Sign jointly and file right alongside the Rental Agreement and Security Deposit Receipt.",
+    ],
+    tips: [
+      "Email a PDF copy plus timestamped walk-through photos to both parties the exact same day of move-in.",
+      "Keep pre-existing marks documented so tenants aren't billed unfairly at move-out.",
+    ],
+    faqs: [
+      {
+        question: "What separates normal wear and tear from tenant security-deposit deductions?",
+        answer: "Normal wear covers minor paint fading or light carpet traffic over lease duration; deductions apply cleanly to pet urine damage, broken fixtures, unapproved paint, or heavy missing items documented against this baseline.",
+      },
+      {
+        question: "Should tenants sign the move-in checklist too?",
+        answer: "Yes—joint signatures prevent selective recollection later when final keys are returned.",
+      },
+    ],
+    relatedHeading: "Related rental & deposit forms",
+    related: [
+      { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
+      { label: "rental agreement template", path: "/templates/contracts/rental-agreement" },
+      { label: "lease termination letter", path: "/templates/letters/lease-termination-notice" },
+    ],
+  },
+  "construction-daily-log": {
+    metaTitle: "Construction Daily Field Report Template (PDF)",
+    description: "Free contractor daily field report tracking jobsite weather, trade headcount, completed work, material drops, inspections & safety toolbox logs.",
+    intro: "Protect contractor build schedules and pass commercial lender/owner audits cleanly every afternoon. Logs site weather conditions, subcontractor headcounts, completed tasks, delivery timestamps, inspector sign-offs, and daily toolbox safety talks.",
+    audience: [
+      "General contractors and site superintendents running residential or commercial builds",
+      "Construction PMs documenting justified weather or owner-decision delays",
+      "Specialty subcontractors reporting daily manpower on multi-trade job sites",
+    ],
+    steps: [
+      "Record Date, Report #, project location, superintendent, and daily weather window.",
+      "Log exact headcounts and hours worked across each active trade crew.",
+      "Note municipal/code inspections passed and structural/MEP material deliveries.",
+      "Highlight daily OSHA safety talks and schedule blockers needing owner action.",
+    ],
+    tips: [
+      "Logging weather delays, owner-supplied fixture backorders, and utility misses daily creates ironclad backing for Change Order schedule extensions.",
+      "Attach daily reports alongside monthly progress pay applications.",
+    ],
+    faqs: [
+      {
+        question: "Why are daily construction field logs critical for general contractors?",
+        answer: "Consistent daily field logs protect contractors in schedule-delay disputes, verify subcontractor manpower during billing audits, and prove continuous OSHA toolbox safety enforcement.",
+      },
+      {
+        question: "Who should sign the construction daily field report?",
+        answer: "The on-site Lead Superintendent or Project Foreman should verify and submit daily records at shift wrap.",
+      },
+    ],
+    relatedHeading: "Related construction project forms",
+    related: [
+      { label: "contractor punch list template", path: "/templates/reports/contractor-punch-list-template" },
+      { label: "construction change order", path: "/templates/proposals/construction-change-order" },
+      { label: "certificate of completion", path: "/templates/reports/certificate-of-completion" },
+    ],
+  },
+  "landscaping-work-order": {
+    metaTitle: "Landscaping Work Order Template (PDF & Word)",
+    description: "Free landscaping field work order itemizing mulch, shrubs, bed prep, haul-away labor, tax & client authorization before breaking ground.",
+    intro: "Authorize residential yard installations, mulching, and drainage cleanup clearly before crews unload nursery stock. Tracks sprinkler locate notes, plant counts, mulch yards, hourly crew labor, tax math, and initial plant watering care.",
+    audience: [
+      "Landscape installers quoting seasonal plantings, mulching, and bed edging",
+      "Property maintenance leads approving commercial curb-appeal refreshes",
+      "Yard care crews turning field site visits into fast paid invoices",
+    ],
+    steps: [
+      "Enter company contact info, property address, foreman name, and site-prep notes.",
+      "List exact mulch yards, nursery plant species/pot sizes, and crew labor hours.",
+      "Verify automatic subtotal, tax calculation, and total match approved estimate.",
+      "Collect client signature and share 21-day watering care guidance.",
+    ],
+    tips: [
+      "Always call 811 underground utility locate services before deep edging or tree auger digging.",
+      "Transition seasonal clients smoothly onto a Recurring Lawn Care Agreement.",
+    ],
+    faqs: [
+      {
+        question: "Why specify nursery pot size (1-gal vs 3-gal) on a landscaping work order?",
+        answer: "Container gallon size determines root maturity and wholesale cost—stating it clearly prevents size misunderstandings during planting.",
+      },
+      {
+        question: "Are plant survival guarantees normally conditioned on watering?",
+        answer: "Yes—noting explicit 3x-weekly root soaking guidance protects nurseries if homeowners omit watering during summer heat.",
+      },
+    ],
+    relatedHeading: "Related yard & contractor documents",
+    related: [
+      { label: "lawn care service agreement", path: "/templates/contracts/lawn-care-service-agreement" },
+      { label: "landscaping invoice template", path: "/templates/invoices/invoice-landscaping" },
+      { label: "landscaping quotation template", path: "/templates/quotations/landscaping-quotation" },
+    ],
+  },
+  "auto-repair-work-order": {
+    metaTitle: "Auto Repair Work Order Template (Free PDF)",
+    description: "Free automotive repair shop work order recording VIN, odometer mileage, diagnostic scan findings, OEM parts vs shop labor, tax & warranty.",
+    intro: "Run transparent service bays compliant with state automotive repair authorization laws. Documents 17-character VIN, drop-off odometer mileage, technician scan findings, brake/component part prices, ASE hourly labor, tax, and customer sign-off.",
+    audience: [
+      "Independent auto mechanics, brake shops, and fleet maintenance bays",
+      "Service writers documenting written customer repair approvals before teardown",
+      "Car owners keeping crisp maintenance and parts-warranty service logs",
+    ],
+    steps: [
+      "Record Shop contact details, Customer Name, vehicle year/make/model, VIN, and mileage.",
+      "Log initial OBD diagnostic findings and mechanical measurements (rotor thickness, pads).",
+      "Separate OEM/aftermarket part kits cleanly from technician hourly shop rates and tax.",
+      "Obtain customer repair authorization signature and display warranty terms.",
+    ],
+    tips: [
+      "Many state consumer automotive laws prohibit charging beyond written authorized estimates without documented customer callback approval.",
+      "Convert completed repair orders seamlessly into final customer receipts using our Auto Repair Invoice.",
+    ],
+    faqs: [
+      {
+        question: "Why record exact odometer mileage and 17-character VIN on auto repair work orders?",
+        answer: "VIN ensures accurate OEM part ordering across mid-year trim changes, while odometer mileage timestamps parts/labor warranties (e.g. 24-month / 24,000-mile coverage).",
+      },
+      {
+        question: "Should automotive parts and technician labor stay on separate lines?",
+        answer: "Yes—many state repair-shop statutes require separate subtotals for parts, sublet shop supplies/disposal, and labor hours.",
+      },
+    ],
+    relatedHeading: "Related automotive & shop templates",
+    related: [
+      { label: "auto repair invoice template", path: "/templates/invoices/invoice-auto-repair" },
+      { label: "vehicle bill of sale template", path: "/templates/contracts/vehicle-bill-of-sale" },
+      { label: "warranty certificate template", path: "/templates/contracts/warranty-certificate-template" },
+    ],
+  },
+  "lease-termination-notice": {
+    metaTitle: "Lease Termination Letter Template (PDF & Word)",
+    description: "Free residential lease termination letter stating property address, move-out date, inspection schedule & forwarding address for deposit refund.",
+    intro: "Give clean written notice ending a fixed-term or month-to-month residential lease cleanly under lease notice windows. Records property address, final move-out date, key-surrender scheduling, and forwarding address for security deposit return.",
+    audience: [
+      "Apartment and house tenants giving statutory 30-to-60-day move-out notice",
+      "Landlords documenting agreed lease end dates ahead of unit inspection",
+      "Relocating renters avoiding unwanted automatic month-to-month lease rollovers",
+    ],
+    steps: [
+      "Verify required advance notice window (commonly 30 or 60 days prior to rent cycle).",
+      "Enter Sender, Landlord/Management name, exact unit street address, and exit date.",
+      "Provide a clean forwarding mailing address for security deposit check delivery.",
+      "Schedule key handover and export PDF to send via tracked email + mail if required.",
+    ],
+    tips: [
+      "Send notice a few days ahead of the 1st-of-month rent cutoff so your final month is never charged for an unintended extra cycle.",
+      "Pair key surrender with a jointly signed Move-In/Move-Out Inspection Checklist.",
+    ],
+    faqs: [
+      {
+        question: "How much notice is required to terminate a residential lease without penalty?",
+        answer: "Most fixed leases require 30 to 60 calendar days written notice prior to lease expiration to prevent automatic month-to-month renewal.",
+      },
+      {
+        question: "Can a tenant break an active lease early using a standard termination notice?",
+        answer: "Early termination before fixed lease expiration normally requires either a mutually signed Early Termination Agreement, statutory military/habitability protection, or an agreed buyout fee.",
+      },
+    ],
+    relatedHeading: "Related rental move-out templates",
+    related: [
+      { label: "move-in move-out checklist", path: "/templates/reports/move-in-move-out-checklist" },
+      { label: "notice to vacate letter", path: "/templates/letters/notice-to-vacate-letter" },
+      { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
+    ],
+  },
 };

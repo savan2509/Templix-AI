@@ -51,4 +51,10 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "sublease-agreement-template": "2026-12-13",
   "employee-exit-checklist": "2026-12-13",
   "client-onboarding-checklist": "2026-12-13",
+  "lawn-care-service-agreement": "2026-12-13",
+  "move-in-move-out-checklist": "2026-12-13",
+  "construction-daily-log": "2026-12-13",
+  "landscaping-work-order": "2026-12-13",
+  "auto-repair-work-order": "2026-12-13",
+  "lease-termination-notice": "2026-12-13",
 };

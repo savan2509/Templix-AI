@@ -123,6 +123,12 @@ for (const slug of [
   "sublease-agreement-template",
   "employee-exit-checklist",
   "client-onboarding-checklist",
+  "lawn-care-service-agreement",
+  "move-in-move-out-checklist",
+  "construction-daily-log",
+  "landscaping-work-order",
+  "auto-repair-work-order",
+  "lease-termination-notice",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -163,6 +169,11 @@ for (const insightSlug of [
   "vendor-onboarding-form",
   "client-onboarding-checklist",
   "resume-qa-engineer",
+  "security-services-proposal",
+  "employment-confirmation-letter",
+  "lawn-care-service-agreement",
+  "auto-repair-work-order",
+  "quarterly-report",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }
