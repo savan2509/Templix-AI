@@ -96,7 +96,7 @@ export function extractFaqs(html: string): FaqEntry[] {
   return faqs;
 }
 
-/** schema.org FAQPage — earns the expandable Q&A rich result in Google. */
+/** FAQPage structured data derived from the visible questions and answers. */
 export function buildFaqSchema(faqs: FaqEntry[]) {
   return {
     "@context": "https://schema.org",
@@ -111,18 +111,18 @@ export function buildFaqSchema(faqs: FaqEntry[]) {
 
 // Category-appropriate FAQs for any blog post that doesn't already carry its own
 // "Frequently Asked Questions" section — so every article gets a visible FAQ
-// block and FAQPage rich-result eligibility. Mirrors the per-template FAQ
+// block with matching structured data. Mirrors the per-template FAQ
 // generator: the framing changes by category and references the post's topic.
 export function getBlogFaqs(post: { title: string; category?: string }): FaqEntry[] {
   const free: FaqEntry = {
     question: "Are the templates on Templix AI really free?",
     answer:
-      "Yes. Every template referenced in this guide is free to customize and download as PDF or Word, with no account and no watermark.",
+      "Yes. Templates are free to customize and export as PDF or Word. Sign in or choose the instant local workspace to open the editor. Local workspace documents stay in this browser.",
   };
   const exportQ: FaqEntry = {
     question: "Can I export the finished document to PDF and Word?",
     answer:
-      "Yes. Fill any template in the browser and export it to clean PDF or Word in a couple of clicks — the layout stays identical either way.",
+      "Yes. Open your template in the editor, update the content, then choose Export PDF or Word (.docx). Review the downloaded file before sharing; line wrapping and page breaks can differ between formats and applications.",
   };
 
   const byCategory: Record<string, FaqEntry[]> = {
@@ -158,7 +158,7 @@ export function getBlogFaqs(post: { title: string; category?: string }): FaqEntr
     ],
     Guides: [
       { question: "Do I need any special software to follow this guide?", answer: "No — you can do everything in your browser with Templix AI's free editor and templates, then export to PDF or Word." },
-      { question: "Are the templates mentioned here free?", answer: "Yes. Every template linked in this guide is free to customize and download, with no sign-up and no watermark." },
+      { question: "Are the templates mentioned here free?", answer: free.answer },
       exportQ, free,
     ],
   };

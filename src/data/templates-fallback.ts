@@ -53,6 +53,7 @@ import { expansionTemplates } from "./templates/expansion-templates";
 import { trending2026Templates } from "./templates/trending-2026-templates";
 import { highDemand2026Templates } from "./templates/high-demand-2026";
 import { highDemandExpansion2026Templates } from "./templates/high-demand-expansion-2026";
+import { highDemandWave3Templates } from "./templates/high-demand-wave3-2026";
 
 const rawFallbackTemplates: any[] = [
   ...aiConsultingSowTemplates,
@@ -98,6 +99,7 @@ const rawFallbackTemplates: any[] = [
   ...trending2026Templates,
   ...highDemand2026Templates,
   ...highDemandExpansion2026Templates,
+  ...highDemandWave3Templates,
 ];
 
 const seenTemplates = new Set<string>();

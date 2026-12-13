@@ -256,14 +256,6 @@ export default function Footer() {
               </Link>
               . No spam, unsubscribe anytime.
             </p>
-            {error && (
-              <p className="text-xs font-semibold text-red-500 dark:text-red-400">{error}</p>
-            )}
-            {submitted && !error && (
-              <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
-                Thanks! You&apos;re on the list — we&apos;ll be in touch.
-              </p>
-            )}
           </div>
         </div>
 
@@ -339,6 +331,16 @@ export default function Footer() {
                   {t.recommendationLetters}
                 </Link>
               </li>
+              <li>
+                <Link href={`/${locale}/templates/letters/salary-slip-format`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
+                  Salary Slip Format
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/templates/letters/experience-letter`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
+                  Experience Letter
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -375,7 +377,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link href={`/${locale}/use-cases`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
-                  Use Cases (90+)
+                  Use Cases (95)
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/compare`} className="text-zinc-500 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors">
+                  Compare Software (86)
                 </Link>
               </li>
               <li>

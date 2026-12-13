@@ -845,9 +845,22 @@ export default async function TemplatesPage({ params, searchParams }: PageProps)
             ? `/${locale}/templates/contracts/freelance-agreement`
             : categorySlug === "resumes"
             ? `/${locale}/templates/resumes/resume-software-engineer`
+            : categorySlug === "proposals"
+            ? `/${locale}/templates/proposals/event-proposal`
+            : categorySlug === "letters"
+            ? `/${locale}/templates/letters/salary-slip-format`
+            : categorySlug === "reports"
+            ? `/${locale}/templates/reports/weekly-timesheet-template`
+            : categorySlug === "business-plans"
+            ? `/${locale}/templates/business-plans/saas-business-plan`
+            : categorySlug === "quotations"
+            ? `/${locale}/templates/quotations/plumbing-quotation`
             : `/${locale}/templates/${categorySlug}`,
         },
-        { label: `${t.rsLegal} ${categoryDisplayName}`, url: `/${locale}/templates/contracts` },
+        {
+          label: categorySlug === "contracts" ? "Related Invoice Templates" : `${t.rsLegal} ${categoryDisplayName}`,
+          url: categorySlug === "contracts" ? `/${locale}/templates/invoices` : `/${locale}/templates/contracts`,
+        },
         { label: `Free ${categoryDisplayName} Tools`, url: `/${locale}/tools` },
         { label: `${categoryDisplayName} Writing Guides`, url: `/${locale}/blog` },
       ]

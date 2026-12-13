@@ -4,6 +4,7 @@ import { collectTemplateTokens, deriveFallbackValue, CONTEXT_SENSITIVE_FIELDS } 
 import { AI_CONSULTING_SOW_DEFAULTS } from "@/data/templates/ai-consulting-sow";
 import { HIGH_DEMAND_DEFAULTS } from "@/data/templates/high-demand-2026";
 import { HIGH_DEMAND_EXPANSION_DEFAULTS } from "@/data/templates/high-demand-expansion-2026";
+import { HIGH_DEMAND_WAVE3_DEFAULTS } from "@/data/templates/high-demand-wave3-2026";
 
 export const FIELD_DEFAULTS: Record<string, string> = {
   // — Universal / Shared —
@@ -616,6 +617,7 @@ export const SLUG_SPECIFIC_DEFAULTS: Record<string, Record<string, string>> = {
   "ai-consulting-statement-of-work": AI_CONSULTING_SOW_DEFAULTS,
   ...HIGH_DEMAND_DEFAULTS,
   ...HIGH_DEMAND_EXPANSION_DEFAULTS,
+  ...HIGH_DEMAND_WAVE3_DEFAULTS,
   "quotation-solar-panel-installation": {
     quoteNumber: "QT-SOLAR-2026-084",
     quoteDate: "July 12, 2026",

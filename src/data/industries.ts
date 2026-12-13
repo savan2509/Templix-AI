@@ -32,9 +32,13 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     recommendedTemplates: [
       { title: "Plumbing Service Invoice", slug: "invoice-plumbing", category: "invoices" },
       { title: "Plumbing Work Order Template", slug: "plumbing-work-order", category: "invoices" },
+      { title: "Electrical Work Order Template", slug: "electrical-work-order", category: "invoices" },
       { title: "Contractor Invoice Template", slug: "invoice-contractor", category: "invoices" },
       { title: "Construction Change Order", slug: "construction-change-order", category: "proposals" },
       { title: "Subcontractor Scope of Work (SOW)", slug: "subcontractor-scope-of-work", category: "proposals" },
+      { title: "Conditional Lien Waiver Template", slug: "conditional-lien-waiver", category: "contracts" },
+      { title: "Contractor Punch List Template", slug: "contractor-punch-list-template", category: "reports" },
+      { title: "Certificate of Completion", slug: "certificate-of-completion", category: "reports" },
       { title: "Independent Contractor Agreement", slug: "independent-contractor-agreement", category: "contracts" },
       { title: "HVAC Service Invoice", slug: "invoice-hvac-service", category: "invoices" },
     ],
@@ -65,9 +69,12 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     recommendedTemplates: [
       { title: "Rental Agreement Template", slug: "rental-agreement", category: "contracts" },
       { title: "Rental Invoice Template", slug: "invoice-rental", category: "invoices" },
+      { title: "Security Deposit Receipt", slug: "security-deposit-receipt", category: "invoices" },
+      { title: "Rent Receipt Template", slug: "rent-receipt", category: "invoices" },
+      { title: "Lease Renewal Letter Template", slug: "lease-renewal-letter", category: "letters" },
+      { title: "Late Rent Notice Letter", slug: "late-rent-notice-letter", category: "letters" },
       { title: "Cash & Payment Receipt Template", slug: "cash-payment-receipt", category: "invoices" },
       { title: "Bill of Sale Template", slug: "bill-of-sale-template", category: "contracts" },
-      { title: "Business Proposal", slug: "business-proposal", category: "proposals" },
     ],
     faqs: [
       {
@@ -92,9 +99,11 @@ export const INDUSTRIES_DATA: IndustryData[] = [
     recommendedTemplates: [
       { title: "Freelancer Invoice Template", slug: "invoice-freelancer", category: "invoices" },
       { title: "Timesheet Invoice Template", slug: "invoice-timesheet", category: "invoices" },
+      { title: "Statement of Account Template", slug: "statement-of-account", category: "invoices" },
       { title: "Freelance Agreement Contract", slug: "freelance-agreement", category: "contracts" },
       { title: "Cash & Payment Receipt Template", slug: "cash-payment-receipt", category: "invoices" },
       { title: "Web Design Proposal", slug: "web-design-proposal", category: "proposals" },
+      { title: "Warranty Certificate Template", slug: "warranty-certificate-template", category: "contracts" },
     ],
     faqs: [
       {
@@ -146,7 +155,9 @@ export const INDUSTRIES_DATA: IndustryData[] = [
       { title: "Consulting Invoice Template", slug: "invoice-consulting", category: "invoices" },
       { title: "Consulting Agreement Contract", slug: "consulting-agreement", category: "contracts" },
       { title: "Consulting Proposal", slug: "consulting-proposal", category: "proposals" },
-      { title: "Business Proposal", slug: "business-proposal", category: "proposals" },
+      { title: "Board Resolution Template", slug: "board-resolution-template", category: "contracts" },
+      { title: "Certificate of Completion", slug: "certificate-of-completion", category: "reports" },
+      { title: "Performance Improvement Plan (PIP)", slug: "performance-improvement-plan", category: "reports" },
     ],
     faqs: [
       {

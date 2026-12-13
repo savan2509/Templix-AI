@@ -101,6 +101,14 @@ for (const slug of [
   "weekly-timesheet-template",
   "meeting-minutes-template",
   "late-rent-notice-letter",
+  "electrical-work-order",
+  "bill-of-lading-template",
+  "certificate-of-completion",
+  "warranty-certificate-template",
+  "lease-renewal-letter",
+  "performance-improvement-plan",
+  "board-resolution-template",
+  "contractor-punch-list-template",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -125,6 +133,12 @@ for (const insightSlug of [
   "salary-slip-format",
   "resume-product-manager",
   "saas-business-plan",
+  "plumbing-work-order",
+  "gst-quotation",
+  "event-proposal",
+  "ai-consulting-statement-of-work",
+  "conditional-lien-waiver",
+  "confidentiality-agreement",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }

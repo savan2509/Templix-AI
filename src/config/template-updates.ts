@@ -29,4 +29,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "weekly-timesheet-template": "2026-12-12",
   "meeting-minutes-template": "2026-12-12",
   "late-rent-notice-letter": "2026-12-12",
+  "electrical-work-order": "2026-12-13",
+  "bill-of-lading-template": "2026-12-13",
+  "certificate-of-completion": "2026-12-13",
+  "warranty-certificate-template": "2026-12-13",
+  "lease-renewal-letter": "2026-12-13",
+  "performance-improvement-plan": "2026-12-13",
+  "board-resolution-template": "2026-12-13",
+  "contractor-punch-list-template": "2026-12-13",
 };

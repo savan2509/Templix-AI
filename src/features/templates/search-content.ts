@@ -895,4 +895,292 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
     ],
   },
+  "electrical-work-order": {
+    metaTitle: "Electrical Work Order Template (PDF & Word)",
+    description: "Free electrical service work order separating circuit diagnostics, breakers, wiring materials, licensed hourly labor, tax & sign-off. Export PDF or Word.",
+    intro: "Authorize residential and commercial electrical repairs before energizing circuits. Records contractor license credentials, circuit panel diagnostic findings, itemized breaker/wiring supplies, licensed labor hours, tax calculation, and customer approval.",
+    audience: [
+      "Master electricians and electrical contractors quoting panel upgrades or fault repairs",
+      "Property maintenance leads dispatching certified field technicians to multi-site buildings",
+      "Commercial service managers standardizing field authorization before final invoicing",
+    ],
+    steps: [
+      "Enter Electrical Contractor business details, state license ID, customer name, and service address.",
+      "Document circuit load testing and safety findings in Panel Inspection Notes.",
+      "Itemize breaker kits, copper wiring materials, and licensed labor hours with tax.",
+      "Obtain customer authorization signature on-site before proceeding with energized work.",
+    ],
+    tips: [
+      "Note NEC permit numbers and GFCI/AFCI code compliance updates explicitly for insurance and municipal records.",
+      "Convert completed hours cleanly into your final bill using our Electrician Invoice template.",
+    ],
+    faqs: [
+      {
+        question: "What does an electrical work order need that an invoice doesn't?",
+        answer: "A work order focuses on field diagnostic safety checks, lead technician assignment, permit references, and pre-work customer authorization before issuing the final tax invoice.",
+      },
+      {
+        question: "Should parts and electrician labor be listed separately?",
+        answer: "Yes — separating breaker hardware from licensed hourly diagnostic and installation labor prevents pricing confusion and clarifies manufacturer vs workmanship warranties.",
+      },
+    ],
+    relatedHeading: "Related electrical & contractor forms",
+    related: [
+      { label: "electrician invoice template", path: "/templates/invoices/invoice-electrician" },
+      { label: "electrical quotation template", path: "/templates/quotations/electrical-quotation" },
+      { label: "warranty certificate template", path: "/templates/contracts/warranty-certificate-template" },
+    ],
+  },
+  "bill-of-lading-template": {
+    metaTitle: "Free Straight Bill of Lading (BOL) Template",
+    description: "Free uniform straight bill of lading (BOL) template tracking shipper, consignee, SCAC code, NMFC freight class, pallet weight & dock signatures. Export PDF.",
+    intro: "Document domestic palletized and LTL freight shipments cleanly from warehouse dock to destination. Captures shipper and consignee addresses, carrier SCAC and seal numbers, NMFC freight class, gross weight, and receipt signatures.",
+    audience: [
+      "Manufacturers and wholesalers shipping LTL pallet freight across states",
+      "Warehouse managers and logistics coordinators issuing carrier dock paperwork",
+      "Small importers/distributors pairing freight BOLs with packing slips",
+    ],
+    steps: [
+      "Enter unique BOL number, ship date, Prepaid/Collect freight terms, and SCAC code.",
+      "Add Shipper, Consignee, and Motor Carrier trailer/seal details accurately.",
+      "List handling units (pallets, crates, cartons), NMFC class, and verified gross weights.",
+      "Collect shipper and carrier driver signatures after verifying handling counts at the dock.",
+    ],
+    tips: [
+      "Always record accurate NMFC freight classes and verified scale weights to avoid costly carrier re-classification surcharges.",
+      "Pair your Bill of Lading with a detailed SKU Packing Slip inside the lead carton.",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a Bill of Lading and a Packing Slip?",
+        answer: "A Bill of Lading is the legally binding transport contract and freight receipt between shipper and carrier, whereas a Packing Slip itemizes internal SKUs and quantities inside cartons for the buyer's warehouse.",
+      },
+      {
+        question: "What does FOB / Freight Terms mean on a BOL?",
+        answer: "Prepaid means the shipper pays freight charges; Collect bills the consignee/buyer at destination; Third-Party routes charges to a broker or parent account.",
+      },
+    ],
+    relatedHeading: "Related shipping & logistics documents",
+    related: [
+      { label: "packing slip template", path: "/templates/invoices/packing-slip-template" },
+      { label: "commercial shipping invoice", path: "/templates/invoices/invoice-commercial-shipping" },
+      { label: "delivery challan format", path: "/templates/invoices/delivery-challan" },
+    ],
+  },
+  "certificate-of-completion": {
+    metaTitle: "Certificate of Completion Template (Free PDF)",
+    description: "Free work & project certificate of completion confirming verified deliverables, final walk-through sign-off, warranty start date & final billing trigger.",
+    intro: "Formalize project handover and unlock final milestone or retainage payouts. Documents verified completed scope, site inspection acceptance, warranty commencement dates, and dual contractor/client signatures.",
+    audience: [
+      "General contractors and specialty trades closing residential or commercial projects",
+      "Agencies and IT consultants formalizing final client sprint sign-off",
+      "Facility managers archiving proof of completed building upgrades",
+    ],
+    steps: [
+      "Reference the Certificate ID, Completion Date, Project Name, and Master Contract ID.",
+      "Summarize verified installation work or accepted project deliverables clearly.",
+      "Confirm Warranty Start Date and duration alongside final walk-through exceptions.",
+      "Collect both contractor and client acceptance signatures prior to releasing retainage.",
+    ],
+    tips: [
+      "Attach any minor seasonal punch-list items separately so minor paint touch-ups do not delay substantial completion sign-off.",
+      "Pair this certificate with a Conditional or Unconditional Lien Waiver and your final retainage invoice.",
+    ],
+    faqs: [
+      {
+        question: "Why issue a Certificate of Work Completion before sending the final invoice?",
+        answer: "Written completion sign-off prevents retroactive scope disputes, establishes the legal start date of workmanship warranties, and triggers contractual release of held retainage.",
+      },
+      {
+        question: "Should a punch list be included inside the Certificate of Completion?",
+        answer: "Reference an attached punch list if minor cosmetic touch-ups remain; otherwise note zero open items at final inspection.",
+      },
+    ],
+    relatedHeading: "Related project closeout & construction forms",
+    related: [
+      { label: "contractor punch list template", path: "/templates/reports/contractor-punch-list-template" },
+      { label: "unconditional lien waiver", path: "/templates/contracts/unconditional-lien-waiver" },
+      { label: "warranty certificate template", path: "/templates/contracts/warranty-certificate-template" },
+    ],
+  },
+  "warranty-certificate-template": {
+    metaTitle: "Workmanship Warranty Certificate (PDF & Word)",
+    description: "Free workmanship and parts warranty certificate outlining effective coverage dates, covered repairs, explicit exclusions & claim steps. Export PDF or Word.",
+    intro: "Build buyer confidence after service installations and commercial build-outs. Clearly specifies effective vs expiration dates, linked paid invoice number, covered labor/materials, reasonable maintenance exclusions, and direct claim instructions.",
+    audience: [
+      "Plumbing, HVAC, electrical, and roofing contractors backing installation workmanship",
+      "Custom fabricators and equipment installers issuing standardized buyer coverage",
+      "Small appliance or solar EPC firms formalizing labor-only vs OEM warranty splits",
+    ],
+    steps: [
+      "Link the Warranty ID to the customer's original paid Invoice Reference and address.",
+      "Define explicit start and expiration dates alongside exact covered components or labor.",
+      "List clear exclusions (e.g., missed annual filter servicing, third-party modifications).",
+      "Provide a single email and phone channel for rapid warranty dispatch.",
+    ],
+    tips: [
+      "Keep manufacturer parts warranty terms separate from contractor labor coverage so customers know who covers shipping vs technician hours after Year 1.",
+      "Issue your warranty certificate immediately upon full payment settlement.",
+    ],
+    faqs: [
+      {
+        question: "What makes a contractor workmanship warranty enforceable and clear?",
+        answer: "State exact start/expiration dates, tie coverage to an invoice ID and installation address, specify required owner upkeep, and clarify whether replacement labor costs are covered.",
+      },
+      {
+        question: "Does a warranty stay valid if a home or building is sold?",
+        answer: "Clarify explicitly inside Covered Workmanship whether warranty rights apply strictly to the original contracting customer or are transferable upon notice.",
+      },
+    ],
+    relatedHeading: "Related service invoices & completion forms",
+    related: [
+      { label: "plumbing invoice template", path: "/templates/invoices/invoice-plumbing" },
+      { label: "certificate of completion", path: "/templates/reports/certificate-of-completion" },
+      { label: "hvac work order template", path: "/templates/invoices/hvac-work-order" },
+    ],
+  },
+  "lease-renewal-letter": {
+    metaTitle: "Free Lease Renewal Letter Template (PDF & Word)",
+    description: "Free residential lease renewal offer letter outlining new term dates, updated monthly rent, response deadline & tenant acceptance block. Export PDF or Word.",
+    intro: "Keep reliable tenants without last-minute turnover vacancies. Presents current vs proposed renewal rent transparently alongside new lease term dates, response cutoff dates, and confirmation signatures.",
+    audience: [
+      "Independent residential landlords sending 60-to-90-day renewal options",
+      "Property management teams standardizing annual tenant retention notices",
+      "Real estate investors documenting clear rent adjustments cleanly",
+    ],
+    steps: [
+      "Send 60–90 days before current lease expiration with exact unit address and tenant names.",
+      "Contrast current rent rate cleanly against proposed renewal rate and fixed term options.",
+      "Set a clear Tenant Response Deadline matching lease notice provisions.",
+      "Upon tenant acceptance, attach a brief Renewal Addendum or execute an updated Rental Agreement.",
+    ],
+    tips: [
+      "Check municipal rent-cap ceilings and statutory notice periods before finalizing renewal increases.",
+      "Note explicitly that existing security deposits carry forward under the renewed term.",
+    ],
+    faqs: [
+      {
+        question: "How far in advance should landlords send a lease renewal letter?",
+        answer: "Typically 60 to 90 days before lease expiration, giving tenants ample time under state or local notice rules to accept the renewal or deliver a notice to vacate.",
+      },
+      {
+        question: "Does signing a lease renewal offer replace the full lease?",
+        answer: "It records the tenant's formal choice and updated rent/dates; pair acceptance with a countersigned Renewal Addendum or updated Rental Agreement referencing the original covenants.",
+      },
+    ],
+    relatedHeading: "Related landlord & property management forms",
+    related: [
+      { label: "rental agreement template", path: "/templates/contracts/rental-agreement" },
+      { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
+      { label: "late rent notice letter", path: "/templates/letters/late-rent-notice-letter" },
+    ],
+  },
+  "performance-improvement-plan": {
+    metaTitle: "Performance Improvement Plan (PIP) Template",
+    description: "Structured HR PIP template detailing documented performance gaps, 30/60/90-day measurable targets, coaching checkpoints & evaluation outcomes.",
+    intro: "Conduct fair, measurable employee performance coaching with clear documentation. Captures concrete SLA/deliverable gaps, realistic 30-to-60-day improvement checkpoints, committed manager support resources, and transparent outcome expectations.",
+    audience: [
+      "HR business partners and people-ops leads supporting structured performance coaching",
+      "Engineering, sales, and operations managers documenting objective 60-day targets",
+      "Growing startups standardizing compliant HR review workflows",
+    ],
+    steps: [
+      "Document specific, dated performance examples rather than vague personality traits.",
+      "Set 2–3 quantitative milestones in the table with clear Days 1–30 and 1–60 targets.",
+      "Specify weekly coaching meetings, pairing, or training the company commits to provide.",
+      "Schedule a firm final review date and collect signature acknowledging receipt.",
+    ],
+    tips: [
+      "Every target on a PIP must be realistically achievable within the stated window if coached effectively.",
+      "Keep notes from every weekly Thursday/Monday check-in aligned cleanly with HR policy.",
+    ],
+    faqs: [
+      {
+        question: "How long should an employee Performance Improvement Plan last?",
+        answer: "Most commercial PIPs run 30, 60, or 90 days depending on role complexity, allowing enough runway for structured manager check-ins and measurable behavior turnaround.",
+      },
+      {
+        question: "Does employee signing mean they agree with every criticism?",
+        answer: "No — labeling the line 'Receipt Acknowledged' clarifies the employee received and reviewed the targets in writing, even if they hold differing views.",
+      },
+    ],
+    relatedHeading: "Related HR letters & performance forms",
+    related: [
+      { label: "employee warning letter", path: "/templates/letters/warning-letter" },
+      { label: "employee performance report", path: "/templates/reports/employee-performance-report" },
+      { label: "termination letter template", path: "/templates/letters/termination-letter" },
+    ],
+  },
+  "board-resolution-template": {
+    metaTitle: "Corporate Board Resolution Template (PDF & Word)",
+    description: "Free board of directors resolution template for corporate bank accounts, officer signatory powers & contract approvals with quorum vote record.",
+    intro: "Generate clean corporate governance documentation required by commercial banks, lenders, and enterprise partners. Includes formal WHEREAS recitals, adopted resolution clauses, director voting count, and Corporate Secretary certification.",
+    audience: [
+      "Startup founders and corporate secretaries opening business bank or treasury accounts",
+      "LLC managers or C-Corp boards approving commercial leases, loans, or signatory powers",
+      "Nonprofit boards ratifying annual budgets or grant signatory authority",
+    ],
+    steps: [
+      "Enter legal Corporation Name, state/jurisdiction of incorporation, and effective date.",
+      "Name the authorized executive/officer and third-party bank or counterparty cleanly.",
+      "Record unanimous written consent or exact director vote tally (For / Opposed).",
+      "Have the Corporate Secretary and Board Chair sign and file permanently in the minute book.",
+    ],
+    tips: [
+      "Commercial banks often request exact statutory wording authorizing checking, ACH, and wire limits—confirm whether the bank provides supplemental forms.",
+      "Keep all adopted resolutions numbered sequentially inside your corporate binder.",
+    ],
+    faqs: [
+      {
+        question: "Can a board resolution be passed without an in-person board meeting?",
+        answer: "Yes — most corporate statutes allow Unanimous Written Consent resolutions in lieu of a special meeting when signed by all active directors and permitted by company bylaws.",
+      },
+      {
+        question: "Who signs a certified corporate board resolution?",
+        answer: "Typically the Corporate Secretary (certifying quorum adoption and minute-book accuracy) alongside the Board Chair or directors consenting.",
+      },
+    ],
+    relatedHeading: "Related corporate & equity documents",
+    related: [
+      { label: "cofounder agreement template", path: "/templates/contracts/cofounder-agreement" },
+      { label: "partnership agreement template", path: "/templates/contracts/partnership-agreement" },
+      { label: "meeting minutes template", path: "/templates/reports/meeting-minutes-template" },
+    ],
+  },
+  "contractor-punch-list-template": {
+    metaTitle: "Construction Punch List Template (Free PDF)",
+    description: "Free closeout construction punch list tracking room deficiencies, assigned trades, completion deadlines, retainage holdback & homeowner sign-off.",
+    intro: "Close residential and commercial builds without lingering loose ends. Organizes walk-through deficiencies room by room alongside responsible subcontractors, target cure dates, retainage release conditions, and dual sign-off.",
+    audience: [
+      "General contractors and site superintendents running substantial completion walk-throughs",
+      "Custom homebuilders and remodelers coordinating paint, millwork, and electrical touch-ups",
+      "Property owners tracking final pre-payout fixes systematically",
+    ],
+    steps: [
+      "Record Walk-Through Inspection Date, Target Cure Date, project address, and superintendent.",
+      "List each deficiency concisely by room and assign directly to the responsible trade.",
+      "Specify clear contract retainage payout conditions tied to listed item completion.",
+      "Sign jointly upon walk-through and re-initial each line as trades close them out.",
+    ],
+    tips: [
+      "Take wide + close-up photos of every numbered punch item during the walk-through so trade crews know exact locations.",
+      "Separate minor warranty punch items from disputed extra work so retainage payout stays smooth.",
+    ],
+    faqs: [
+      {
+        question: "When in a construction project is a punch list created?",
+        answer: "Right at Substantial Completion—when the building or remodel is usable for its intended purpose and only minor trim, paint, calibration, or cosmetic corrections remain.",
+      },
+      {
+        question: "Should final payment wait on punch-list items?",
+        answer: "Standard industry practice releases main progress draws at substantial completion while holding back an agreed proportion (or retainage) solely until punch-list sign-off.",
+      },
+    ],
+    relatedHeading: "Related contractor closeout forms",
+    related: [
+      { label: "certificate of completion", path: "/templates/reports/certificate-of-completion" },
+      { label: "construction change order", path: "/templates/proposals/construction-change-order" },
+      { label: "unconditional lien waiver", path: "/templates/contracts/unconditional-lien-waiver" },
+    ],
+  },
 };
