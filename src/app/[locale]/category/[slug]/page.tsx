@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCategoryHub, CATEGORY_HUBS } from "@/data/categories";
 import { allFallbackTemplates } from "@/data/templates-fallback";
+import { TEMPLATE_UPDATED_AT } from "@/config/template-updates";
 import { getProfessionsByCategory } from "@/features/templates/profession-content";
 import { SEOEngine } from "@/services/seo";
 import { normalizeLocaleHref } from "@/lib/seo/href";
@@ -58,10 +59,15 @@ export default async function CategoryDetailPage({ params }: PageProps) {
 
   const canonicalUrl = `${siteConfig.url}/${locale}/category/${category.slug}`;
 
-  // Fetch templates for this category
-  const matchingTemplates = allFallbackTemplates.filter(
-    (t) => t.categorySlug === category.categorySlug
-  ).slice(0, 12);
+  // Fetch priority templates first (Search Console / updated templates), then fill up to 16
+  const matchingTemplates = allFallbackTemplates
+    .filter((t) => t.categorySlug === category.categorySlug)
+    .sort((a, b) => {
+      const da = TEMPLATE_UPDATED_AT[a.slug] ?? "";
+      const db = TEMPLATE_UPDATED_AT[b.slug] ?? "";
+      return db.localeCompare(da);
+    })
+    .slice(0, 16);
 
   // Fetch all role and industry variants for this category
   const roleVariants = getProfessionsByCategory(category.categorySlug);
@@ -105,11 +111,21 @@ export default async function CategoryDetailPage({ params }: PageProps) {
     })),
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/${locale}` },
+      { "@type": "ListItem", position: 2, name: "Category Hubs", item: `${siteConfig.url}/${locale}/category` },
+      { "@type": "ListItem", position: 3, name: category.name, item: canonicalUrl },
+    ],
+  };
+
   return (
     <>
       <Navbar />
       <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-50 py-8 sm:py-12">
-        <Schema data={[collectionSchema, faqSchema]} />
+        <Schema data={[collectionSchema, faqSchema, breadcrumbSchema]} />
 
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
           <div>

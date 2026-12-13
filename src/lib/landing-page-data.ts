@@ -99,25 +99,71 @@ const COMMON_RESUME_TEMPLATES = [
 
 const COMMON_INVOICE_TEMPLATES = [
   { name: "Standard Freelance Invoice", href: "/templates/invoices/invoice-freelancer", category: "invoices" },
+  { name: "Plumbing Service Invoice", href: "/templates/invoices/invoice-plumbing", category: "invoices" },
+  { name: "Timesheet Hourly Invoice", href: "/templates/invoices/invoice-timesheet", category: "invoices" },
+  { name: "Catering Event Invoice", href: "/templates/invoices/invoice-catering", category: "invoices" },
   { name: "Contractor Hourly Invoice", href: "/templates/invoices/invoice-contractor", category: "invoices" },
+  { name: "Statement of Account Template", href: "/templates/invoices/statement-of-account", category: "invoices" },
+  { name: "Plumbing Work Order Template", href: "/templates/invoices/plumbing-work-order", category: "invoices" },
+  { name: "Electrical Work Order Template", href: "/templates/invoices/electrical-work-order", category: "invoices" },
   { name: "GST Tax Invoice (India)", href: "/templates/invoices/invoice-gst", category: "invoices" },
   { name: "Small Business Sales Invoice", href: "/templates/invoices/invoice-small-business", category: "invoices" },
   { name: "Web Developer Project Invoice", href: "/templates/invoices/invoice-web-developer", category: "invoices" },
   { name: "Consulting Services Invoice", href: "/templates/invoices/invoice-consulting", category: "invoices" },
   { name: "Cleaning Service Invoice", href: "/templates/invoices/invoice-cleaning-service", category: "invoices" },
-  { name: "Photography & Studio Invoice", href: "/templates/invoices/invoice-photography", category: "invoices" },
   { name: "HVAC Service Invoice", href: "/templates/invoices/invoice-hvac-service", category: "invoices" },
   { name: "Milestone Payment Invoice", href: "/templates/invoices/invoice-milestone", category: "invoices" },
   { name: "Commercial Retainer Invoice", href: "/templates/invoices/invoice-retainer", category: "invoices" },
   { name: "Pro Forma Invoice Template", href: "/templates/invoices/invoice-proforma", category: "invoices" },
-  { name: "Medical & Dental Practice Invoice", href: "/templates/invoices/invoice-medical", category: "invoices" },
-  { name: "Auto Repair Shop Invoice", href: "/templates/invoices/invoice-auto-repair", category: "invoices" },
+  { name: "Cash & Payment Receipt", href: "/templates/invoices/cash-payment-receipt", category: "invoices" },
   { name: "Legal Services Invoice", href: "/templates/invoices/invoice-legal-services", category: "invoices" },
   { name: "Rental Property Invoice", href: "/templates/invoices/invoice-rental", category: "invoices" },
-  { name: "Transport & Logistics Invoice", href: "/templates/invoices/invoice-transport-logistics", category: "invoices" },
-  { name: "Event Planning Services Invoice", href: "/templates/invoices/invoice-event-planning", category: "invoices" },
-  { name: "Landscaping & Lawn Care Invoice", href: "/templates/invoices/invoice-landscaping", category: "invoices" },
-  { name: "Marketing Agency Invoice", href: "/templates/invoices/invoice-marketing-agency", category: "invoices" },
+];
+
+const COMMON_CONTRACT_TEMPLATES = [
+  { name: "Service Agreement Contract", href: "/templates/contracts/service-agreement", category: "contracts" },
+  { name: "NDA Non-Disclosure Agreement", href: "/templates/contracts/nda-template", category: "contracts" },
+  { name: "Independent Contractor Agreement", href: "/templates/contracts/independent-contractor-agreement", category: "contracts" },
+  { name: "Freelance Agreement Contract", href: "/templates/contracts/freelance-agreement", category: "contracts" },
+  { name: "Conditional Lien Waiver Form", href: "/templates/contracts/conditional-lien-waiver", category: "contracts" },
+  { name: "Unconditional Lien Waiver Form", href: "/templates/contracts/unconditional-lien-waiver", category: "contracts" },
+  { name: "Final Unconditional Lien Waiver", href: "/templates/contracts/subcontractor-lien-waiver-final", category: "contracts" },
+  { name: "Straight Bill of Lading (BOL)", href: "/templates/contracts/bill-of-lading-template", category: "contracts" },
+  { name: "Bill of Sale Template", href: "/templates/contracts/bill-of-sale-template", category: "contracts" },
+  { name: "Vehicle Bill of Sale", href: "/templates/contracts/vehicle-bill-of-sale", category: "contracts" },
+  { name: "Promissory Note Template", href: "/templates/contracts/promissory-note-template", category: "contracts" },
+  { name: "Rental Agreement Lease", href: "/templates/contracts/rental-agreement", category: "contracts" },
+  { name: "Employment Contract Template", href: "/templates/contracts/employment-contract", category: "contracts" },
+  { name: "Partnership Agreement", href: "/templates/contracts/partnership-agreement", category: "contracts" },
+  { name: "Consulting Agreement", href: "/templates/contracts/consulting-agreement", category: "contracts" },
+  { name: "Subcontractor Agreement", href: "/templates/contracts/subcontractor-agreement", category: "contracts" },
+  { name: "Warranty Certificate Template", href: "/templates/contracts/warranty-certificate-template", category: "contracts" },
+  { name: "Board Resolution Template", href: "/templates/contracts/board-resolution-template", category: "contracts" },
+  { name: "Co-Founder Agreement", href: "/templates/contracts/cofounder-agreement", category: "contracts" },
+  { name: "Retainer Agreement Contract", href: "/templates/contracts/retainer-agreement", category: "contracts" },
+];
+
+const COMMON_PROPOSAL_TEMPLATES = [
+  { name: "Event Proposal Template", href: "/templates/proposals/event-proposal", category: "proposals" },
+  { name: "AI Consulting SOW Template", href: "/templates/proposals/ai-consulting-statement-of-work", category: "proposals" },
+  { name: "Business Proposal Template", href: "/templates/proposals/business-proposal", category: "proposals" },
+  { name: "Project Proposal Template", href: "/templates/proposals/project-proposal", category: "proposals" },
+  { name: "Project Change Request (CR)", href: "/templates/proposals/change-request-form", category: "proposals" },
+  { name: "Construction Change Order", href: "/templates/proposals/construction-change-order", category: "proposals" },
+  { name: "Subcontractor Scope of Work", href: "/templates/proposals/subcontractor-scope-of-work", category: "proposals" },
+  { name: "Software Development Proposal", href: "/templates/proposals/software-development-proposal", category: "proposals" },
+  { name: "Digital Marketing Proposal", href: "/templates/proposals/digital-marketing-proposal", category: "proposals" },
+  { name: "SEO Services Proposal", href: "/templates/proposals/seo-services-proposal", category: "proposals" },
+  { name: "Web Design Proposal", href: "/templates/proposals/web-design-proposal", category: "proposals" },
+  { name: "Consulting Proposal", href: "/templates/proposals/consulting-proposal", category: "proposals" },
+  { name: "Catering Proposal Template", href: "/templates/proposals/catering-proposal", category: "proposals" },
+  { name: "Construction Bid Proposal", href: "/templates/proposals/construction-bid-proposal", category: "proposals" },
+  { name: "One-Page Executive Proposal", href: "/templates/proposals/proposal-one-page", category: "proposals" },
+  { name: "Marketing Proposal Template", href: "/templates/proposals/marketing-proposal", category: "proposals" },
+  { name: "Branding Proposal Template", href: "/templates/proposals/branding-proposal", category: "proposals" },
+  { name: "Grant Proposal Template", href: "/templates/proposals/grant-proposal", category: "proposals" },
+  { name: "Sponsorship Proposal", href: "/templates/proposals/sponsorship-proposal", category: "proposals" },
+  { name: "IT Project Proposal", href: "/templates/proposals/it-project-proposal", category: "proposals" },
 ];
 
 // Helper to create a comprehensive 15-section Landing Page entry
@@ -136,11 +182,35 @@ function createLandingEntry(
   const isProposal = type === "proposal";
   const isContract = type === "contract";
 
-  const templates = isInvoice || isProposal || isContract
+  const templates = isInvoice
     ? COMMON_INVOICE_TEMPLATES
+    : isContract
+    ? COMMON_CONTRACT_TEMPLATES
+    : isProposal
+    ? COMMON_PROPOSAL_TEMPLATES
     : COMMON_RESUME_TEMPLATES;
 
   const isResume = type === "resume" || type === "letter";
+  const sampleExamples = isInvoice
+    ? [
+        { title: "Sample Itemized Invoice Output", content: `Itemized Parts & Labor: Tankless Water Heater Assembly ($920.00) + Master Plumbing Installation ($305.00). Subtotal $1,225.00 + 8% Tax ($98.00) = $1,323.00 Due Net 15.` },
+        { title: "Custom Prompt Result", content: `Input: "Biweekly hourly consulting bill for 40 hours at $95/hr with 8% tax." Output: Clean tabular invoice with hours log, subtotal $3,800.00, tax $304.00, and ACH payment instructions.` },
+      ]
+    : isContract
+    ? [
+        { title: "Sample Commercial Clause Output", content: `Intellectual Property & Payment Term: Contractor assigns ownership of final deliverables upon receipt of cleared final payment; invoices payable Net 15 under mutually executed Statement of Work.` },
+        { title: "Custom Prompt Result", content: `Input: "Mutual NDA for SaaS software product demo and API review." Output: Concise confidentiality clause with 3-year survival, standard public-domain carve-outs, and dual signature blocks.` },
+      ]
+    : isProposal
+    ? [
+        { title: "Sample Executive Proposal Scope", content: `Objective & Milestones: Deliver Phase 1 Discovery, UX Wireframes, and Sprint Implementation over 6 weeks with fixed milestone billing (40% kickoff, 30% staging, 30% launch) and explicit change-control terms.` },
+        { title: "Custom Prompt Result", content: `Input: "Corporate conference event proposal for 250 guests covering staging, catering, and run-of-show." Output: Structured KPI objectives, catering/AV budget breakdown, and client responsibility timeline.` },
+      ]
+    : [
+        { title: "Sample High-Impact Output", content: `Professional ${h1} document structured for clean visual hierarchy and smooth HR software parsing.` },
+        { title: "Custom Prompt Result", content: `Input: "Senior Engineer with 6 years experience in distributed systems." Output: "Led cross-functional team of 8 engineers delivering 99.99% uptime across core customer API workflows."` },
+      ];
+
   return {
     slug,
     h1,
@@ -148,7 +218,7 @@ function createLandingEntry(
     secondaryKeywords,
     metaTitle,
     metaDescription,
-    heroSubtitle: `Generate structured, client- and recruiter-ready ${primaryKeyword} documents online — zero watermarks and clean PDF or Word export.`,
+    heroSubtitle: `Generate structured, ${isResume ? "recruiter-ready" : "client-ready"} ${primaryKeyword} documents online — zero watermarks and clean PDF or Word export.`,
     toolSlug,
     categorySlug,
     whatIsThis: `The ${h1} by Templix AI is a structured document creation workflow designed to build clean, business-ready files in minutes. Whether you are preparing a resume, agreement, proposal, or invoice, Templix AI pairs ready layouts with optional AI writing assistance.`,
@@ -176,10 +246,7 @@ function createLandingEntry(
       { role: "Small Business Owners", desc: "Streamline operations with legal contracts, proposals, invoices, and payment receipts." },
       { role: "HR & Recruitment Teams", desc: "Generate compliant offer letters, termination notices, and job descriptions in minutes." },
     ],
-    examples: [
-      { title: "Sample High-Impact Output", content: `Professional ${h1} document optimized for search engines and ATS screeners. Features clean typography, exact alignment, and verified structural hierarchy.` },
-      { title: "Custom Prompt Result", content: `Input: "Senior Software Engineer with 6 years experience in distributed systems." Output: "Led cross-functional team of 8 engineers delivering 99.99% uptime for core payments API."` },
-    ],
+    examples: sampleExamples,
     faqs: [
       { q: `What is the ${h1}?`, a: `The ${h1} is a free AI-powered online generator by Templix AI that automates professional document creation in under two minutes.` },
       { q: `Is the ${h1} completely free?`, a: `Yes. Templix AI provides free access to generate, edit, and export documents with zero hidden fees or required credit cards.` },

@@ -1183,4 +1183,292 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "unconditional lien waiver", path: "/templates/contracts/unconditional-lien-waiver" },
     ],
   },
+  "roofing-work-order": {
+    metaTitle: "Roofing Work Order Template (PDF & Word)",
+    description: "Free roofing work order template separating pitch inspection, flashing & shingle bundles, tear-off labor, tax & homeowner authorization. Export PDF.",
+    intro: "Authorize residential and commercial roof repairs with clean material-to-labor breakdowns. Records shingle bundle counts, valley flashing specs, pitch diagnostics, tax, workmanship leak guarantee, and property owner signature.",
+    audience: [
+      "Roofing contractors estimating shingle repairs, leak flashing, and valley replacements",
+      "Storm-restoration estimators documenting clean inspection findings on-site",
+      "General contractors dispatching specialized roofing repair crews",
+    ],
+    steps: [
+      "Enter Roofing Contractor credentials, state license ID, and job site address.",
+      "Summarize pitch inspection findings and leak origin inside Roof Inspection Notes.",
+      "Itemize step flashing, shingle bundles, and tear-off crew labor with automatic tax math.",
+      "Obtain property owner authorization before ordering roof drop supplies.",
+    ],
+    tips: [
+      "Clarify explicitly in inspection notes whether rotten plywood decking boards discovered after tear-off incur a fixed per-sheet allowance.",
+      "Convert finished jobs into final payment receipts with our Roofing Invoice template.",
+    ],
+    faqs: [
+      {
+        question: "What should a roofing work order show separately from a general quote?",
+        answer: "Include active leak diagnostics, licensed crew lead details, magnetic nail sweep cleanup, explicit workmanship leak coverage duration, and homeowner authorization before work starts.",
+      },
+      {
+        question: "Are disposal and tear-off labor usually included on the work order?",
+        answer: "Yes—separating tear-off and disposal labor from flashing/shingle materials avoids mid-job pricing disputes.",
+      },
+    ],
+    relatedHeading: "Related roofing & contractor forms",
+    related: [
+      { label: "roofing invoice template", path: "/templates/invoices/invoice-roofing" },
+      { label: "roofing quotation template", path: "/templates/quotations/roofing-quotation" },
+      { label: "warranty certificate template", path: "/templates/contracts/warranty-certificate-template" },
+    ],
+  },
+  "painting-work-order": {
+    metaTitle: "Painting Work Order Template (PDF & Word)",
+    description: "Free interior & exterior painting work order separating surface prep, paint color/sheen codes, gallon allowances, labor & owner sign-off. Export PDF.",
+    intro: "Document paint color codes, wall prep scope, and sheen levels before a single brush touches drywall. Keeps room prep hours, primer/finish coatings, tax calculation, and adhesion guarantees clear between crew and client.",
+    audience: [
+      "Residential and commercial painting contractors scoping repaints and move-out refreshes",
+      "Property managers dispatching interior unit turn painting crews",
+      "Homeowners confirming exact Sherwin-Williams/Benjamin Moore codes in writing",
+    ],
+    steps: [
+      "Enter contractor details, client premises, crew lead, and start/completion dates.",
+      "Record exact manufacturer paint codes and room sheen specs (eggshell, satin, semi-gloss).",
+      "Break down caulking/masking prep, paint gallons, and two-coat labor cleanly.",
+      "Collect client color authorization signature before tinting custom gallon cans.",
+    ],
+    tips: [
+      "Getting signed approval on exact color swatch numbers protects your crew against costly last-minute repaint requests.",
+      "Issue completed billing cleanly using our Painting Invoice template.",
+    ],
+    faqs: [
+      {
+        question: "Why specify color codes and sheen on a painting work order?",
+        answer: "Custom-tinted paint cans cannot be returned—written swatch codes prevent color misunderstandings and double as a touch-up record later.",
+      },
+      {
+        question: "Should drywall patching and caulking appear separately from finish coats?",
+        answer: "Yes. Separating wall preparation from two-coat finish rolling lets clients verify prep labor fairly.",
+      },
+    ],
+    relatedHeading: "Related painting & trade forms",
+    related: [
+      { label: "painting invoice template", path: "/templates/invoices/invoice-painting" },
+      { label: "painting quotation template", path: "/templates/quotations/painting-quotation" },
+      { label: "cash payment receipt template", path: "/templates/invoices/cash-payment-receipt" },
+    ],
+  },
+  "moving-work-order": {
+    metaTitle: "Moving Work Order Template (PDF & Word)",
+    description: "Free moving & relocation work order tracking USDOT ID, origin/destination addresses, 3-mover crew hours, packing supplies, cargo valuation & sign-off.",
+    intro: "Standardize residential and office relocations from truck dispatch to final delivery sign-off. Captures USDOT carrier credentials, origin/destination routing, inventory notes, hourly crew math, fuel surcharges, and cargo valuation acceptance.",
+    audience: [
+      "Independent moving carriers and van lines dispatching local/regional crew jobs",
+      "Office relocation coordinators documenting commercial moves cleanly",
+      "Shippers requesting written hourly breakdown and delivery exception sign-off",
+    ],
+    steps: [
+      "Record USDOT license number, move date, crew captain, and origin/destination addresses.",
+      "Summarize room inventory, elevator/stair notes, and fragile packing items.",
+      "List wardrobe kits, crew hourly rate totals, and flat dispatch surcharge cleanly.",
+      "Obtain shipper sign-off verifying intact room-by-room placement at destination.",
+    ],
+    tips: [
+      "Record stair flights, long-carry elevator waits, and appliance disconnect notes upfront before leaving origin.",
+      "Pair completed residential moves with our Moving Services Invoice template.",
+    ],
+    faqs: [
+      {
+        question: "What valuation disclosure belongs on a residential moving work order?",
+        answer: "Always note whether basic Released Value Protection ($0.60 per pound per article) applies or whether the customer elected Full Value Replacement coverage.",
+      },
+      {
+        question: "Should crew drive time or fuel fees appear separately from loading hours?",
+        answer: "Yes—listing truck dispatch/fuel flat charges separately from on-site load/unload hours increases invoice clarity.",
+      },
+    ],
+    relatedHeading: "Related moving & logistics forms",
+    related: [
+      { label: "moving services invoice", path: "/templates/invoices/invoice-moving-services" },
+      { label: "bill of lading template", path: "/templates/contracts/bill-of-lading-template" },
+      { label: "moving services quotation", path: "/templates/quotations/moving-services-quotation" },
+    ],
+  },
+  "change-request-form": {
+    metaTitle: "Project Change Request Form (CR) Template",
+    description: "Free IT & agency change request form (CR) capturing scope addition, business justification, incremental fee, sprint schedule shift & client sign-off.",
+    intro: "Control mid-project feature requests and scope creep on software, marketing, and consulting builds. Documents requested scope additions, business rationale, exact hours/fee delta, revised delivery timeline, and stakeholder sign-off.",
+    audience: [
+      "Software consultancies and digital agencies handling mid-sprint client additions",
+      "Product managers and PMOs maintaining formal scope audit trails under an MSA",
+      "Freelancers turning 'quick extra requests' into clearly approved paid add-ons",
+    ],
+    steps: [
+      "Link the Change Request ID to your active Project Name and Master SOW reference.",
+      "Describe the exact new deliverable and business rationale clearly.",
+      "Spell out added engineering/design hours, fee delta, and target milestone shift.",
+      "Wait for written client sponsor authorization before placing items into sprint.",
+    ],
+    tips: [
+      "Even zero-cost trade-off swaps benefit from a signed Change Request so timeline shifts stay mutually agreed.",
+      "Pair physical building changes with our Construction Change Order template.",
+    ],
+    faqs: [
+      {
+        question: "When should an agency or dev team send a Change Request Form?",
+        answer: "Send a CR any time a stakeholder requests features, integrations, or timeline accelerations not explicitly covered in the signed Statement of Work.",
+      },
+      {
+        question: "Does a Change Request cancel the original SOW?",
+        answer: "No—it amends only the specific deliverables, budget delta, and milestone target dates described in the CR.",
+      },
+    ],
+    relatedHeading: "Related SOW & proposal templates",
+    related: [
+      { label: "AI consulting SOW template", path: "/templates/proposals/ai-consulting-statement-of-work" },
+      { label: "construction change order", path: "/templates/proposals/construction-change-order" },
+      { label: "software development proposal", path: "/templates/proposals/software-development-proposal" },
+    ],
+  },
+  "expense-reimbursement-form": {
+    metaTitle: "Expense Reimbursement Form Template (Free PDF)",
+    description: "Free employee expense reimbursement form tracking business travel, lodging, meals, attached receipts, payout method & manager sign-off. Export PDF.",
+    intro: "Accelerate employee and contractor out-of-pocket reimbursements with clean audit compliance. Organizes travel/lodging/meal categories, itemized receipt attachment status, business purpose, total claim sum, and manager approval.",
+    audience: [
+      "Employees submitting post-conference airfare, hotel, and mileage claims",
+      "HR and finance controllers standardizing receipt-backed AP reimbursement packs",
+      "Remote startups setting crisp out-of-pocket reimbursement documentation",
+    ],
+    steps: [
+      "Fill in Claim ID, Employee Name/ID, Department, and Business Trip purpose.",
+      "List each expense by date, category/merchant, receipt confirmation, and dollar total.",
+      "Compute total claim amount cleanly and specify preferred ACH/payroll reimbursement.",
+      "Route PDF alongside scanned receipts to your approving manager.",
+    ],
+    tips: [
+      "Require itemized restaurant/merchant receipts (not credit card summary slips alone) for tax deductibility compliance.",
+      "Pair periodic team spending summaries with our Monthly Expense Report template.",
+    ],
+    faqs: [
+      {
+        question: "What details do finance teams require before paying expense reimbursements?",
+        answer: "Business justification, itemized merchant dates and amounts, proof of attached receipts, and direct manager sign-off matching travel policy limits.",
+      },
+      {
+        question: "Are per-diem meals and mileage tracked differently from receipts?",
+        answer: "Yes—when claiming IRS standard mileage or flat per-diem rates, note dates, origin-destination miles, and applicable policy rates in the description row.",
+      },
+    ],
+    relatedHeading: "Related HR & accounting reports",
+    related: [
+      { label: "expense report template", path: "/templates/reports/expense-report" },
+      { label: "weekly timesheet template", path: "/templates/reports/weekly-timesheet-template" },
+      { label: "salary slip format", path: "/templates/letters/salary-slip-format" },
+    ],
+  },
+  "asset-handover-form": {
+    metaTitle: "IT Asset Handover Form Template (PDF & Word)",
+    description: "Free company IT equipment & laptop handover form recording asset tags, serial numbers, accessories, inspection condition & return custody terms.",
+    intro: "Track company laptops, monitors, keycards, and hardware security tokens reliably across onboarding and offboarding. Captures device asset tags, serial numbers, hardware condition checks, custody responsibilities, and dual signatures.",
+    audience: [
+      "IT operations leads issuing laptops and badges to new remote or hybrid hires",
+      "HR managers recording exit hardware clearances prior to final settlement",
+      "Operations teams eliminating missing corporate hardware across distributed teams",
+    ],
+    steps: [
+      "Select issuance or exit return mode and record employee + IT coordinator details.",
+      "Enter exact Asset Tag IDs, model descriptions, and chassis serial numbers.",
+      "Inspect battery, screen, charger, and badge function and note condition status.",
+      "Have employee and IT lead sign and archive cleanly in HR personnel records.",
+    ],
+    tips: [
+      "Record laptop charger and USB-C dock accessories separately so return clearance catches missing cables.",
+      "Pair employee departures cleanly with our Relieving Letter and Two Weeks Notice workflows.",
+    ],
+    faqs: [
+      {
+        question: "Should serial numbers be recorded even when asset tags exist?",
+        answer: "Yes—recording manufacturer serial numbers alongside internal asset tags ensures proof of ownership if sticker tags peel off.",
+      },
+      {
+        question: "When should HR require a return Asset Handover signature?",
+        answer: "Complete the return check on or before the employee's final working day alongside final exit clearance.",
+      },
+    ],
+    relatedHeading: "Related HR onboarding & exit forms",
+    related: [
+      { label: "appointment letter template", path: "/templates/letters/appointment-letter" },
+      { label: "relieving letter template", path: "/templates/letters/relieving-letter" },
+      { label: "two weeks notice letter", path: "/templates/letters/two-weeks-notice-letter" },
+    ],
+  },
+  "subcontractor-lien-waiver-final": {
+    metaTitle: "Final Unconditional Lien Waiver Form (Free PDF)",
+    description: "Free subcontractor unconditional waiver and release on final payment confirming cleared final draw and retainage settlement before releasing lien rights.",
+    intro: "Close commercial construction contracts cleanly after final settlement and retainage release clear your bank account. Documents total final contract payout, released 10% retainage, any remaining excluded disputes, and statutory execution notice.",
+    audience: [
+      "Subcontractors closing out completed commercial projects upon cleared final check",
+      "General contractors assembling clean lender final closeout release packets",
+      "Property owners securing clear title upon final certificate of occupancy",
+    ],
+    steps: [
+      "Confirm final draw AND held retainage funds have fully settled in your bank account.",
+      "Enter Claimant, Hiring General Contractor, Project Owner, and job site address.",
+      "List exact final settlement sum, released retainage details, and any surviving claims.",
+      "Execute and deliver alongside Certificate of Completion and final punch sign-off.",
+    ],
+    tips: [
+      "Never execute a Final Unconditional Lien Waiver while retainage remains unpaid—use a Progress or Conditional Waiver instead.",
+      "Cross-reference invoice numbers and cleared wire/check IDs directly for audit clarity.",
+    ],
+    faqs: [
+      {
+        question: "What separates a Final Unconditional Lien Waiver from a Progress Waiver?",
+        answer: "A Progress Waiver releases lien rights only up to a stated interim date while keeping retainage and future work protected; a Final Unconditional Waiver releases all remaining project lien and bond rights upon final payout.",
+      },
+      {
+        question: "When is it safe for a subcontractor to sign a final unconditional release?",
+        answer: "Only after full final contract funds and contract retainage have actually cleared your bank—not while payment is promised or in transit.",
+      },
+    ],
+    relatedHeading: "Related construction lien & closeout forms",
+    related: [
+      { label: "conditional lien waiver template", path: "/templates/contracts/conditional-lien-waiver" },
+      { label: "unconditional lien waiver", path: "/templates/contracts/unconditional-lien-waiver" },
+      { label: "certificate of completion", path: "/templates/reports/certificate-of-completion" },
+    ],
+  },
+  "two-weeks-notice-letter": {
+    metaTitle: "Two Weeks Notice Letter Template (PDF & Word)",
+    description: "Free two weeks notice resignation letter template with polite tone, final working day, transition handover plan & HR forwarding details. Export PDF.",
+    intro: "Leave your current employer cleanly on strong professional terms. Follows classic US-standard two weeks notice etiquette: concise formal notice, exact 14-day final working date, proactive handover offer, gratitude, and forwarding details for W-2/benefits mail.",
+    audience: [
+      "Employees giving standard 14-day notice before starting a new role",
+      "Managers or specialists leaving amicably to preserve future references",
+      "Remote staff needing crisp written documentation alongside video calls",
+    ],
+    steps: [
+      "Date your letter exactly 14 calendar days ahead of your planned final working day.",
+      "Address your direct manager clearly with job title and effective exit date.",
+      "Offer practical documentation and account transition support during the final two weeks.",
+      "Include personal forwarding email/address for year-end tax and 401(k) notices.",
+    ],
+    tips: [
+      "Keep resignation letters brief, gracious, and forward-looking—skip venting or detailed exit critiques.",
+      "Deliver verbally in a brief check-in with your manager first, then send the PDF letter right afterward.",
+    ],
+    faqs: [
+      {
+        question: "Is two weeks notice strictly counted as 14 calendar days or 10 business days?",
+        answer: "Usually 14 calendar days (including 10 standard weekday working days) ending on a Friday or two weeks from submission date.",
+      },
+      {
+        question: "Should my resignation letter explain why I am leaving?",
+        answer: "No—save candid feedback for optional HR exit interviews; keep the permanent personnel-file notice short, polite, and neutral.",
+      },
+    ],
+    relatedHeading: "Related resignation & career letters",
+    related: [
+      { label: "formal resignation letter", path: "/templates/letters/resignation-letter" },
+      { label: "experience letter template", path: "/templates/letters/experience-letter" },
+      { label: "relieving letter template", path: "/templates/letters/relieving-letter" },
+    ],
+  },
 };

@@ -37,4 +37,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "performance-improvement-plan": "2026-12-13",
   "board-resolution-template": "2026-12-13",
   "contractor-punch-list-template": "2026-12-13",
+  "roofing-work-order": "2026-12-13",
+  "painting-work-order": "2026-12-13",
+  "moving-work-order": "2026-12-13",
+  "change-request-form": "2026-12-13",
+  "expense-reimbursement-form": "2026-12-13",
+  "asset-handover-form": "2026-12-13",
+  "subcontractor-lien-waiver-final": "2026-12-13",
+  "two-weeks-notice-letter": "2026-12-13",
 };

@@ -115,11 +115,20 @@ export default async function MasterLandingPage({
     })),
   };
 
+  // Schema.org BreadcrumbList JSON-LD
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.url}/${locale}` },
+      { "@type": "ListItem", position: 2, name: data.h1, item: canonicalUrl },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 flex flex-col font-sans">
       <Navbar />
-      <Schema data={appSchema} />
-      <Schema data={faqSchema} />
+      <Schema data={[appSchema, faqSchema, breadcrumbSchema]} />
 
       <main className="flex-1 pb-20">
         {/* ── 1. Hero Section ── */}
@@ -183,7 +192,7 @@ export default async function MasterLandingPage({
                       </div>
                     </div>
                     <p className="text-sm text-zinc-600 dark:text-zinc-400">
-                      Create, edit, and download fully formatted {data.primaryKeyword} documents in seconds with automated tax calculations and ATS-compliant typography.
+                      Create, edit, and download fully formatted {data.primaryKeyword} documents in seconds with {data.categorySlug === "resumes" || data.categorySlug === "letters" ? "clean ATS-ready hierarchy and standard typography" : "automated tax calculations and print-ready formatting"}.
                     </p>
                     <Link
                       href={`/${locale}/templates/${data.categorySlug || "resumes"}`}
@@ -502,14 +511,22 @@ export default async function MasterLandingPage({
               Create Your Professional {data.h1} Now
             </h2>
             <p className="max-w-2xl mx-auto text-sm sm:text-base text-blue-100">
-              Join thousands of professionals, freelancers, and businesses generating ATS-compliant, recruiter-approved documents on Templix AI for free.
+              {data.categorySlug === "resumes" || data.categorySlug === "letters"
+                ? "Join professionals, graduates, and hiring teams generating ATS-ready resumes and career letters on Templix AI."
+                : "Join freelancers, contractors, and teams generating tax-ready invoices, quotes, contracts, and proposals on Templix AI."}
             </p>
-            <div className="flex justify-center pt-2">
+            <div className="flex flex-wrap justify-center gap-3 pt-2">
               <Link
-                href={`/${locale}/tools`}
+                href={`/${locale}/templates/${data.categorySlug || "resumes"}`}
                 className="inline-flex items-center gap-2 py-4 px-8 rounded-2xl bg-white text-blue-600 font-extrabold text-sm shadow-lg hover:bg-blue-50 transition-colors"
               >
-                Generate Free Now <ArrowRight className="h-4 w-4" />
+                Browse {data.h1} Templates <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href={`/${locale}/tools`}
+                className="inline-flex items-center gap-2 py-4 px-7 rounded-2xl border border-white/40 text-white font-bold text-sm hover:bg-white/10 transition-colors"
+              >
+                Explore Free Tools
               </Link>
             </div>
           </section>
