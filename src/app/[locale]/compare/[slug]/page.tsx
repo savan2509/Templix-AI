@@ -73,10 +73,16 @@ export default async function CompareDetailPage({ params }: PageProps) {
     publisher: { "@type": "Organization", name: siteConfig.name, logo: { "@type": "ImageObject", url: `${siteConfig.url}/icon.png` } },
   };
 
-  // Other related comparisons & matching free templates
-  const otherComparisons = comparisonPosts
-    .filter((p) => p.slug !== slug)
-    .slice(0, 6);
+  // Other related comparisons (deterministic rotation across category peers) & matching free templates
+  const sameCatComparisons = comparisonPosts.filter((p) => p.slug !== slug && p.category === post.category);
+  const otherCatComparisons = comparisonPosts.filter((p) => p.slug !== slug && p.category !== post.category);
+  const compPool = sameCatComparisons.length >= 6 ? sameCatComparisons : [...sameCatComparisons, ...otherCatComparisons];
+  const compHash = slug.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const compOffset = compPool.length > 0 ? compHash % compPool.length : 0;
+  const otherComparisons = Array.from(
+    { length: Math.min(6, compPool.length) },
+    (_, idx) => compPool[(compOffset + idx) % compPool.length]
+  );
   const recommendedTemplates = SEOEngine.generateInternalLinks(post.category, slug, locale).relatedTemplates.slice(0, 4);
 
   return (
@@ -158,13 +164,21 @@ export default async function CompareDetailPage({ params }: PageProps) {
               </p>
             </div>
 
-            <Link
-              href={`/${locale}/tools`}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all shrink-0 shadow-sm"
-            >
-              <span>Explore All Free Tools</span>
-              <ArrowRight className="h-4 w-4" />
-            </Link>
+            <div className="flex flex-wrap gap-2.5 shrink-0">
+              <Link
+                href={`/${locale}/templates`}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-blue-200 dark:border-blue-800 bg-white dark:bg-zinc-900 text-blue-700 dark:text-blue-300 text-xs font-bold hover:border-blue-400 transition-all shadow-sm"
+              >
+                <span>Browse Free Templates</span>
+              </Link>
+              <Link
+                href={`/${locale}/tools`}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all shadow-sm"
+              >
+                <span>Explore All Free Tools</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
 
           {/* Comparison Body Content */}

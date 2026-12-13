@@ -76,11 +76,16 @@ export default async function ToolPage({ params }: PageProps) {
   const tool = getLocalizedTool(base, locale);
   const aiTool = getAiTool(slug);
 
-  // Related: prefer same-category tools, then fill from the rest.
-  const related = ALL_TOOLS
-    .filter((tl) => tl.slug !== tool.slug)
-    .sort((a) => (a.category === tool.category ? -1 : 1))
-    .slice(0, 4);
+  // Related: deterministically rotate across same-category peers, then fill from remaining tools.
+  const sameCatTools = ALL_TOOLS.filter((tl) => tl.slug !== tool.slug && tl.category === tool.category);
+  const otherCatTools = ALL_TOOLS.filter((tl) => tl.slug !== tool.slug && tl.category !== tool.category);
+  const toolPool = sameCatTools.length >= 4 ? sameCatTools : [...sameCatTools, ...otherCatTools];
+  const toolHash = tool.slug.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const toolOffset = toolPool.length > 0 ? toolHash % toolPool.length : 0;
+  const related = Array.from(
+    { length: Math.min(4, toolPool.length) },
+    (_, idx) => toolPool[(toolOffset + idx) % toolPool.length]
+  );
 
   const toolUrl = `${siteConfig.url}/${locale}/tools/${tool.slug}`;
   // Map our internal category to a schema.org applicationCategory so each tool's

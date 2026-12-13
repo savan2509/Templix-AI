@@ -174,9 +174,19 @@ for (const insightSlug of [
   "lawn-care-service-agreement",
   "auto-repair-work-order",
   "quarterly-report",
+  "resume-federal",
+  "website-audit-report",
+  "salon-business-plan",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }
+
+// Guard against new templates landing without bespoke expert TemplateInsight coverage
+const RETIRED_SLUGS = new Set(["freelance-contract"]);
+const activeUncovered = allFallbackTemplates
+  .filter((tpl) => !RETIRED_SLUGS.has(tpl.slug) && !getTemplateInsight(tpl.slug))
+  .map((tpl) => `${tpl.categorySlug}/${tpl.slug}`);
+assert.deepEqual(activeUncovered, [], `Active templates missing TemplateInsight: ${activeUncovered.join(", ")}`);
 
 // Verify TemplateEngine safely handles quotes, backslashes, and newlines in prefills.
 const rendered = TemplateEngine.renderTemplate(

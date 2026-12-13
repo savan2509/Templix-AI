@@ -45,6 +45,14 @@ export default async function AboutPage({ params }: PageProps) {
         data={[
           {
             "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: `${PRODUCTION_URL}/${locale}` },
+              { "@type": "ListItem", position: 2, name: "About Us", item: `${PRODUCTION_URL}/${locale}/about` },
+            ],
+          },
+          {
+            "@context": "https://schema.org",
             "@type": "LocalBusiness",
             name: "Templix AI",
             image: `${PRODUCTION_URL}/icon-512.png`,
