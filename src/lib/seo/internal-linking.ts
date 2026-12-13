@@ -157,14 +157,21 @@ export function getRelatedUseCases(
   limit: number = 3
 ): RelatedItem[] {
   const sampleUseCases = [
-    { title: "Templates for Freelancers", slug: "freelancers", desc: "Invoices, contracts, and proposals for independent professionals." },
-    { title: "Templates for Small Businesses", slug: "small-business", desc: "Streamlined billing, estimates, and administrative forms." },
-    { title: "Templates for Agencies & Consultants", slug: "agencies", desc: "Client proposals, retainer agreements, and reports." },
-    { title: "Templates for Contractors & Trades", slug: "contractors", desc: "Work orders, bids, and milestone payment invoices." },
+    { title: "Invoice Generator for Freelancers", slug: "invoice-generator-for-freelancers", desc: "Invoices, contracts, and proposals built for independent professionals." },
+    { title: "Small Business Invoice Generator", slug: "invoice-generator-for-small-business", desc: "Streamlined billing, estimates, and recurring client invoices." },
+    { title: "Proposals for Marketing Agencies", slug: "proposal-generator-for-marketing-agencies", desc: "Client proposals, retainer scopes, and campaign reports." },
+    { title: "Invoice Generator for Contractors", slug: "invoice-generator-for-contractors", desc: "Work orders, parts-and-labor bids, and progress billing invoices." },
+    { title: "Resume Builder for Engineers", slug: "resume-builder-for-software-engineers", desc: "Clean single-column ATS resumes tailored for engineering roles." },
+    { title: "Automated Contract Generator", slug: "contract-generator", desc: "Customizable service agreements, NDAs, and consulting contracts." },
   ];
 
-  const offset = hashSlug(categoryOrSlug, sampleUseCases.length);
-  const rotated = [...sampleUseCases.slice(offset), ...sampleUseCases.slice(0, offset)];
+  const norm = categoryOrSlug.toLowerCase();
+  const matched = sampleUseCases.filter(
+    (u) => u.slug.includes(norm) || u.title.toLowerCase().includes(norm)
+  );
+  const pool = matched.length >= limit ? matched : sampleUseCases;
+  const offset = hashSlug(categoryOrSlug, pool.length);
+  const rotated = [...pool.slice(offset), ...pool.slice(0, offset)];
 
   return rotated.slice(0, limit).map((u) => ({
     title: u.title,

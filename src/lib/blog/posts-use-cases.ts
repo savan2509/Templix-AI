@@ -1043,8 +1043,8 @@ export const useCasePosts: BlogPost[] = [
   {
     id: "blog-uc-45",
     slug: "nda-generator",
-    title: "NDA Generator",
-    metaTitle: "NDA Generator: Non-Disclosure Agreement Creator",
+    title: "How to Use a Free NDA Generator (Complete Guide)",
+    metaTitle: "Free Online NDA Generator Guide",
     description: "Create legally binding mutual and one-way Non-Disclosure Agreements (NDAs) to protect proprietary business secrets.",
     metaDescription: "Free NDA generator. Create standard mutual and unilateral Non-Disclosure Agreements to protect confidential business data.",
     category: "Contracts",

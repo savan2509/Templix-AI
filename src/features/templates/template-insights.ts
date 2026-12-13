@@ -24,6 +24,7 @@ import { insights17 } from "./insights-17";
 import { insights18 } from "./insights-18";
 import { insights19 } from "./insights-19";
 import { insights20 } from "./insights-20";
+import { insights21 } from "./insights-21";
 
 export type { TemplateInsight };
 
@@ -48,6 +49,7 @@ const TEMPLATE_INSIGHTS: Record<string, TemplateInsight> = {
   ...insights18,
   ...insights19,
   ...insights20,
+  ...insights21,
 };
 
 /** Unique expert section for a template slug (undefined when none is written). */

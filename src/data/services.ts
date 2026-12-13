@@ -559,7 +559,7 @@ export const SERVICES_DATA: ServiceData[] = [
     title: "AI Content Writing Service",
     metaTitle: "AI Content & Copywriting Service | Articles & Copy | Templix AI",
     description: "Generate blog articles, paragraphs, essays, product descriptions, and web copy with Templix AI's AI content writing service. Fast & free.",
-    metaDescription: "Write SEO-optimized articles, essays, and marketing copy online with Templix AI's AI content writing service. Tone adjustments, grammar checking, and fast text generation.",
+    metaDescription: "Write SEO articles, essays, and marketing copy online with Templix AI's content service. Customize writing tones and polish grammar cleanly.",
     primaryKeyword: "AI content writing service",
     secondaryKeywords: ["AI article writer service", "online AI copywriter", "paragraph generator AI", "SEO content writer"],
     h1: "AI Content & Copywriting Service",

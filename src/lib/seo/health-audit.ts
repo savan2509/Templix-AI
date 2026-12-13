@@ -86,11 +86,12 @@ export function runSeoHealthAudit(forceRefresh: boolean = false): SeoHealthRepor
   const linkGraph = new Map<string, number>();
   allPages.forEach((p) => linkGraph.set(p.url, 0));
 
-  // Category listing links to its templates
+  // Category listing links to its templates and every template links back to its category hub
   allFallbackTemplates.forEach((t) => {
     const tmplUrl = `/en/templates/${t.categorySlug}/${t.slug}`;
-    const count = linkGraph.get(tmplUrl) || 0;
-    linkGraph.set(tmplUrl, count + 1); // linked from category hub
+    linkGraph.set(tmplUrl, (linkGraph.get(tmplUrl) || 0) + 1); // linked from category hub
+    const catUrl = `/en/templates/${t.categorySlug}`;
+    linkGraph.set(catUrl, (linkGraph.get(catUrl) || 0) + 1); // linked from template breadcrumbs & hub
 
     // Check related templates linked from this template
     const related = getRelatedTemplates(t.slug, t.categorySlug, 6);

@@ -73,4 +73,12 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "medical-receipt-invoice": "2026-12-13",
   "employee-handbook-acknowledgment": "2026-12-13",
   "standard-operating-procedure-template": "2026-12-13",
+  "mutual-nda-template": "2026-12-13",
+  "consulting-retainer-agreement": "2026-12-13",
+  "freelance-deposit-invoice": "2026-12-13",
+  "saas-subscription-invoice": "2026-12-13",
+  "general-liability-waiver": "2026-12-13",
+  "photography-model-release": "2026-12-13",
+  "employee-onboarding-checklist": "2026-12-13",
+  "work-from-home-policy": "2026-12-13",
 };

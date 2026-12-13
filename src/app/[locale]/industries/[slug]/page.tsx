@@ -17,6 +17,7 @@ import {
   getRelatedTools,
   getRelatedTemplates,
 } from "@/lib/seo";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 import {
   Building2,
   HardHat,
@@ -42,6 +43,7 @@ interface IndustryPageProps {
 
 export async function generateStaticParams() {
   return INDUSTRIES_DATA.map((ind) => ({
+    locale: "en",
     slug: ind.slug,
   }));
 }
@@ -55,8 +57,8 @@ export async function generateMetadata({ params }: IndustryPageProps): Promise<M
   }
 
   return generateSeoMetadata({
-    title: industry.metaTitle,
-    description: industry.metaDescription,
+    title: fitSeoTitle(industry.metaTitle, 52),
+    description: fitSeoDescription(industry.metaDescription, 158),
     path: `/industries/${slug}`,
     locale,
     category: industry.name,

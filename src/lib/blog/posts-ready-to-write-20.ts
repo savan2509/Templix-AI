@@ -50,8 +50,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-02",
     slug: "invoice-template-for-photographers-what-to-include",
-    title: "Invoice Template for Photographers: What to Include in 2026",
-    metaTitle: "Invoice Template for Photographers: What to Include in 2026",
+    title: "Photography Invoice Breakdown: Usage Rights, Retouching & Travel",
+    metaTitle: "Photography Invoice Breakdown: Usage Rights (2026)",
     description: "What a photography invoice needs beyond the basics — session fees, print/package add-ons, usage rights, and travel costs.",
     metaDescription: "Learn what a photography invoice needs beyond the basics in 2026: session fees, commercial usage rights, image licensing, print add-ons, and travel costs.",
     category: "Invoices",
@@ -121,8 +121,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-04",
     slug: "net-15-vs-net-30-which-payment-terms-to-use",
-    title: "Net 15 vs. Net 30: Which Payment Terms Should You Use?",
-    metaTitle: "Net 15 vs. Net 30: Which Payment Terms Should You Use? (2026)",
+    title: "Choosing Net 15 vs. Net 30 Payment Terms for Client Cash Flow",
+    metaTitle: "Choosing Net 15 vs. Net 30 for Cash Flow (2026)",
     description: "The difference between Net 15 and Net 30, when to use each, and why a vague 'due upon receipt' costs you money.",
     metaDescription: "Compare Net 15 vs Net 30 payment terms. Discover when to use each term, how to avoid late payments, and why 'due upon receipt' hurts your cash flow.",
     category: "Invoices",
@@ -153,7 +153,7 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-05",
     slug: "invoice-vs-receipt-vs-quotation-whats-the-difference",
-    title: "Invoice vs. Receipt vs. Quotation: What's the Difference?",
+    title: "Invoice, Receipt, or Quotation: Which Document Do You Send?",
     metaTitle: "Invoice, Receipt, or Quotation: Which One to Send?",
     description: "A plain-English breakdown of when to send each document, so you never send the wrong one to a client.",
     metaDescription: "Learn the exact difference between an invoice, receipt, and quotation. Plain-English guide on when to issue each document in the business billing lifecycle.",
@@ -307,8 +307,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-09",
     slug: "ai-resume-builders-compared-templix-zety-canva-resumeio",
-    title: "AI Resume Builders Compared: Templix AI vs. Zety vs. Canva vs. Resume.io",
-    metaTitle: "AI Resume Builders Compared: Templix AI vs. Zety vs. Canva vs. Resume.io",
+    title: "Templix AI vs. Zety, Canva & Resume.io: 2026 Fee & ATS Test",
+    metaTitle: "Templix AI vs. Zety, Canva & Resume.io (2026)",
     description: "An honest side-by-side on what's actually free, ATS compatibility, and download limits across the most-searched resume tools.",
     metaDescription: "Side-by-side comparison of AI resume builders in 2026: Templix AI, Zety, Canva, and Resume.io. Compare pricing, ATS compatibility, and export limits.",
     category: "Resumes",
@@ -399,8 +399,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-11",
     slug: "independent-contractor-agreement-vs-employment-contract-key-differences",
-    title: "Independent Contractor Agreement vs. Employment Contract: Key Differences",
-    metaTitle: "Independent Contractor Agreement vs. Employment Contract: Key Differences",
+    title: "1099 Contractor vs. W-2 Employment Contract: Classification Guide",
+    metaTitle: "1099 Contractor vs. W-2 Employment Agreement",
     description: "What separates a contractor from an employee on paper, and why using the wrong one creates legal and tax risk.",
     metaDescription: "Learn key differences between an independent contractor agreement (1099) and an employment contract (W-2). Understand IRS rules and avoid misclassification.",
     category: "Contracts",
@@ -459,7 +459,7 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-13",
     slug: "e-sign-act-explained-are-digital-signatures-legally-binding",
-    title: "E-SIGN Act Explained: Are Digital Signatures Legally Binding?",
+    title: "Are Electronic & Digital Signatures Legally Binding? (E-SIGN Act)",
     metaTitle: "Are Digital Signatures Legally Binding? (E-SIGN)",
     description: "A quick, accurate explainer on when e-signatures hold up legally in the US, and what makes a contract enforceable.",
     metaDescription: "Understand the US E-SIGN Act and UETA regulations. Learn what makes digital and electronic signatures legally binding and enforceable in commercial law.",
@@ -489,7 +489,7 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-14",
     slug: "nda-vs-confidentiality-clause-do-you-need-both",
-    title: "NDA vs. Confidentiality Clause: Do You Need Both?",
+    title: "Standalone NDA vs. Embedded Confidentiality Clause: When Both Apply",
     metaTitle: "Standalone NDA vs Confidentiality Clause Guide",
     description: "When a standalone NDA is necessary versus when a confidentiality clause inside another contract is enough.",
     metaDescription: "Compare standalone Non-Disclosure Agreements (NDAs) with embedded contract confidentiality clauses. Discover when you need both to protect trade secrets.",
@@ -518,8 +518,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-15",
     slug: "how-to-write-proposal-executive-summary-that-gets-read",
-    title: "How to Write a Proposal Executive Summary That Gets Read",
-    metaTitle: "How to Write a Proposal Executive Summary That Gets Read (4 Sentences)",
+    title: "The 4-Sentence Proposal Executive Summary Framework",
+    metaTitle: "4-Sentence Proposal Executive Summary Framework",
     description: "Why the executive summary is written last but read first, and the 4 sentences it actually needs.",
     metaDescription: "Master the 4-sentence framework for writing proposal executive summaries that capture decision-makers' attention and win client approval.",
     category: "Proposals",
@@ -548,8 +548,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-16",
     slug: "solicited-vs-unsolicited-business-proposals-how-to-approach-each",
-    title: "Solicited vs. Unsolicited Business Proposals: How to Approach Each",
-    metaTitle: "Solicited vs. Unsolicited Business Proposals: Win Strategies (2026)",
+    title: "RFP Responses vs. Cold Pitches: Solicited vs. Unsolicited Proposals",
+    metaTitle: "RFP Responses vs. Cold Business Proposals (2026)",
     description: "How your pitch, structure, and follow-up should change depending on whether the client asked for a proposal or not.",
     metaDescription: "Learn how to approach solicited vs unsolicited business proposals. Strategic differences in RFP compliance, cold pitching, pricing, and follow-ups.",
     category: "Proposals",
@@ -636,7 +636,7 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-19",
     slug: "ai-vs-traditional-document-creation-which-actually-saves-time",
-    title: "AI vs. Traditional Document Creation: Which Actually Saves Time?",
+    title: "AI Drafting vs. Blank Word Docs: 2026 Document Speed Benchmarks",
     metaTitle: "AI vs Manual Document Drafting: 2026 Speed Test",
     description: "A real-world time comparison between AI-assisted drafting and starting from a blank template for common business documents.",
     metaDescription: "Benchmark study comparing AI-assisted document creation with traditional word processing. See real time-savings data for invoices, resumes, and contracts.",
@@ -693,8 +693,8 @@ export const readyToWrite20Posts: BlogPost[] = [
   {
     id: "blog-rtw-20",
     slug: "is-it-safe-to-use-ai-to-write-contracts-privacy-guide",
-    title: "Is It Safe to Use AI to Write Contracts? What Gets Sent to a Server (and What Doesn't)",
-    metaTitle: "Is It Safe to Use AI to Write Contracts? Server Privacy & Security Guide",
+    title: "Browser-Local vs. Cloud AI Contract Privacy: Security Architecture",
+    metaTitle: "AI Contract Security: Browser vs. Cloud Privacy",
     description: "A clear, honest explanation of what's processed locally versus sent to AI models when you use writing assistance — good for building trust.",
     metaDescription: "Discover how client-side privacy architecture protects confidential contracts and invoices in AI generation tools. Learn what stays local vs what is processed.",
     category: "AI Tools",

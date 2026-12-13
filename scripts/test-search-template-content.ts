@@ -14,6 +14,8 @@ import { STATIC_BLOG_POSTS } from "../src/lib/blog-data";
 import { comparisonPosts, getComparisonFaqs } from "../src/lib/blog/posts-comparisons";
 import { fitSeoTitle, fitComparisonTitle, fitSeoDescription } from "../src/lib/seo/fit-metadata";
 import { professionRoutes } from "../src/features/templates/profession-content";
+import { runSeoHealthAudit } from "../src/lib/seo/health-audit";
+import { getRelatedUseCases } from "../src/lib/seo/internal-linking";
 import { ALL_USE_CASE_SLUGS, getUseCaseBySlug } from "../src/lib/use-case-data";
 import { INDUSTRIES_DATA } from "../src/data/industries";
 import { SERVICES_DATA } from "../src/data/services";
@@ -147,6 +149,14 @@ for (const slug of [
   "medical-receipt-invoice",
   "employee-handbook-acknowledgment",
   "standard-operating-procedure-template",
+  "mutual-nda-template",
+  "consulting-retainer-agreement",
+  "freelance-deposit-invoice",
+  "saas-subscription-invoice",
+  "general-liability-waiver",
+  "photography-model-release",
+  "employee-onboarding-checklist",
+  "work-from-home-policy",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -173,6 +183,14 @@ for (const resolve of [getTemplateValues, getTemplateDefaults]) {
   assert.equal(medicalInv.tax, "0%");
   assert.equal(medicalInv.taxAmount, "$0.00");
   assert.equal(medicalInv.total, "$365.00");
+  const depositInv = resolve(find("freelance-deposit-invoice"));
+  assert.equal(depositInv.subtotal, "$2,250.00");
+  assert.equal(depositInv.taxAmount, "$180.00");
+  assert.equal(depositInv.total, "$2,430.00");
+  const saasInv = resolve(find("saas-subscription-invoice"));
+  assert.equal(saasInv.subtotal, "$5,100.00");
+  assert.equal(saasInv.taxAmount, "$408.00");
+  assert.equal(saasInv.total, "$5,508.00");
 }
 for (const insightSlug of [
   "invoice-template-word",
@@ -220,6 +238,14 @@ for (const insightSlug of [
   "medical-receipt-invoice",
   "employee-handbook-acknowledgment",
   "standard-operating-procedure-template",
+  "mutual-nda-template",
+  "consulting-retainer-agreement",
+  "freelance-deposit-invoice",
+  "saas-subscription-invoice",
+  "general-liability-waiver",
+  "photography-model-release",
+  "employee-onboarding-checklist",
+  "work-from-home-policy",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }
@@ -313,8 +339,12 @@ for (const comp of comparisonPosts) {
   assert.ok(fitted.length <= 52, `Compare ${comp.slug}: fitted title > 52 (${fitted.length})`);
   assert.ok(desc.length <= 160, `Compare ${comp.slug}: fitted desc > 160 (${desc.length})`);
   assert.ok(getComparisonFaqs(comp.slug).length >= 2, `Compare ${comp.slug}: missing FAQ entries for FAQPage schema`);
-  assert.ok(!comp.content.includes("532+"), `Compare ${comp.slug}: stale 532+ count in body`);
+  assert.ok(!comp.content.includes("532+") && !comp.content.includes("595+"), `Compare ${comp.slug}: stale count in body`);
 }
+assert.ok(
+  comparisonPosts.find((c) => c.slug === "templix-ai-vs-notion")?.content.includes("600+"),
+  "Compare templix-ai-vs-notion must include updated 600+ count"
+);
 
 for (const pr of professionRoutes()) {
   const pc = getProfessionContent(pr.category, pr.niche)!;
@@ -323,5 +353,26 @@ for (const pr of professionRoutes()) {
   assert.ok(fittedTitle.length <= 52, `Profession ${pr.category}/${pr.niche}: title > 52`);
   assert.ok(fittedDesc.length <= 160, `Profession ${pr.category}/${pr.niche}: desc > 160`);
 }
+
+// Guard tools, master landing pages, and services meta description lengths (70-160 chars)
+for (const tool of ALL_TOOLS) {
+  assert.ok(tool.description.length >= 70 && tool.description.length <= 160, `Tool ${tool.slug}: description length ${tool.description.length}`);
+}
+for (const lp of Object.values(MASTER_LANDING_PAGES)) {
+  assert.ok(lp.metaDescription.length >= 70 && lp.metaDescription.length <= 160, `Landing ${lp.slug}: metaDescription length ${lp.metaDescription.length}`);
+}
+for (const svc of SERVICES_DATA) {
+  assert.ok(svc.metaDescription.length >= 70 && svc.metaDescription.length <= 160, `Service ${svc.slug}: metaDescription length ${svc.metaDescription.length}`);
+}
+
+// Guard internal linking & SEO health audit score (zero H1 dupes, zero orphans)
+for (const uc of getRelatedUseCases("invoices", 6)) {
+  const slug = uc.href.replace("/en/use-cases/", "");
+  assert.ok(ALL_USE_CASE_SLUGS.includes(slug), `getRelatedUseCases: invalid slug ${uc.href}`);
+}
+const health = runSeoHealthAudit(true);
+assert.equal(health.duplicateTitles, 0, `SEO health audit found ${health.duplicateTitles} duplicate titles`);
+assert.equal(health.orphanPages, 0, `SEO health audit found ${health.orphanPages} orphan pages`);
+assert.equal(health.healthScorePercentage, 100, `Expected 100% health score, got ${health.healthScorePercentage}%`);
 
 console.log("Search template checks passed: catering totals, timesheet regression, proposal fields, copy, schemas, FAQs and internal links.");

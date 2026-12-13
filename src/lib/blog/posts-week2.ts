@@ -1,4 +1,4 @@
-﻿import type { BlogPost } from "../blog-data";
+import type { BlogPost } from "../blog-data";
 
 /**
  * Week 2 Blog Posts — 14 new articles targeting keyword gaps verified
@@ -1436,8 +1436,8 @@ export const week2Posts: BlogPost[] = [
   {
     id: "blog-95",
     slug: "nda-template-guide-protect-business-ideas",
-    title: "NDA Template Guide: Protect Your Business Ideas in 2026",
-    metaTitle: "NDA Template Guide: Protect Your Business Ideas in 2026",
+    title: "Complete NDA Template Guide: Unilateral vs. Mutual (2026)",
+    metaTitle: "Mutual vs. Unilateral NDA Guide (2026)",
     description:
       "Comprehensive guide to Non-Disclosure Agreements (NDAs). Learn when you need one, key legal clauses, non-compete vs non-solicit, and download free templates.",
     metaDescription:
@@ -1492,8 +1492,8 @@ export const week2Posts: BlogPost[] = [
   {
     id: "blog-96",
     slug: "thank-you-letter-after-interview-templates",
-    title: "Thank You Letter After an Interview: Templates & Examples",
-    metaTitle: "Thank You Letter After an Interview: Templates & Examples",
+    title: "5 Post-Interview Thank You Email Templates & Examples",
+    metaTitle: "5 Post-Interview Thank You Email Templates",
     description:
       "How to write a winning post-interview thank you email. Includes 5 copy-paste templates for phone screens, second rounds, executive roles, and follow-ups.",
     metaDescription:
@@ -1540,8 +1540,8 @@ export const week2Posts: BlogPost[] = [
   {
     id: "blog-97",
     slug: "pdf-vs-word-format-comparison",
-    title: "PDF vs Word: Which Document Format Should You Use?",
-    metaTitle: "PDF vs Word: Which Document Format Should You Use?",
+    title: "PDF vs. Microsoft Word DOCX: Format Comparison Guide",
+    metaTitle: "PDF vs. Word DOCX Format Comparison",
     description:
       "Compare PDF vs Microsoft Word DOCX formats. Discover when to send a PDF vs Word document for invoices, resumes, contracts, and proposals.",
     metaDescription:

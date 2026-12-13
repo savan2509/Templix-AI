@@ -48,9 +48,14 @@ function buildToolFaqs(
 }
 import { getDictionary } from "@/lib/i18n";
 import { siteConfig } from "@/config/site";
+import { fitSeoTitle, fitSeoDescription } from "@/lib/seo/fit-metadata";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;
+}
+
+export async function generateStaticParams(): Promise<{ locale: string; slug: string }[]> {
+  return ALL_TOOLS.map((tool) => ({ locale: "en", slug: tool.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -59,9 +64,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!base) notFound();
   const tool = getLocalizedTool(base, locale);
   return SEOEngine.generateMetadata({
-    title: base.metaTitle || tool.title,
-    metaTitle: base.metaTitle,
-    description: tool.description,
+    title: fitSeoTitle(base.metaTitle || tool.title, 52),
+    metaTitle: base.metaTitle ? fitSeoTitle(base.metaTitle, 52) : undefined,
+    description: fitSeoDescription(tool.description, 158),
     slug: `/tools/${tool.slug}`,
     locale,
   }) as Metadata;

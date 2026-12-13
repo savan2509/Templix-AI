@@ -11,6 +11,7 @@ import { siteConfig } from "@/config/site";
 import { getCanonicalUrl } from "./canonical";
 import { generatePageKeywords } from "./keywords";
 import { buildOgImages } from "./image-seo";
+import { fitSeoTitle, fitSeoDescription } from "./fit-metadata";
 
 export interface PageSeoProps {
   title: string;
@@ -72,12 +73,13 @@ export function generateSeoMetadata(props: PageSeoProps): Metadata {
   const shouldBlockIndexing = noIndex || !!hasFilterParams;
 
   // Formatted Document Title (Note: root layout has `%s | Templix AI` template)
-  const metaTitle = title.includes("Templix AI") ? title : title;
-  const brandedTitle = title.includes("Templix AI") ? title : `${title} | ${siteConfig.name}`;
+  const metaTitle = fitSeoTitle(title, 52) || title;
+  const cleanDescription = fitSeoDescription(description, 158);
+  const brandedTitle = `${metaTitle} | ${siteConfig.name}`;
 
   return {
     title: metaTitle,
-    description,
+    description: cleanDescription,
     keywords,
     alternates: {
       canonical,
@@ -103,7 +105,7 @@ export function generateSeoMetadata(props: PageSeoProps): Metadata {
       url: canonical,
       siteName: siteConfig.name,
       title: brandedTitle,
-      description,
+      description: cleanDescription,
       images: ogImages,
       ...(type === "blog" && publishedTime
         ? {
@@ -118,7 +120,7 @@ export function generateSeoMetadata(props: PageSeoProps): Metadata {
     twitter: {
       card: "summary_large_image",
       title: brandedTitle,
-      description,
+      description: cleanDescription,
       site: siteConfig.twitterSite,
       creator: siteConfig.twitterHandle,
       images: [ogImages[0].url],

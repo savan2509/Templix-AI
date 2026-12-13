@@ -328,7 +328,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "AI cover letter generator",
     ["cover letter builder", "job application letter", "professional cover letter"],
     "AI Cover Letter Generator – Job Letters",
-    "Generate personalized, professional cover letters instantly with AI.",
+    "Generate personalized, job-tailored cover letters instantly with AI. Match job descriptions cleanly and export watermark-free PDF or Word files.",
     "ai-cover-letter-generator",
     "letters",
     "letter"
@@ -350,7 +350,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "invoice generator",
     ["invoice maker", "online invoice generator", "PDF invoice", "business invoice"],
     "Free AI Invoice Generator (PDF & Tax)",
-    "Create GST-ready invoices in seconds with AI. Export as PDF or Word.",
+    "Create GST-ready, itemized business invoices in seconds with AI. Add line items, automatic tax math, and payment terms, then export PDF or Word.",
     "ai-invoice-generator",
     "invoices",
     "invoice"
@@ -383,7 +383,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "receipt generator",
     ["payment receipt", "cash receipt", "receipt template", "online receipt maker"],
     "Free Receipt Generator – Create Payment Receipts",
-    "Create printable payment receipts with AI in seconds.",
+    "Create itemized, printable payment receipts in seconds. Record customer payments, balances settled, and transaction dates with PDF or Word export.",
     "ai-receipt-generator",
     "invoices",
     "invoice"
@@ -394,7 +394,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "quotation generator",
     ["quote generator", "quotation template", "business quotation"],
     "Free Quotation Generator – Business Quotes",
-    "Generate accurate quotations for clients and businesses instantly.",
+    "Generate accurate price quotations and itemized bids for clients in minutes. Add line items, taxes, and expiry dates with clean PDF or Word downloads.",
     "ai-quotation-generator",
     "quotations",
     "invoice"
@@ -405,7 +405,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "estimate generator",
     ["estimate template", "project estimate", "cost estimation"],
     "Free Estimate Generator – Project Quotes",
-    "Build formal project estimates and quotes for client approval online.",
+    "Build itemized project cost estimates and contractor quotes for client approval online. Auto-calculate totals and export print-ready PDF or Word.",
     "ai-quotation-generator",
     "quotations",
     "invoice"
@@ -416,7 +416,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "purchase order generator",
     ["purchase order template", "PO generator", "procurement document"],
     "Purchase Order Generator – Free PO Maker",
-    "Generate professional purchase orders online with AI.",
+    "Generate formal procurement purchase orders online with itemized SKU tables, vendor terms, shipping addresses, and print-ready PDF or Word export.",
     "purchase-order-generator",
     "invoices",
     "invoice"
@@ -460,7 +460,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "NDA generator",
     ["non disclosure agreement", "confidentiality agreement", "NDA template"],
     "Free NDA Generator – Mutual Confidentiality",
-    "Create legally structured NDA templates in minutes.",
+    "Draft mutual or one-way non-disclosure agreements (NDAs) in minutes. Customize confidentiality scope, exclusions, and term, then export PDF or Word.",
     "ai-nda-generator",
     "contracts",
     "contract"
@@ -471,7 +471,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "service agreement generator",
     ["service contract", "legal agreement", "client agreement"],
     "Service Agreement Generator – Contracts",
-    "Draft legally sound service agreements and client contracts online.",
+    "Draft clear service agreements and freelance client contracts online. Include deliverables, milestone payments, IP clauses, and PDF or Word export.",
     "ai-contract-generator",
     "contracts",
     "contract"
@@ -482,7 +482,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "rental agreement generator",
     ["lease agreement", "rent agreement", "property agreement"],
     "Rental Agreement Generator – Free Leases",
-    "Create state-compliant rental and lease agreement documents easily.",
+    "Create clear residential or commercial lease and rental agreements online. Customize monthly rent, security deposit, and terms with clean PDF export.",
     "ai-contract-generator",
     "contracts",
     "contract"
@@ -504,7 +504,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "experience letter generator",
     ["experience certificate", "work experience letter", "HR documents"],
     "Free Experience Letter Generator – Work Certificates",
-    "Generate official employee work experience certificates and letters.",
+    "Generate official employee work experience certificates and service letters with AI. Include role tenure, dates, and duties with clean PDF/Word export.",
     "ai-letter-generator",
     "letters",
     "letter"
@@ -559,7 +559,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "AI writer",
     ["AI writing assistant", "content generator", "AI text writer"],
     "Free AI Writer – Business Content Assistant",
-    "Write polished articles, essays, copy, and reports instantly with AI.",
+    "Write clear articles, business copy, executive summaries, and structured reports faster with AI. Choose your tone and length in the browser editor.",
     "ai-paragraph-generator",
     "reports",
     "writing"
@@ -570,7 +570,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "AI blog generator",
     ["AI article writer", "blog writer", "SEO content generator"],
     "AI Blog Generator – Write SEO Blog Posts Fast",
-    "Generate complete blog posts optimized for search engines.",
+    "Generate structured, SEO-friendly blog posts in minutes. Build outlines, readable headings, and concise takeaways with custom tone controls.",
     "ai-blog-generator",
     "reports",
     "writing"
@@ -581,7 +581,7 @@ export const MASTER_LANDING_PAGES: Record<string, LandingPageData> = {
     "AI paragraph generator",
     ["paragraph writer", "AI text generator", "content writer"],
     "AI Paragraph Generator – Create High-Quality Content",
-    "Generate engaging paragraphs for blogs, essays, and websites.",
+    "Generate crisp, engaging paragraphs for websites, articles, proposals, and essays with AI. Customize length and writing tone directly online.",
     "ai-paragraph-generator",
     "reports",
     "writing"

@@ -130,7 +130,7 @@ export const TOOLS: ToolMeta[] = [
     title: "JPG to PDF Converter (Any Image to PDF)",
     short: "Image to PDF",
     description:
-      "Free image to PDF converter. Turn JPG, PNG, WEBP, GIF, BMP or AVIF images into a single PDF in your browser — one image per page. No upload, no watermark, no sign-up.",
+      "Free browser-based image to PDF converter. Combine JPG, PNG, WEBP, GIF, BMP, or AVIF images into a single printable PDF without server uploads or watermarks.",
     keywords: ["jpg to pdf", "image to pdf", "png to pdf", "webp to pdf", "convert images to pdf free", "photos to pdf", "gif to pdf"],
     icon: "FileImage",
   },
@@ -150,7 +150,7 @@ export const TOOLS: ToolMeta[] = [
     title: "Image Converter: PNG, JPG, WEBP & More",
     short: "Image Converter",
     description:
-      "Free image converter — convert PNG to JPG, JPG to PNG, WEBP to PNG, PNG to WEBP, HEIC to JPG, GIF, BMP, AVIF and SVG to any format. Batch convert and adjust quality right in your browser. No upload, no watermark, no sign-up.",
+      "Free online image format converter supporting PNG, JPG, WEBP, HEIC, GIF, BMP, AVIF, and SVG. Batch convert and adjust quality locally in your browser.",
     keywords: [
       "image converter", "convert image format free", "image format converter online",
       "png to jpg", "jpg to png", "webp to png", "png to webp", "jpg to webp", "webp to jpg",
