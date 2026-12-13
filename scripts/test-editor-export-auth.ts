@@ -56,6 +56,10 @@ async function run() {
     "change-request-form",
     "subcontractor-lien-waiver-final",
     "two-weeks-notice-letter",
+    "non-solicitation-agreement",
+    "vendor-onboarding-form",
+    "demand-letter-payment",
+    "client-onboarding-checklist",
   ]) {
     const tpl = allFallbackTemplates.find((t) => t.slug === slug);
     assert.ok(tpl, `Template ${slug} exists`);

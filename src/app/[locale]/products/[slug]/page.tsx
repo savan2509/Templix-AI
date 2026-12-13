@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, PRODUCTS_DATA } from "@/data/products";
+import { CATEGORY_HUBS } from "@/data/categories";
 import { getProfessionsByCategory } from "@/features/templates/profession-content";
 import { SEOEngine } from "@/services/seo";
 import Schema from "@/components/seo/Schema";
@@ -59,6 +60,16 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
   // Fetch relevant role and industry variants for this product's category
   const roleVariants = getProfessionsByCategory(product.categorySlug);
+  const categoryHubSlug = CATEGORY_HUBS.some((h) => h.slug === product.categorySlug)
+    ? product.categorySlug
+    : CATEGORY_HUBS.some((h) => h.slug === product.categorySlug.replace(/s$/, ""))
+    ? product.categorySlug.replace(/s$/, "")
+    : "invoice";
+  const launchTarget = product.launchHref
+    ? `/${locale}${product.launchHref}`
+    : product.toolSlug
+    ? `/${locale}/tools/${product.toolSlug}`
+    : `/${locale}/templates/${product.categorySlug}`;
 
   const productSchema = {
     "@context": "https://schema.org",
@@ -121,7 +132,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
               Back to All Products
             </Link>
             <Link
-              href={`/${locale}/category/${product.categorySlug.replace(/s$/, "")}`}
+              href={`/${locale}/category/${categoryHubSlug}`}
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
             >
               <LayoutGrid className="h-3.5 w-3.5" />
@@ -144,7 +155,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Link
-                href={product.toolSlug ? `/${locale}/tools/${product.toolSlug}` : `/${locale}/templates/${product.categorySlug}`}
+                href={launchTarget}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 text-white font-bold text-base hover:bg-blue-700 transition-colors shadow-md hover:shadow-lg"
               >
                 <Zap className="h-4 w-4" />
@@ -196,7 +207,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
                   </h2>
                 </div>
                 <Link
-                  href={`/${locale}/category/${product.categorySlug.replace(/s$/, "")}`}
+                  href={`/${locale}/category/${categoryHubSlug}`}
                   className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
                 >
                   View Category Hub &rarr;
@@ -245,6 +256,50 @@ export default async function ProductDetailPage({ params }: PageProps) {
                   </Link>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* Related Guides & Software Comparisons */}
+          {((product.relatedBlogs?.length ?? 0) > 0 || (product.relatedComparisons?.length ?? 0) > 0) && (
+            <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {product.relatedBlogs && product.relatedBlogs.length > 0 && (
+                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 space-y-3 shadow-sm">
+                  <h2 className="text-base font-bold text-zinc-900 dark:text-white">
+                    Helpful Guides
+                  </h2>
+                  <div className="space-y-2">
+                    {product.relatedBlogs.map((b, i) => (
+                      <Link
+                        key={i}
+                        href={`/${locale}${b.href}`}
+                        className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-xs font-semibold text-zinc-800 dark:text-zinc-200 hover:border-blue-500 hover:text-blue-600 transition-all flex items-center justify-between"
+                      >
+                        <span>{b.title}</span>
+                        <ArrowRight className="h-3.5 w-3.5 text-blue-600 shrink-0" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {product.relatedComparisons && product.relatedComparisons.length > 0 && (
+                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 space-y-3 shadow-sm">
+                  <h2 className="text-base font-bold text-zinc-900 dark:text-white">
+                    Alternative Comparisons
+                  </h2>
+                  <div className="space-y-2">
+                    {product.relatedComparisons.map((c, i) => (
+                      <Link
+                        key={i}
+                        href={`/${locale}${c.href}`}
+                        className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-xs font-semibold text-zinc-800 dark:text-zinc-200 hover:border-purple-500 hover:text-purple-600 transition-all flex items-center justify-between"
+                      >
+                        <span>{c.title}</span>
+                        <ArrowRight className="h-3.5 w-3.5 text-purple-600 shrink-0" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
           )}
 

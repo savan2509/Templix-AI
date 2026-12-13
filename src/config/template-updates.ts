@@ -45,4 +45,10 @@ export const TEMPLATE_UPDATED_AT: Record<string, string> = {
   "asset-handover-form": "2026-12-13",
   "subcontractor-lien-waiver-final": "2026-12-13",
   "two-weeks-notice-letter": "2026-12-13",
+  "non-solicitation-agreement": "2026-12-13",
+  "vendor-onboarding-form": "2026-12-13",
+  "demand-letter-payment": "2026-12-13",
+  "sublease-agreement-template": "2026-12-13",
+  "employee-exit-checklist": "2026-12-13",
+  "client-onboarding-checklist": "2026-12-13",
 };

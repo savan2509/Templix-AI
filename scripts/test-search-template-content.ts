@@ -117,6 +117,12 @@ for (const slug of [
   "asset-handover-form",
   "subcontractor-lien-waiver-final",
   "two-weeks-notice-letter",
+  "non-solicitation-agreement",
+  "vendor-onboarding-form",
+  "demand-letter-payment",
+  "sublease-agreement-template",
+  "employee-exit-checklist",
+  "client-onboarding-checklist",
 ]) {
   const tpl = find(slug);
   const vals = getTemplateValues(tpl);
@@ -152,6 +158,11 @@ for (const insightSlug of [
   "bill-of-lading-template",
   "change-request-form",
   "two-weeks-notice-letter",
+  "video-production-proposal",
+  "non-solicitation-agreement",
+  "vendor-onboarding-form",
+  "client-onboarding-checklist",
+  "resume-qa-engineer",
 ]) {
   assert.ok(getTemplateInsight(insightSlug)?.heading, `${insightSlug}: missing bespoke insight`);
 }

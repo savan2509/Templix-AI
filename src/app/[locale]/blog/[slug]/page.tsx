@@ -751,9 +751,19 @@ export default async function BlogArticlePage({ params }: PageProps) {
               </Link>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {STATIC_BLOG_POSTS.filter((p) => p.slug !== slug)
-                .slice(0, 3)
-                .map((p) => (
+              {(() => {
+                const sameCat = STATIC_BLOG_POSTS.filter(
+                  (p) => !p.slug.startsWith("templix-ai-vs-") && p.slug !== slug && p.category === post.category
+                );
+                const otherGuides = STATIC_BLOG_POSTS.filter(
+                  (p) => !p.slug.startsWith("templix-ai-vs-") && p.slug !== slug && p.category !== post.category
+                );
+                const pool = sameCat.length >= 3 ? sameCat : [...sameCat, ...otherGuides];
+                const hash = slug.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+                const offset = pool.length > 0 ? hash % pool.length : 0;
+                const picked = Array.from({ length: Math.min(3, pool.length) }, (_, idx) => pool[(offset + idx) % pool.length]);
+                return picked;
+              })().map((p) => (
                   <Link
                     key={p.id}
                     href={

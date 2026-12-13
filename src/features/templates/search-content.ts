@@ -1471,4 +1471,220 @@ export const SEARCH_TEMPLATE_CONTENT: Record<string, {
       { label: "relieving letter template", path: "/templates/letters/relieving-letter" },
     ],
   },
+  "non-solicitation-agreement": {
+    metaTitle: "Non-Solicitation Agreement Template (PDF)",
+    description: "Free employee and contractor non-solicitation agreement protecting client accounts and staff relationships reasonably post-separation. Export PDF.",
+    intro: "Safeguard recurring client relationships and trained team talent without relying on overbroad non-compete bans. Tailors restricted client solicitation definitions, reasonable 6–24 month terms, hiring protections, and state-law severability cleanly.",
+    audience: [
+      "Consulting firms, staffing agencies, and SaaS teams onboarding account executives",
+      "Founders engaging independent subcontractors on sensitive client engagements",
+      "HR teams updating post-employment agreements in states restricting non-competes",
+    ],
+    steps: [
+      "Identify Protected Company, Restricted Party, and effective execution date.",
+      "Narrow covered clients strictly to active accounts worked or pitched within 12–18 months.",
+      "Set a realistic 6-to-24 month restriction period alongside explicit contractual consideration.",
+      "Verify enforceability rules with local employment counsel and collect dual signatures.",
+    ],
+    tips: [
+      "Courts routinely uphold narrow non-solicitation clauses focused strictly on recent active clients even in jurisdictions critical of general non-competes.",
+      "Pair with clear Confidentiality / NDA covenants for trade-secret pricing protection.",
+    ],
+    faqs: [
+      {
+        question: "How does a Non-Solicitation Agreement differ from a Non-Compete?",
+        answer: "A Non-Compete bars working in a competing industry altogether, whereas a Non-Solicitation lets a former employee or contractor work anywhere as long as they do not poach your existing clients or staff.",
+      },
+      {
+        question: "Does a non-solicitation require contractual consideration?",
+        answer: "Yes—at hire, new employment satisfies consideration in most states; for existing staff, tie the agreement to a raise, bonus, promotion, or equity grant.",
+      },
+    ],
+    relatedHeading: "Related HR & commercial agreements",
+    related: [
+      { label: "non-compete agreement template", path: "/templates/contracts/non-compete-agreement" },
+      { label: "nda agreement template", path: "/templates/contracts/nda-template" },
+      { label: "employment contract template", path: "/templates/contracts/employment-contract" },
+    ],
+  },
+  "vendor-onboarding-form": {
+    metaTitle: "Vendor Onboarding Form Template (PDF & Word)",
+    description: "Free B2B vendor setup and supplier onboarding packet tracking legal tax EIN/TIN, bank ACH details, payment terms, W-9 & COI verification. Export PDF.",
+    intro: "Eliminate accounts-payable payment delays and supplier tax compliance gaps before issuing your first purchase order. Collects exact tax-filing entity names, EIN/TIN, verified ACH bank routing, agreed Net terms, W-9, and insurance COI status on one sheet.",
+    audience: [
+      "Accounts payable and procurement teams onboarding new suppliers or 1099 contractors",
+      "Operations controllers preventing BEC invoice fraud through verified ACH setup",
+      "Growing SMBs preparing organized annual 1099 and insurance audit folders",
+    ],
+    steps: [
+      "Enter internal Vendor Profile ID and Accounts Payable submission contact.",
+      "Require exact Legal Entity Name matching IRS W-9 / W-8BEN or GST registration.",
+      "Capture bank ACH/wire instructions and require voided check or bank letterhead verification.",
+      "Verify COI general liability limits and signed tax form attachments prior to activating AP.",
+    ],
+    tips: [
+      "Always verify bank ACH routing updates via a known secondary phone callback to prevent business-email-compromise (BEC) wire fraud.",
+      "Store completed vendor packets directly alongside purchase orders and Master Service Agreements.",
+    ],
+    faqs: [
+      {
+        question: "Why verify legal entity name and TIN/EIN during vendor onboarding?",
+        answer: "Matching AP vendor master records to the supplier's W-9 prevents annual IRS B-Notice penalties and blocked 1099 tax filings.",
+      },
+      {
+        question: "Should startups collect a COI from onsite service vendors?",
+        answer: "Yes—obtaining a Certificate of Insurance before contractors enter facilities protects the hiring business against jobsite liability claims.",
+      },
+    ],
+    relatedHeading: "Related procurement & AP documents",
+    related: [
+      { label: "purchase order template", path: "/templates/invoices/invoice-purchase-order" },
+      { label: "statement of account template", path: "/templates/invoices/statement-of-account" },
+      { label: "vendor agreement template", path: "/templates/contracts/vendor-agreement" },
+    ],
+  },
+  "demand-letter-payment": {
+    metaTitle: "Payment Demand Letter Template (PDF & Word)",
+    description: "Free final demand letter for unpaid commercial invoices listing invoice numbers, accrued late fees, final cure date & legal escalation notice.",
+    intro: "Prompt stalled debtors to settle seriously overdue accounts without immediately paying collection-agency commissions. Consolidates overdue invoice references, principal owed, contractual late interest, total cure amount, and an unambiguous deadline before collections referral.",
+    audience: [
+      "Agencies, freelancers, and B2B suppliers collecting invoices past 45–60 days overdue",
+      "Accounts receivable managers preparing formal certified-mail pre-litigation files",
+      "Small business owners resolving stalled balances ahead of small-claims court",
+    ],
+    steps: [
+      "List specific unpaid invoice numbers, original due dates, and delivered scope clearly.",
+      "Verify contractual late-fee math aligns strictly with signed terms and local law.",
+      "Set a clear final payment deadline (typically 7 to 10 business days from delivery).",
+      "Send via both tracked email PDF and certified mail return-receipt requested.",
+    ],
+    tips: [
+      "Maintain a calm, factual business tone—courts favor organized creditors who documented fair cure opportunities.",
+      "Attach copies of original unpaid invoices and signed delivery proofs cleanly.",
+    ],
+    faqs: [
+      {
+        question: "What makes a final demand letter more effective than a normal payment reminder?",
+        answer: "A final demand sets a concrete cure deadline, quantifies total principal plus accrued fees, and cleanly places the debtor on formal written notice prior to collections or small-claims filing.",
+      },
+      {
+        question: "When should a business send a formal demand letter?",
+        answer: "Usually after polite 7-, 15-, and 30-day reminders go unanswered—typically between 45 and 60 days past the original invoice due date.",
+      },
+    ],
+    relatedHeading: "Related collections & billing templates",
+    related: [
+      { label: "payment reminder letter", path: "/templates/letters/payment-reminder-letter" },
+      { label: "statement of account template", path: "/templates/invoices/statement-of-account" },
+      { label: "invoice payment reminder", path: "/templates/invoices/invoice-payment-reminder" },
+    ],
+  },
+  "sublease-agreement-template": {
+    metaTitle: "Residential Sublease Agreement Template (PDF)",
+    description: "Free apartment and house residential sublease contract covering subtenant rent, utilities, security deposit, master landlord consent & move-out dates.",
+    intro: "Sublet an apartment or rental home responsibly while staying compliant with your primary residential lease. Documents sublease term dates, master landlord consent confirmation, monthly rent, security deposit escrow, utilities, and furniture condition.",
+    audience: [
+      "College students or relocating renters temporarily subletting fixed-term apartments",
+      "Tenants splitting roommate turnover cleanly with landlord permission",
+      "Property managers approving structured short-term subtenant addenda",
+    ],
+    steps: [
+      "Obtain written Master Landlord consent required under almost all primary residential leases.",
+      "Enter Sublessor, Subtenant, unit street address, and exact start/end sublease dates.",
+      "Clarify rent due date, refundable security deposit amount, and internet/utility responsibility.",
+      "Complete move-in inspection photos and have both parties sign alongside copies of Master Lease rules.",
+    ],
+    tips: [
+      "Remember that in most subleases, the original tenant remains legally liable to the Master Landlord if a subtenant misses rent or causes damage—screen subtenants carefully.",
+      "Issue a separate Security Deposit Receipt whenever collecting subtenant deposit funds.",
+    ],
+    faqs: [
+      {
+        question: "Can a tenant sublease an apartment without the landlord's written permission?",
+        answer: "Almost all residential leases require prior written landlord consent—subletting without permission risks lease breach and eviction notice unless local tenant statutes override specific cases.",
+      },
+      {
+        question: "What happens to the subtenant's security deposit at move-out?",
+        answer: "The subtenant's deposit is returned directly by the sublessor (minus documented unpaid charges or damage beyond normal wear and tear) within state statutory deadlines.",
+      },
+    ],
+    relatedHeading: "Related landlord & rental documents",
+    related: [
+      { label: "rental agreement template", path: "/templates/contracts/rental-agreement" },
+      { label: "security deposit receipt", path: "/templates/invoices/security-deposit-receipt" },
+      { label: "lease renewal letter", path: "/templates/letters/lease-renewal-letter" },
+    ],
+  },
+  "employee-exit-checklist": {
+    metaTitle: "Employee Exit & Offboarding Checklist (PDF)",
+    description: "Free HR and IT employee exit clearance checklist tracking laptop/badge return, SSO revocation, knowledge handover, benefits & final paycheck release.",
+    intro: "Coordinate smooth, security-compliant departures across HR, direct managers, and IT operations. Tracks hardware and access token revocation, account handover status, unused PTO payout rules, NDA reminders, and cross-departmental clearance signatures.",
+    audience: [
+      "HR teams standardizing remote and hybrid offboarding clearances",
+      "IT administrators verifying timely laptop return and SaaS license deprovisioning",
+      "Team leads organizing structured account handover before an employee's final day",
+    ],
+    steps: [
+      "Confirm employee exit date, department lead, HR contact, and IT security owner.",
+      "Verify knowledge handover, active client ownership transfer, and shared drive migration.",
+      "Log IT device return, badge collection, and instant SSO/email deprovisioning.",
+      "Document final paycheck + accrued PTO payout dates and obtain HR clearance sign-off.",
+    ],
+    tips: [
+      "Complete SaaS and VPN token deactivation on the exact final working hour scheduled rather than days later.",
+      "Pair voluntary departures cleanly with Two Weeks Notice and Relieving Letter workflows.",
+    ],
+    faqs: [
+      {
+        question: "What should happen first when an employee exits?",
+        answer: "Direct manager knowledge transfer starts immediately upon notice, while IT prepares credential revocation schedules and shipping boxes for remote hardware recovery.",
+      },
+      {
+        question: "Can employers delay earned final paychecks pending equipment return?",
+        answer: "Many state labor laws strictly prohibit withholding earned final wages over unreturned laptops—always confirm state wage-payment deadlines with HR/legal before setting payroll holds.",
+      },
+    ],
+    relatedHeading: "Related HR exit & hardware forms",
+    related: [
+      { label: "IT asset handover form", path: "/templates/reports/asset-handover-form" },
+      { label: "relieving letter template", path: "/templates/letters/relieving-letter" },
+      { label: "two weeks notice letter", path: "/templates/letters/two-weeks-notice-letter" },
+    ],
+  },
+  "client-onboarding-checklist": {
+    metaTitle: "Client Onboarding Checklist Template (PDF)",
+    description: "Free agency & B2B client onboarding checklist covering MSA/deposit clearance, GA4/CMS access, stakeholder roles, meeting cadence & Sprint 1 launch.",
+    intro: "Turn signed contracts into smooth, fast-moving Sprint 1 deliveries. Keeps legal clearance, initial deposit verification, software/CMS credential collection, weekly communication SLAs, and kickoff action owners visible on one shared page.",
+    audience: [
+      "Digital marketing, SEO, web design, and software consultancies onboarding new retainers",
+      "Customer success managers standardizing enterprise SaaS implementation kickoffs",
+      "Freelancers ensuring credentials and deposits clear before creative work begins",
+    ],
+    steps: [
+      "Confirm signed Master Agreement, SOW, and cleared 40% kickoff mobilization payment.",
+      "Track Analytics, Search Console, CMS, brand drive, and billing portal access requests.",
+      "Lock recurring weekly/biweekly check-in cadence and Slack/email response hours.",
+      "Publish approved milestone calendar right after the 60-minute kickoff session.",
+    ],
+    tips: [
+      "Assign an internal sponsor name directly on missing access rows so client teams know who unblocks credentials.",
+      "Pair client onboarding checklists cleanly with your signed Statement of Work or Change Request form.",
+    ],
+    faqs: [
+      {
+        question: "Why use a structured client onboarding checklist right after contract signing?",
+        answer: "The first 72 hours after winning a client set project tone—missing analytics or CMS credentials are the #1 cause of delayed Sprint 1 milestones.",
+      },
+      {
+        question: "Should deposits clear before scheduling kickoff workshops?",
+        answer: "Yes—collecting the kickoff invoice and signed agreement prior to blocking senior delivery hours prevents wasted prep if timelines stall.",
+      },
+    ],
+    relatedHeading: "Related consulting & agency workflows",
+    related: [
+      { label: "AI consulting SOW template", path: "/templates/proposals/ai-consulting-statement-of-work" },
+      { label: "project change request form", path: "/templates/proposals/change-request-form" },
+      { label: "meeting minutes template", path: "/templates/reports/meeting-minutes-template" },
+    ],
+  },
 };

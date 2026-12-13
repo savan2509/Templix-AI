@@ -8,6 +8,7 @@ export interface ProductData {
   h1: string;
   heroSubtitle: string;
   toolSlug?: string; // maps to internal client/AI tool slug if active widget exists
+  launchHref?: string; // explicit non-tool launch route when no matching /tools slug exists
   categorySlug: string;
   icon: string;
   introText: string;
@@ -342,8 +343,35 @@ const REMAINING_SLUGS = [
   "split-pdf", "compress-pdf", "pdf-converter", "business-name-generator", "slogan-generator"
 ];
 
+const PRODUCT_TOOL_SLUG_OVERRIDE: Record<string, string | undefined> = {
+  "receipt-generator": "ai-receipt-generator",
+  "quotation-generator": "ai-quotation-generator",
+  "translator": "ai-translator",
+  "pdf-converter": "pdf-to-word",
+  "pdf-editor": undefined,
+  "compress-pdf": undefined,
+};
+
+const PRODUCT_LAUNCH_HREF_OVERRIDE: Record<string, string> = {
+  "pdf-editor": "/use-cases/pdf-editor-converter",
+  "compress-pdf": "/use-cases/compress-pdf",
+};
+
+const PRODUCT_CATEGORY_OVERRIDE: Record<string, string> = {
+  "receipt-generator": "invoices",
+  "quotation-generator": "quotations",
+  "purchase-order-generator": "invoices",
+  "nda-generator": "contracts",
+  "ai-letter-generator": "letters",
+};
+
 REMAINING_SLUGS.forEach((slug) => {
   const formattedName = slug.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+  const hasToolOverride = Object.prototype.hasOwnProperty.call(PRODUCT_TOOL_SLUG_OVERRIDE, slug);
+  const resolvedToolSlug = hasToolOverride ? PRODUCT_TOOL_SLUG_OVERRIDE[slug] : slug;
+  const resolvedCategory =
+    PRODUCT_CATEGORY_OVERRIDE[slug] ?? (slug.includes("pdf") ? "pdf-tools" : "ai-writing");
+
   PRODUCTS_DATA.push({
     slug,
     title: formattedName,
@@ -353,8 +381,9 @@ REMAINING_SLUGS.forEach((slug) => {
     primaryKeyword: formattedName.toLowerCase(),
     h1: formattedName,
     heroSubtitle: `Use our free online ${formattedName} tool to generate, format, and export documents in seconds.`,
-    toolSlug: slug,
-    categorySlug: slug.includes("pdf") ? "pdf-tools" : "ai-writing",
+    toolSlug: resolvedToolSlug,
+    launchHref: PRODUCT_LAUNCH_HREF_OVERRIDE[slug],
+    categorySlug: resolvedCategory,
     icon: "Sparkles",
     introText: `${formattedName} by Templix AI provides browser-native, automated text and document processing with instant export capabilities.`,
     features: [
